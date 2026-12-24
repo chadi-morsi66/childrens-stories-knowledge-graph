@@ -1,0 +1,2071 @@
+@prefix custom: <http://Stories.com/ontology#> .
+
+<http://dbpedia.org/resource/101_Dalmatians_(1996_film)> a custom:Movie ;
+    custom:title "101 (映画)",
+        "101 Dalmatians",
+        "101 Dalmatians (1996 film)",
+        "101 Dalmatians (1996ko filma)",
+        "101 Dalmatians (film 1996)",
+        "101 Dalmatiner (1996)",
+        "101 Dálmatas",
+        "101 Echte Dalmatiërs (1996)",
+        "101 dalmatiner",
+        "101 dalmatinů (film, 1996)",
+        "101 dalmatyńczyków (film 1996)",
+        "101 dálmatas (1996)",
+        "101 далматинец (фильм)",
+        "101 далматинець (фільм, 1996)",
+        "101 مرقش",
+        "101 달마시안",
+        "101真狗",
+        "La carica dei 101 - Questa volta la magia è vera",
+        "Les 101 Dalmatiens (film, 1996)",
+        "Τα 101 σκυλιά της Δαλματίας (ταινία, 1996)" .
+
+<http://dbpedia.org/resource/102_Dalmatians> a custom:Movie ;
+    custom:title "102 (映画)",
+        "102 Dalmatians",
+        "102 Dalmatiens",
+        "102 Dalmatiner",
+        "102 Echte Dalmatiërs",
+        "102 dalmatiner",
+        "102 dalmatyńczyki",
+        "102 dálmatas",
+        "102 далматинца",
+        "102 далматинці",
+        "102 كلب مرقش (فيلم)",
+        "102 달마시안",
+        "102斑點狗",
+        "La carica dei 102 - Un nuovo colpo di coda",
+        "Τα 102 σκυλιά της Δαλματίας" .
+
+<http://dbpedia.org/resource/A_Christmas_Carol_(2009_film)> a custom:Movie ;
+    custom:title "A Christmas Carol (2009 film)",
+        "A Christmas Carol (2009)",
+        "A Christmas Carol (film 2009)",
+        "A Christmas Carol (película de 2009)",
+        "Disney's クリスマス・キャロル",
+        "Disneys Eine Weihnachtsgeschichte",
+        "En julsaga (film, 2009)",
+        "Le Drôle de Noël de Scrooge",
+        "Opowieść wigilijna (film 2009)",
+        "Vánoční koleda (film, 2009)",
+        "Рождественская история (фильм, 2009)",
+        "Різдвяна історія (фільм, 2009)",
+        "ترنيمة عيد الميلاد (فيلم 2009)",
+        "聖誕夜怪譚",
+        "크리스마스 캐롤 (2009년 영화)" .
+
+<http://dbpedia.org/resource/A_Dog_of_Flanders_(1999_film)> a custom:Movie ;
+    custom:title "A Dog of Flanders (1999 film)",
+        "A Dog of Flanders (film 1999)",
+        "A Dog of Flanders (filme)",
+        "Nello et le chien des Flandres",
+        "Фламандский пёс (фильм, 1999)" .
+
+<http://dbpedia.org/resource/A_Little_Princess_(1973_miniseries)> a custom:Movie ;
+    custom:title "A Little Princess (1973 miniseries)" .
+
+<http://dbpedia.org/resource/A_Little_Princess_(1986_miniseries)> a custom:Movie ;
+    custom:title "A Little Princess (1986 miniseries)" .
+
+<http://dbpedia.org/resource/A_Little_Princess_(1995_film)> a custom:Movie ;
+    custom:title "A Little Princess (1995 film)",
+        "A Little Princess (1995eko filma)",
+        "A Princesinha (1995)",
+        "Den lilla prinsessan",
+        "La Petite Princesse (film, 1995)",
+        "La piccola principessa (film 1995)",
+        "La princeseta",
+        "La princesita",
+        "Little Princess",
+        "Mała księżniczka (film 1995)",
+        "Маленькая принцесса (фильм, 1995)",
+        "リトル・プリンセス",
+        "소공녀 (1995년 영화)" .
+
+<http://dbpedia.org/resource/A_Mom_for_Christmas> a custom:Movie ;
+    custom:title "A Mom for Christmas",
+        "Ein Wunsch geht in Erfüllung",
+        "Une maman pour Noël" .
+
+<http://dbpedia.org/resource/A_Ring_of_Endless_Light_(film)> a custom:Movie ;
+    custom:title "A Ring of Endless Light",
+        "A Ring of Endless Light (film)",
+        "Vicky e i delfini",
+        "Światło wieczne" .
+
+<http://dbpedia.org/resource/A_Wrinkle_in_Time_(film)> a custom:Movie ;
+    custom:title "A Wrinkle in Time (film)" .
+
+<http://dbpedia.org/resource/Alice_Upside_Down> a custom:Movie ;
+    custom:title "Alice Upside Down",
+        "Alice al revés",
+        "Alice dans tous ses états",
+        "Alice una vita sottosopra",
+        "Dzieciaki z High School Musical",
+        "Элис вверх тормашками",
+        "アリスは悩める転校生",
+        "앨리스 업사이드 다운" .
+
+<http://dbpedia.org/resource/Anna_to_the_Infinite_Power> a custom:Movie ;
+    custom:title "Anna to the Infinite Power" .
+
+<http://dbpedia.org/resource/Aquamarine_(film)> a custom:Movie ;
+    custom:title "Aiguamarina (pel·lícula)",
+        "Akwamaryna (film)",
+        "Aquamarin – Die vernixte erste Liebe",
+        "Aquamarine",
+        "Aquamarine (film)",
+        "Aquamarine (filme)",
+        "Аквамарин (фильм)",
+        "زمردة (فيلم)",
+        "人魚公主的愛情魔法",
+        "愛しのアクアマリン",
+        "아쿠아마린 (영화)" .
+
+<http://dbpedia.org/resource/Arrow_to_the_Sun> a custom:Movie ;
+    custom:title "Arrow to the Sun" .
+
+<http://dbpedia.org/resource/Avalon_High_(film)> a custom:Movie ;
+    custom:title "Avalon High",
+        "Avalon High (film)",
+        "Avalon High (filme)",
+        "Avalon High : Un amour légendaire",
+        "Die Tochter von Avalon",
+        "Liceum Avalon (film)",
+        "Школа Авалон",
+        "アヴァロン 千年の恋" .
+
+<http://dbpedia.org/resource/Babe_(film)> a custom:Movie ;
+    custom:title "Babe",
+        "Babe (1995)",
+        "Babe (film)",
+        "Babe – den modiga lilla grisen",
+        "Babe – galantní prasátko",
+        "Babe – świnka z klasą",
+        "Babe, el porquet valent",
+        "Babe, le cochon devenu berger",
+        "Babe, maialino coraggioso",
+        "Ein Schweinchen namens Babe",
+        "Бейб",
+        "Бэйб: Четвероногий малыш",
+        "بيبي (فيلم)",
+        "ベイブ (映画)",
+        "小猪宝贝",
+        "꼬마돼지 베이브" .
+
+<http://dbpedia.org/resource/Back_to_School_with_Franklin> a custom:Movie ;
+    custom:title "Back to School with Franklin",
+        "La Rentrée des classes de Franklin",
+        "Wakacje, wakacje i po wakacjach Franklinie" .
+
+<http://dbpedia.org/resource/Bambi> a custom:Movie ;
+    custom:title "Bambi",
+        "Bambi (Film)",
+        "Bambi (film)",
+        "Bambi (film, 1942)",
+        "Μπάμπι",
+        "Бембі",
+        "Бэмби (мультфильм)",
+        "بامبي (فيلم)",
+        "バンビ (映画)",
+        "小鹿斑比",
+        "밤비" .
+
+<http://dbpedia.org/resource/Barbie_in_the_Nutcracker> a custom:Movie ;
+    custom:title "Barbie and the Nutcracker",
+        "Barbie dans Casse-noisette",
+        "Barbie e lo schiaccianoci",
+        "Barbie i Nötknäpparen",
+        "Barbie in De Notenkraker",
+        "Barbie in The Nutcracker",
+        "Barbie in the Nutcracker",
+        "Barbie in: Der Nussknacker",
+        "Barbie w Dziadku do orzechów",
+        "Η Barbie στον Καρυοθραύστη",
+        "Барби и Щелкунчик",
+        "バービーのくるみ割り人形",
+        "芭比與胡桃鉗的夢幻之旅",
+        "바비의 호두까기 인형" .
+
+<http://dbpedia.org/resource/Black_Beauty_(1971_film)> a custom:Movie ;
+    custom:title "Bellesa negra",
+        "Black Beauty (1971 film)",
+        "Black Beauty (1971)",
+        "Criniera selvaggia",
+        "Prince noir (film, 1971)" .
+
+<http://dbpedia.org/resource/Black_Beauty_(1994_film)> a custom:Movie ;
+    custom:title "Black Beauty (1994 film)",
+        "Black Beauty (1994)",
+        "Black Beauty (film 1994)",
+        "Black Beauty (film, 1994)",
+        "Black Beauty (película de 1994)",
+        "Prince noir (film, 1994)",
+        "Чёрный Красавец (фильм, 1994)",
+        "黒馬物語 (1994年の映画)",
+        "블랙 뷰티 (1994년 영화)" .
+
+<http://dbpedia.org/resource/Blinky_Bill_(film)> a custom:Movie ;
+    custom:title "Blinky Bill (film)" .
+
+<http://dbpedia.org/resource/Blood_&_Chocolate_(film)> a custom:Movie ;
+    custom:title "Blood & Chocolate",
+        "Blood & Chocolate (film)",
+        "Blood & Chocolate (película)",
+        "Blood and Chocolate",
+        "Blood and Chocolate (film)",
+        "Krev jako čokoláda",
+        "Krew jak czekolada",
+        "La marca del llop",
+        "Le Goût du sang",
+        "Кровь и шоколад" .
+
+<http://dbpedia.org/resource/Bridge_to_Terabithia_(1985_film)> a custom:Movie ;
+    custom:title "Bridge to Terabithia (1985 film)",
+        "Bridge to Terabithia (film 1985)" .
+
+<http://dbpedia.org/resource/Bridge_to_Terabithia_(2007_film)> a custom:Movie ;
+    custom:title "Bridge to Terabithia",
+        "Bridge to Terabithia (2007 film)",
+        "Bridge to Terabithia (película de 2007)",
+        "Bron till Terabitia (film)",
+        "Brücke nach Terabithia",
+        "Le Secret de Terabithia",
+        "Most do Terabithii",
+        "Un ponte per Terabithia (film 2007)",
+        "Η Γέφυρα για την Τεραμπίθια",
+        "Мост в Терабитию (фильм, 2007)",
+        "Міст у Терабітію (фільм)",
+        "جسر إلى تيرابيثيا",
+        "テラビシアにかける橋 (2007年の映画)",
+        "尋找仙境之橋 (2007年電影)",
+        "비밀의 숲 테라비시아 (2007년 영화)" .
+
+<http://dbpedia.org/resource/Bridge_to_Terabithia_(2007_movie)> a custom:Movie ;
+    custom:title "Bridge to Terabithia (2007 movie)" .
+
+<http://dbpedia.org/resource/Busters_verden> a custom:Movie ;
+    custom:title "Busters verden" .
+
+<http://dbpedia.org/resource/Captain_January_(1924_film)> a custom:Movie ;
+    custom:title "Capitaine Janvier (film, 1924)",
+        "Capitan Baby",
+        "Captain January (1924 film)",
+        "Captain January (pel·lícula de 1924)" .
+
+<http://dbpedia.org/resource/Captain_January_(1936_film)> a custom:Movie ;
+    custom:title "Capitaine Janvier (film, 1936)",
+        "Capitan Gennaio",
+        "Captain January",
+        "Captain January (1936 film)",
+        "Moja gwiazdeczka",
+        "Shirley Ahoi!",
+        "テンプルの燈台守",
+        "캡틴 재뉴어리" .
+
+<http://dbpedia.org/resource/Cedie> a custom:Movie ;
+    custom:title "Cedie" .
+
+<http://dbpedia.org/resource/Charlotte's_Web_(1973_film)> a custom:Movie ;
+    custom:title "Charlotte's Web (1973 film)",
+        "Charlotte's Web (1973)",
+        "Charlotte's Web (1973ko filma)",
+        "Charlotte's Web (film 1973)",
+        "Charlotte's Web (filmo de 1973)",
+        "Charlotte's Web (película de 1973)",
+        "Charlotte's Web (scannán 1973)",
+        "Fantastiska Wilbur (film)",
+        "La meravigliosa, stupenda storia di Carlotta e del porcellino Wilbur",
+        "La teranyina de la Carlota (pel·lícula de 1973)",
+        "Le Petit Monde de Charlotte (film, 1973)",
+        "Pajęczyna Charlotty (film 1973)",
+        "Zuckermanns Farm – Wilbur im Glück",
+        "Šarlotina pavučinka (film, 1973)",
+        "Павутиння Шарлотти (мультфільм 1973)",
+        "Паутина Шарлотты (мультфильм)",
+        "شبكة شارلوت (فيلم 1973)",
+        "シャーロットのおくりもの (1973年の映画)",
+        "夏洛特的网 (1973年电影)",
+        "샬롯의 거미줄 (1973년 영화)" .
+
+<http://dbpedia.org/resource/Charlotte's_Web_(2006_film)> a custom:Movie ;
+    custom:title "Charlotte's Web (2006 film)",
+        "Charlotte's Web (2006)",
+        "Charlotte's Web (2006ko filma)",
+        "Charlotte's Web (film 2006)",
+        "Charlotte's Web (película de 2006)",
+        "Charlotte's Web (scannán 2006)",
+        "La tela di Carlotta (film)",
+        "La teranyina de la Carlota (pel·lícula de 2006)",
+        "Le Petit Monde de Charlotte (film, 2006)",
+        "Min vän Charlotte (film, 2006)",
+        "Pajęczyna Charlotty (film 2006)",
+        "Schweinchen Wilbur und seine Freunde",
+        "Павутиння Шарлотти (фільм, 2006)",
+        "Паутина Шарлотты (фильм)",
+        "شبكة شارلوت (فيلم 2006)",
+        "シャーロットのおくりもの (2006年の映画)",
+        "夏洛特的网 (2006年电影)",
+        "샬롯의 거미줄 (2006년 영화)" .
+
+<http://dbpedia.org/resource/Cheburashka_(film)> a custom:Movie ;
+    custom:title "Cheburashka (film)" .
+
+<http://dbpedia.org/resource/Chitty_Chitty_Bang_Bang> a custom:Movie ;
+    custom:title "Chitty Chitty Bang Bang",
+        "Chitty Chitty Bang Bang (film)",
+        "Chitty Chitty Bang Bang (film, 1968)",
+        "Chitty Chitty Bang Bang (filme)",
+        "Citty Citty Bang Bang",
+        "Nasz cudowny samochodzik",
+        "Tschitti Tschitti Bäng Bäng (Film)",
+        "チキ・チキ・バン・バン",
+        "飛天萬能車",
+        "치티치티뱅뱅 (영화)" .
+
+<http://dbpedia.org/resource/Clifford's_Really_Big_Movie> a custom:Movie ;
+    custom:title "Clifford et ses amis acrobates",
+        "Clifford's Really Big Movie",
+        "Clifford: Wielka przygoda",
+        "Велике кіно Кліффорда",
+        "فيلم كليفورد الكبير حقا",
+        "クリフォード ザ・ムービー",
+        "클리포즈 리얼리 빅 무비" .
+
+<http://dbpedia.org/resource/Cloudy_with_a_Chance_of_Meatballs_(film)> a custom:Movie ;
+    custom:title "Cloudy with a Chance of Meatballs",
+        "Cloudy with a Chance of Meatballs (film)",
+        "Cloudy with a Chance of Meatballs (filme)",
+        "Det regnar köttbullar",
+        "Klopsiki i inne zjawiska pogodowe",
+        "Piovono polpette",
+        "Pluja de mandonguilles",
+        "Tempête de boulettes géantes",
+        "Wolkig mit Aussicht auf Fleischbällchen",
+        "Zataženo, občas trakaře",
+        "Βρέχει Κεφτέδες",
+        "Мінлива хмарність, часом фрикадельки",
+        "Облачно, возможны осадки в виде фрикаделек",
+        "غائم مع فرصة لتساقط كرات اللحم",
+        "くもりときどきミートボール",
+        "食破天驚",
+        "하늘에서 음식이 내린다면" .
+
+<http://dbpedia.org/resource/Comet_in_Moominland_(film)> a custom:Movie ;
+    custom:title "Comet in Moominland (film)",
+        "Comète au pays des Moumines",
+        "Komet im Mumintal (Film)",
+        "Kometa nad Doliną Muminków (film)",
+        "Kometen kommer (film)",
+        "Комета у Мумі-долі",
+        "楽しいムーミン一家 ムーミン谷の彗星" .
+
+<http://dbpedia.org/resource/Confessions_of_a_Teenage_Drama_Queen> a custom:Movie ;
+    custom:title "Bekenntnisse einer Highschool-Diva",
+        "Confessions of a Teenage Drama Queen",
+        "Le Journal intime d'une future star",
+        "Quanto è difficile essere teenager!",
+        "Tonårsliv",
+        "Zpověď královny střední školy",
+        "Звезда сцены",
+        "اعترافات ملكة الدراما المراهقة",
+        "彼女は夢見るドラマクイーン",
+        "드라마 퀸" .
+
+<http://dbpedia.org/resource/Curious_George_(film)> a custom:Movie ;
+    custom:title "Ciekawski George (film)",
+        "Coco, der neugierige Affe",
+        "Curioso come George (film)",
+        "Curious George",
+        "Curious George (film)",
+        "George, o Curioso",
+        "Georges le petit curieux",
+        "Jorge el curioso (película)",
+        "Любопытный Джордж",
+        "جورج الفضولي",
+        "おさるのジョージ (映画)",
+        "好奇的乔治",
+        "호기심 많은 조지 (영화)" .
+
+<http://dbpedia.org/resource/Dadnapped> a custom:Movie ;
+    custom:title "Dadnapped",
+        "Die Entführung meines Vaters",
+        "Hitta Pappa",
+        "SOS Daddy",
+        "Tatastrofa",
+        "Un papà da salvare",
+        "Папохищение" .
+
+<http://dbpedia.org/resource/Danny,_the_Champion_of_the_World_(film)> a custom:Movie ;
+    custom:title "Danny, campió del món",
+        "Danny, le champion du monde",
+        "Danny, the Champion of the World (film)" .
+
+<http://dbpedia.org/resource/De_5_i_fedtefadet> a custom:Movie ;
+    custom:title "De 5 i fedtefadet" .
+
+<http://dbpedia.org/resource/De_Avonturen_van_Pietje_Bell> a custom:Movie ;
+    custom:title "De Avonturen van Pietje Bell",
+        "De avonturen van Pietje Bell" .
+
+<http://dbpedia.org/resource/Diary_of_a_Wimpy_Kid_(film)> a custom:Movie ;
+    custom:title "Diary of a Wimpy Kid (film)" .
+
+<http://dbpedia.org/resource/Doctor_Dolittle_(film)> a custom:Movie ;
+    custom:title "Doctor Dolittle (film)" .
+
+<http://dbpedia.org/resource/Dot_Goes_to_Hollywood> a custom:Movie ;
+    custom:title "Dot Goes to Hollywood",
+        "Dot jedzie do Hollywood" .
+
+<http://dbpedia.org/resource/Dr._Seuss'_How_the_Grinch_Stole_Christmas_(film)> a custom:Movie ;
+    custom:title "Dr. Seuss' How the Grinch Stole Christmas (film)" .
+
+<http://dbpedia.org/resource/Dumbo> a custom:Movie ;
+    custom:title "Dombo",
+        "Dumbo",
+        "Dumbo (1941)",
+        "Dumbo (1941eko filma)",
+        "Dumbo (film, 1941)",
+        "Dumbo (pel·lícula de 1941)",
+        "Dumbo (película de 1941)",
+        "Dumbo - L'elefante volante",
+        "Ντάμπο, το ελεφαντάκι",
+        "Дамбо",
+        "دمبو",
+        "ダンボ",
+        "小飞象",
+        "덤보" .
+
+<http://dbpedia.org/resource/Dustbin_Baby_(film)> a custom:Movie ;
+    custom:title "Dustbin Baby",
+        "Dustbin Baby (film)",
+        "垃圾箱里的婴儿" .
+
+<http://dbpedia.org/resource/Ella_Enchanted_(film)> a custom:Movie ;
+    custom:title "Ella Enchanted",
+        "Ella Enchanted (film)",
+        "Ella Enchanted - Il magico mondo di Ella",
+        "Ella au pays enchanté",
+        "Ella den förtrollade",
+        "Ella zaklęta",
+        "Ella – Verflixt & zauberhaft",
+        "Zakletá Ella",
+        "Заколдованная Элла",
+        "Зачарована Елла (фільм)",
+        "アン・ハサウェイ 魔法の国のプリンセス",
+        "魔法灰姑娘 (2004年电影)",
+        "엘라 인챈티드" .
+
+<http://dbpedia.org/resource/Eloise_at_Christmastime> a custom:Movie ;
+    custom:title "Eloise a Natale",
+        "Eloise at Christmas time",
+        "Eloise at Christmastime" .
+
+<http://dbpedia.org/resource/Eloise_at_the_Plaza> a custom:Movie ;
+    custom:title "Eloise al Plaza",
+        "Eloise at the Plaza" .
+
+<http://dbpedia.org/resource/Famous_Five_(film)> a custom:Movie ;
+    custom:title "Famous Five (film)",
+        "Fünf Freunde",
+        "Fünf Freunde (2012)",
+        "I fantastici 5 (film)",
+        "Le Club des 5, le film" .
+
+<http://dbpedia.org/resource/Father_Christmas_(1991_film)> a custom:Movie ;
+    custom:title "Father Christmas (1991 film)",
+        "Дед Мороз (мультфильм)" .
+
+<http://dbpedia.org/resource/Five_Have_a_Mystery_to_Solve_(film)> a custom:Movie ;
+    custom:title "Five Have a Mystery to Solve",
+        "Five Have a Mystery to Solve (film)" .
+
+<http://dbpedia.org/resource/Five_on_a_Treasure_Island_(film)> a custom:Movie ;
+    custom:title "Die Sache mit der Schatzinsel",
+        "Five on a Treasure Island (film)" .
+
+<http://dbpedia.org/resource/Franklin's_Magic_Christmas> a custom:Movie ;
+    custom:title "Czarodziejskie święta Franklina",
+        "Franklin's Magic Christmas",
+        "Le Noël magique de Franklin" .
+
+<http://dbpedia.org/resource/Frode_og_alle_de_andre_rødder> a custom:Movie ;
+    custom:title "Frode og alle de andre rødder" .
+
+<http://dbpedia.org/resource/From_Time_to_Time_(film)> a custom:Movie ;
+    custom:title "From Time to Time",
+        "From Time to Time (film)",
+        "Il segreto di Green Knowe - From Time to Time",
+        "Le Secret de Green Knowe",
+        "Из времени во время",
+        "Час від часу (фільм)" .
+
+<http://dbpedia.org/resource/From_the_Mixed-Up_Files_of_Mrs._Basil_E._Frankweiler_(1973_film)> a custom:Movie ;
+    custom:title "From the Mixed-Up Files of Mrs. Basil E. Frankweiler (1973 film)",
+        "Il segreto della vecchia signora" .
+
+<http://dbpedia.org/resource/From_the_Mixed-Up_Files_of_Mrs._Basil_E._Frankweiler_(1995_film)> a custom:Movie ;
+    custom:title "From the Mixed-Up Files of Mrs. Basil E. Frankweiler (1995 film)" .
+
+<http://dbpedia.org/resource/Frække_Frida_og_de_frygtløse_spioner> a custom:Movie ;
+    custom:title "Frække Frida og de frygtløse spioner" .
+
+<http://dbpedia.org/resource/Fungus_the_Bogeyman> a custom:Movie ;
+    custom:title "Fungus the Bogeyman",
+        "Fungus, der Bogeymann",
+        "Грибок-Страшилище" .
+
+<http://dbpedia.org/resource/Gangsta_Granny_(film)> a custom:Movie ;
+    custom:title "Babcia rabuś",
+        "Gangsta Granny (film)" .
+
+<http://dbpedia.org/resource/Get_a_Clue_(1997_film)> a custom:Movie ;
+    custom:title "Get a Clue (1997 film)" .
+
+<http://dbpedia.org/resource/Gift_of_the_Night_Fury> a custom:Movie ;
+    custom:title "Drachen – Ein Geschenk von Nachtschatten",
+        "Dragons - Il dono del drago",
+        "Dragons: Gift of the Night Fury",
+        "Gift of the Night Fury",
+        "Le Cadeau du Furie Nocturne",
+        "夜煞的禮物",
+        "나이트 퓨리의 선물" .
+
+<http://dbpedia.org/resource/Goosebumps_(film)> a custom:Movie ;
+    custom:title "Chair de poule, le film",
+        "Goosebumps (film)",
+        "Goosebumps (filme)",
+        "Goosebumps (filmo)",
+        "Goosebumps (película)",
+        "Gänsehaut (2015)",
+        "Gęsia skórka (film 2015)",
+        "Piccoli brividi (film)",
+        "Pànic (pel·lícula de 2015)",
+        "Страшилки (фільм)",
+        "Ужастики (фильм)",
+        "صرخة الرعب (فيلم)",
+        "グースバンプス モンスターと秘密の書",
+        "怪物遊戲",
+        "구스범스 (영화)" .
+
+<http://dbpedia.org/resource/Granpa> a custom:Movie ;
+    custom:title "Granpa" .
+
+<http://dbpedia.org/resource/Harriet_the_Spy_(film)> a custom:Movie ;
+    custom:title "Harriet la Espía",
+        "Harriet la petite espionne",
+        "Harriet szpieg",
+        "Harriet the Spy",
+        "Harriet the Spy (film)",
+        "Harriet, la spia",
+        "Η Μικρή Κατάσκοπος",
+        "هارييت الجاسوسة",
+        "ハリエットのスパイ大作戦",
+        "꼬마 스파이 해리" .
+
+<http://dbpedia.org/resource/Here_Come_the_Littles> a custom:Movie ;
+    custom:title "Here Come the Littles" .
+
+<http://dbpedia.org/resource/Higglety_Pigglety_Pop!_or_There_Must_Be_More_to_Life> a custom:Movie ;
+    custom:title "Higglety Pigglety Pop! V životě musí být něco víc, nežli mít vše",
+        "Higglety Pigglety Pop! or There Must Be More to Life" .
+
+<http://dbpedia.org/resource/His_Majesty,_the_Scarecrow_of_Oz> a custom:Movie ;
+    custom:title "His Majesty, the Scarecrow of Oz",
+        "Il mago di Oz (film 1914)" .
+
+<http://dbpedia.org/resource/Holes_(film)> a custom:Movie ;
+    custom:title "Das Geheimnis von Green Lake",
+        "Díry",
+        "Ett hål om dagen (film)",
+        "Holes (film)",
+        "Holes (filme)",
+        "Holes (película)",
+        "Holes - Buchi nel deserto",
+        "Kto pod kim dołki kopie...",
+        "La Morsure du lézard",
+        "Клад (фильм, 2003)",
+        "حفر (فيلم)",
+        "別有洞天",
+        "穴/HOLES",
+        "홀즈" .
+
+<http://dbpedia.org/resource/Hotel_for_Dogs_(film)> a custom:Movie ;
+    custom:title "Das Hundehotel",
+        "Hotel Bau",
+        "Hotel dla psów",
+        "Hotel for Dogs",
+        "Hotel for Dogs (film)",
+        "Hotel para perros",
+        "Hotel pro psy",
+        "Hundpensionatet",
+        "Palace pour chiens",
+        "Отель для собак",
+        "فندق للكلاب (فيلم)",
+        "강아지 호텔" .
+
+<http://dbpedia.org/resource/How_to_Eat_Fried_Worms_(film)> a custom:Movie ;
+    custom:title "Come mangiare i vermi fritti",
+        "Comment manger 10 vers de terre en une journée",
+        "How to Eat Fried Worms",
+        "How to Eat Fried Worms (film)",
+        "كيف تأكل الديدان المقلية (فيلم)" .
+
+<http://dbpedia.org/resource/How_to_Train_Your_Dragon_(film)> a custom:Movie ;
+    custom:title "Com ensinistrar un drac",
+        "Cómo entrenar a tu dragón (película)",
+        "Drachenzähmen leicht gemacht",
+        "Dragon Trainer",
+        "Dragons (film, 2010)",
+        "Draktränaren",
+        "How to Train Your Dragon",
+        "How to Train Your Dragon (film)",
+        "How to Train Your Dragon (filme)",
+        "Jak vycvičit draka (film)",
+        "Jak wytresować smoka",
+        "Πώς να εκπαιδεύσετε το δράκο σας",
+        "Как приручить дракона",
+        "Як приборкати дракона",
+        "كيف تروض تنينك",
+        "ヒックとドラゴン (映画)",
+        "馴龍高手",
+        "드래곤 길들이기 (영화)" .
+
+<http://dbpedia.org/resource/How_to_Train_Your_Dragon_2> a custom:Movie ;
+    custom:title "Cómo entrenar a tu dragón 2",
+        "Drachenzähmen leicht gemacht 2",
+        "Dragon Trainer 2",
+        "Dragons 2",
+        "Draktränaren 2",
+        "How to Train Your Dragon 2",
+        "Jak vycvičit draka 2",
+        "Jak wytresować smoka 2",
+        "Πώς να εκπαιδεύσετε το δράκο σας 2",
+        "Как приручить дракона 2",
+        "Як приборкати дракона 2",
+        "كيف تروض تنينك 2",
+        "ヒックとドラゴン2",
+        "驯龙高手2",
+        "드래곤 길들이기 2" .
+
+<http://dbpedia.org/resource/I_Want_a_Dog_(film)> a custom:Movie ;
+    custom:title "I Want a Dog (film)" .
+
+<http://dbpedia.org/resource/Ida_Makes_a_Movie> a custom:Movie ;
+    custom:title "Ida Makes a Movie" .
+
+<http://dbpedia.org/resource/Impy's_Island> a custom:Movie ;
+    custom:title "Impy e il mistero dell'isola magica",
+        "Impy's Island",
+        "Les Aventures de Impy le Dinosaure",
+        "Urmel aus dem Eis",
+        "Urmel aus dem Eis (2006)",
+        "Wyspa dinozaura",
+        "Динозаврик Урмель" .
+
+<http://dbpedia.org/resource/Johnny_Tremain_(film)> a custom:Movie ;
+    custom:title "I rivoltosi di Boston",
+        "Johnny Tremain",
+        "Johnny Tremain (film)" .
+
+<http://dbpedia.org/resource/Journey_Back_to_Oz> a custom:Movie ;
+    custom:title "Journey Back to Oz",
+        "Regreso a la Tierra de Oz",
+        "Ritorno a Oz" .
+
+<http://dbpedia.org/resource/Jumanji> a custom:Movie ;
+    custom:title "Jumanji",
+        "Jumanji (film)",
+        "Jumanji (film, 1995)",
+        "Jumanji (película)",
+        "Джуманджи (фильм)",
+        "Джуманджі (фільм, 1995)",
+        "جومانجي (فيلم)",
+        "ジュマンジ",
+        "逃出魔幻紀",
+        "쥬만지" .
+
+<http://dbpedia.org/resource/Just_William's_Luck_(film)> a custom:Movie ;
+    custom:title "Just William's Luck (film)" .
+
+<http://dbpedia.org/resource/Just_William_(film)> a custom:Movie ;
+    custom:title "Just William (film)" .
+
+<http://dbpedia.org/resource/Keep_Off> a custom:Movie ;
+    custom:title "Afblijven (film)",
+        "Keep Off" .
+
+<http://dbpedia.org/resource/Kiki's_Delivery_Service> a custom:Movie ;
+    custom:title "Doručovací služba čarodějky Kiki",
+        "Kiki - Consegne a domicilio",
+        "Kiki la petite sorcière",
+        "Kiki's Delivery Service",
+        "Kiki's vliegende koeriersdienst",
+        "Kiki, l'aprenent de bruixa",
+        "Kikis expressbud",
+        "Kikis kleiner Lieferservice",
+        "Majo no Takkyuubin",
+        "Majo no Takkyūbin",
+        "Majo no takkyūbin",
+        "Podniebna poczta Kiki",
+        "Ведьмина служба доставки",
+        "Служба доставки Кікі, юної відьми",
+        "كيكي لخدمة التوصيل",
+        "魔女の宅急便 (1989年の映画)",
+        "魔女宅急便",
+        "마녀 배달부 키키" .
+
+<http://dbpedia.org/resource/Knerten> a custom:Movie ;
+    custom:title "Knerten" .
+
+<http://dbpedia.org/resource/Laura's_Star> a custom:Movie ;
+    custom:title "La estrella de Laura",
+        "La stella di Laura",
+        "Laura's Star",
+        "Laura's Ster",
+        "Lauras Stern (Film)",
+        "Lauras stjärna (film)",
+        "Moja przyjaciółka Gwiazdka",
+        "로라의 별" .
+
+<http://dbpedia.org/resource/Leafie,_A_Hen_into_the_Wild> a custom:Movie ;
+    custom:title "Leafie - La storia di un amore",
+        "Leafie, A Hen into the Wild",
+        "ديزي دجاجة في البرية",
+        "庭を出ためんどり (映画)",
+        "마당을 나온 암탉 (영화)" .
+
+<http://dbpedia.org/resource/Legend_of_the_Boneknapper_Dragon> a custom:Movie ;
+    custom:title "La leggenda del drago Rubaossa",
+        "La leyenda del dragón rompehuesos",
+        "Legend of the Boneknapper Dragon",
+        "Legenda o smoku Gnatochrupie",
+        "骨碎龍傳說",
+        "본내퍼 드래곤의 전설" .
+
+<http://dbpedia.org/resource/Lemonade_Mouth_(film)> a custom:Movie ;
+    custom:title "Lemonade Mouth",
+        "Lemonade Mouth (film)",
+        "Lemonade Mouth (téléfilm)",
+        "Lemonade Mouth – Die Geschichte einer Band",
+        "Lemoniada Gada",
+        "Παγωμένη λεμονάδα",
+        "Лимонадний голос",
+        "Лимонадный рот",
+        "レモネード・マウス",
+        "레모네이드 마우스" .
+
+<http://dbpedia.org/resource/Lemony_Snicket's_A_Series_of_Unfortunate_Events> a custom:Movie ;
+    custom:title "Lemony Snicket - Una serie di sfortunati eventi",
+        "Lemony Snicket – Rätselhafte Ereignisse",
+        "Lemony Snicket's A Series of Unfortunate Events",
+        "Lemony Snicket: Seria niefortunnych zdarzeń",
+        "Lemony Snickets berättelse om syskonen Baudelaires olycksaliga liv",
+        "Les Désastreuses Aventures des orphelins Baudelaire (film)",
+        "Un seguit de desgràcies catastròfiques de Lemony Snicket",
+        "Řada nešťastných příhod (film)",
+        "Лемони Сникет: 33 несчастья (фильм)",
+        "Лемоні Снікет: 33 нещастя",
+        "ليموني سنيكتس: سلسلة من الأحداث المأساوية",
+        "レモニー・スニケットの世にも不幸せな物語",
+        "雷蒙·斯尼奇的不幸历险",
+        "레모니 스니켓의 위험한 대결" .
+
+<http://dbpedia.org/resource/Lion_of_Oz> a custom:Movie ;
+    custom:title "Le Lion d'Oz",
+        "Lion of Oz" .
+
+<http://dbpedia.org/resource/Little_Big_Girl_(film)> a custom:Movie ;
+    custom:title "Little Big Girl (film)",
+        "Tinke",
+        "Tinke – Kleines starkes Mädchen",
+        "Тинке, маленькая волчица" .
+
+<http://dbpedia.org/resource/Little_Black_Sambo_(film)> a custom:Movie ;
+    custom:title "Little Black Sambo",
+        "Little Black Sambo (film)" .
+
+<http://dbpedia.org/resource/Little_House_on_the_Prairie_(film)> a custom:Movie ;
+    custom:title "Little House on the Prairie (film)" .
+
+<http://dbpedia.org/resource/Little_Women_(1933_film)> a custom:Movie ;
+    custom:title "As Quatro Irmãs",
+        "Donetes (pel·lícula de 1933)",
+        "Les Quatre Filles du docteur March (film, 1933)",
+        "Little Women (1933 film)",
+        "Little Women (1933)",
+        "Little Women (1933ko filma)",
+        "Little Women (film 1933)",
+        "Little Women (película de 1933)",
+        "Małe kobietki (film 1933)",
+        "Piccole donne (film 1933)",
+        "Unga kvinnor (film, 1933)",
+        "Vier Schwestern (Film)",
+        "Маленькие женщины (фильм, 1933)",
+        "Маленькі жінки (фільм, 1933)",
+        "نساء صغيرات (فيلم 1933)",
+        "小婦人 (1933年電影)",
+        "若草物語 (1933年の映画)",
+        "작은 아씨들 (1933년 영화)" .
+
+<http://dbpedia.org/resource/Little_Women_(1949_film)> a custom:Movie ;
+    custom:title "Donetes (pel·lícula de 1949)",
+        "Kleine tapfere Jo",
+        "Les Quatre Filles du docteur March (film, 1949)",
+        "Little Women (1949 film)",
+        "Little Women (1949)",
+        "Little Women (1949ko filma)",
+        "Małe kobietki (film 1949)",
+        "Mujercitas (película de 1949)",
+        "Piccole donne (film 1949)",
+        "Unga kvinnor (film, 1949)",
+        "Маленькие женщины (фильм, 1949)",
+        "Маленькі жінки (фільм, 1949)",
+        "نساء صغيرات (فيلم)",
+        "若草物語 (1949年の映画)",
+        "작은 아씨들 (1949년 영화)" .
+
+<http://dbpedia.org/resource/Little_Women_(1978_film)> a custom:Movie ;
+    custom:title "Little Women (1978 film)" .
+
+<http://dbpedia.org/resource/Little_Women_(1994_film)> a custom:Movie ;
+    custom:title "Betty und ihre Schwestern",
+        "Donetes (pel·lícula de 1994)",
+        "Les Quatre Filles du docteur March (film, 1994)",
+        "Little Women (1994 film)",
+        "Little Women (1994)",
+        "Little Women (1994ko filma)",
+        "Little Women (film 1994)",
+        "Malé ženy (film, 1994)",
+        "Małe kobietki (film 1994)",
+        "Mujercitas (película de 1994)",
+        "Piccole donne (film 1994)",
+        "Unga kvinnor (film, 1994)",
+        "Маленькие женщины (фильм, 1994)",
+        "Маленькі жінки (фільм, 1994)",
+        "نساء صغيرات (فيلم 1994)",
+        "小婦人 (1994年電影)",
+        "若草物語 (1994年の映画)",
+        "작은 아씨들 (1994년 영화)" .
+
+<http://dbpedia.org/resource/Madeline_(1998_film)> a custom:Movie ;
+    custom:title "Madeline",
+        "Madeline (1998 film)",
+        "Madeline (1998)",
+        "Madeline (film, 1998)",
+        "Madeline (película de 1998)",
+        "Madeline - Il diavoletto della scuola",
+        "マドレーヌ (1998年の映画)" .
+
+<http://dbpedia.org/resource/Maniac_Magee_(film)> a custom:Movie ;
+    custom:title "Maniac Magee",
+        "Maniac Magee (film)" .
+
+<http://dbpedia.org/resource/Mars_Needs_Moms> a custom:Movie ;
+    custom:title "Mars Needs Moms",
+        "Matki w mackach Marsa",
+        "Milo mot Mars",
+        "Milo su Marte",
+        "Milo sur Mars",
+        "Milo und Mars",
+        "Máma mezi Marťany",
+        "Άρης Καλεί Μαμά",
+        "Мами застрягли на Марсі",
+        "Тайна красной планеты",
+        "ميلو ورحلة الإنقاذ",
+        "少年マイロの火星冒険記3D",
+        "火星需要妈妈",
+        "화성은 엄마가 필요해" .
+
+<http://dbpedia.org/resource/Mary_Poppins_(film)> a custom:Movie ;
+    custom:title "Mary Poppins",
+        "Mary Poppins (Film)",
+        "Mary Poppins (film)",
+        "Mary Poppins (filme)",
+        "Mary Poppins (filmo de 1964)",
+        "Mary Poppins (película)",
+        "Mary Poppins (scannán)",
+        "Μαίρη Πόππινς (ταινία)",
+        "Мері Поппінс (фільм)",
+        "Мэри Поппинс (фильм)",
+        "ماري بوبينز (فيلم)",
+        "メリー・ポピンズ",
+        "歡樂滿人間 (電影)",
+        "메리 포핀스 (영화)" .
+
+<http://dbpedia.org/resource/Matilda_(1996_film)> a custom:Movie ;
+    custom:title "Matilda (1996 film)",
+        "Matilda (1996)",
+        "Matilda (1996ko filma)",
+        "Matilda (film 1996)",
+        "Matilda (film)",
+        "Matilda (film, 1996)",
+        "Matilda (filme)",
+        "Matilda (pel·lícula de 1996)",
+        "Matilda (película)",
+        "Matilda 6 mitica",
+        "Matylda (film 1996)",
+        "Матильда (фильм, 1996)",
+        "Матильда (фільм, 1996)",
+        "ماتيلدا (فيلم 1996)",
+        "マチルダ (映画)",
+        "小魔女 (电影)",
+        "마틸다 (1996년 영화)" .
+
+<http://dbpedia.org/resource/Meet_the_Robinsons> a custom:Movie ;
+    custom:title "Bienvenue chez les Robinson",
+        "Descobrint els Robinsons",
+        "Familjen Robinson",
+        "I Robinson - Una famiglia spaziale",
+        "Meet the Robinsons",
+        "Robinsonovi",
+        "Rodzinka Robinsonów",
+        "Triff die Robinsons",
+        "Γνωρίστε τους Ρόμπινσον",
+        "В гости к Робинсонам",
+        "Секрет Робінсонів",
+        "عائلة ربسوس (فيلم 2007)",
+        "ルイスと未来泥棒",
+        "未來小子 (動畫)",
+        "로빈슨 가족" .
+
+<http://dbpedia.org/resource/Miss_Spider's_Sunny_Patch_Kids> a custom:Movie ;
+    custom:title "Dzieci pani Pająkowej ze Słonecznej Doliny",
+        "Miss Spider's Sunny Patch Kids" .
+
+<http://dbpedia.org/resource/Misty_(film)> a custom:Movie ;
+    custom:title "Misty (film)" .
+
+<http://dbpedia.org/resource/Mole's_Christmas> a custom:Movie ;
+    custom:title "Mole's Christmas" .
+
+<http://dbpedia.org/resource/Mrs._Doubtfire> a custom:Movie ;
+    custom:title "Madame Doubtfire",
+        "Mrs. Doubtfire",
+        "Mrs. Doubtfire - Mammo per sempre",
+        "Mrs. Doubtfire – Das stachelige Kindermädchen",
+        "Mrs. Doubtfire – Táta v sukni",
+        "Pani Doubtfire",
+        "Välkommen Mrs. Doubtfire",
+        "Η Κυρία Ντάουτφαϊερ",
+        "Миссис Даутфайр",
+        "Місис Даутфайр",
+        "السيدة داوتفاير (فيلم)",
+        "ミセス・ダウト",
+        "窈窕奶爸",
+        "미세스 다웃파이어" .
+
+<http://dbpedia.org/resource/Muppet_Treasure_Island> a custom:Movie ;
+    custom:title "I Muppet nell'isola del tesoro",
+        "L'Île au trésor des Muppets",
+        "Mupparna på skattkammarön",
+        "Muppet Treasure Island",
+        "Muppets – Die Schatzinsel",
+        "Остров сокровищ маппетов",
+        "マペットの宝島",
+        "머펫의 보물섬" .
+
+<http://dbpedia.org/resource/My_Dog_Skip_(film)> a custom:Movie ;
+    custom:title "Il mio cane Skip",
+        "Mein Hund Skip",
+        "Mi perro Skip",
+        "Mon chien Skip",
+        "My Dog Skip",
+        "My Dog Skip (film)",
+        "Mój przyjaciel, Skip",
+        "マイ・ドッグ・スキップ",
+        "家有跳狗",
+        "마이 독 스킵" .
+
+<http://dbpedia.org/resource/Nanny_McPhee> a custom:Movie ;
+    custom:title "Eine zauberhafte Nanny",
+        "Kouzelná chůva Nanny McPhee",
+        "Nanny McPhee",
+        "Nanny McPhee - Tata Matilda",
+        "Niania (film 2005)",
+        "Моя жахлива няня",
+        "Моя ужасная няня",
+        "ナニー・マクフィーの魔法のステッキ",
+        "魔法保姆麥克菲",
+        "내니 맥피: 우리 유모는 마법사" .
+
+<http://dbpedia.org/resource/Nerawareta_Gakuen> a custom:Movie ;
+    custom:title "Nerawareta Gakuen" .
+
+<http://dbpedia.org/resource/Night_at_the_Museum> a custom:Movie ;
+    custom:title "La Nuit au musée",
+        "Nachts im Museum",
+        "Natt på museet",
+        "Night at the Museum",
+        "Noc v muzeu",
+        "Noc w muzeum",
+        "Una notte al museo",
+        "Ночь в музее",
+        "Ніч у музеї",
+        "ليلة في المتحف (فيلم)",
+        "ナイト ミュージアム",
+        "博物館驚魂夜",
+        "박물관이 살아있다!" .
+
+<http://dbpedia.org/resource/Old_Khottabych> a custom:Movie ;
+    custom:title "Der Zauberer aus der Flasche",
+        "Dziadek Hassan (film)",
+        "Le Vieux Khottabytch",
+        "Old Khottabych",
+        "Starik Chottabyč",
+        "Старий Хотабич",
+        "Старик Хоттабыч (фильм)" .
+
+<http://dbpedia.org/resource/Old_Yeller_(film)> a custom:Movie ;
+    custom:title "Fidèle Vagabond",
+        "Old Yeller (film)",
+        "Old Yeller klarar allt",
+        "Sein Freund Jello",
+        "Su más fiel amigo",
+        "Zanna Gialla",
+        "黄色い老犬",
+        "올드 옐러" .
+
+<http://dbpedia.org/resource/Paddle_to_the_Sea> a custom:Movie ;
+    custom:title "Paddle to the Sea" .
+
+<http://dbpedia.org/resource/Pinocchio_(1940_film)> a custom:Movie ;
+    custom:title "Pinocchio (1940 film)",
+        "Pinocchio (1940)",
+        "Pinocchio (1940ko filma)",
+        "Pinocchio (film 1940)",
+        "Pinocchio (film, 1940)",
+        "Pinocchio (scannán 1940)",
+        "Pinocho (película de 1940)",
+        "Pinokio (film 1940)",
+        "Pinokjo (filmo de 1940)",
+        "Pinokkio (1940)",
+        "Pinotxo (pel·lícula de 1940)",
+        "Pinóquio (filme)",
+        "Πινόκιο (ταινία, 1940)",
+        "Пиноккио (мультфильм, 1940)",
+        "Піноккіо (мультфільм)",
+        "بينوكيو (فيلم 1940)",
+        "ピノキオ (1940年の映画)",
+        "木偶奇遇记 (电影)",
+        "피노키오 (1940년 영화)" .
+
+<http://dbpedia.org/resource/Pinocchio_(1972_film)> a custom:Movie ;
+    custom:title "Pinocchio (1972 film)" .
+
+<http://dbpedia.org/resource/Pinocchio_(2002_film)> a custom:Movie ;
+    custom:title "Pinocchio (2002 film)",
+        "Pinocchio (2002)",
+        "Pinocchio (film 2002)",
+        "Pinocchio (film, 2002)",
+        "Pinocchio (filme de 2002)",
+        "Pinocho (película de 2002)",
+        "Pinokio (film 2002)",
+        "Пиноккио (фильм, 2002)",
+        "ピノッキオ (映画)",
+        "피노키오 (2002년 영화)" .
+
+<http://dbpedia.org/resource/Pinocchio_(2012_film)> a custom:Movie ;
+    custom:title "Pinocchio (2012 film)",
+        "Pinocchio (film 2012)",
+        "Pinocchio (film, 2012)",
+        "피노키오: 당나귀 섬의 비밀" .
+
+<http://dbpedia.org/resource/Pippi_Goes_on_Board_(film)> a custom:Movie ;
+    custom:title "Här kommer Pippi Långstrump (film)",
+        "Pippi Goes on Board (film)",
+        "Pippi gaat van boord",
+        "Pippi geht von Bord" .
+
+<http://dbpedia.org/resource/Pippi_Longstocking_(1969_film)> a custom:Movie ;
+    custom:title "Pippi (film)",
+        "Pippi Langkous (film uit 1969)",
+        "Pippi Langstrumpf (1969)",
+        "Pippi Longstocking (1969 film)" .
+
+<http://dbpedia.org/resource/Pippi_Longstocking_(1997_film)> a custom:Movie ;
+    custom:title "Fifi Brindacier (film)",
+        "Pippi Langkous (film uit 1997)",
+        "Pippi Longstocking (1997 film)",
+        "Pippi Longstocking (film 1997)",
+        "Pippi Långstrump (1997)",
+        "Пеппи Длинныйчулок (мультфильм)",
+        "بيبي لونغستوكنغ (فيلم)",
+        "삐삐 롱스타킹 (1997년 영화)" .
+
+<http://dbpedia.org/resource/Pippi_in_the_South_Seas_(film)> a custom:Movie ;
+    custom:title "Fifi Brindacier et les Pirates",
+        "Pippi Calzelunghe e i pirati di Taka-Tuka",
+        "Pippi Långstrump på de sju haven",
+        "Pippi in Taka-Tuka-Land",
+        "Pippi in Taka-Tukaland",
+        "Pippi in the South Seas (film)",
+        "Pippi w kraju Taka-Tuka" .
+
+<http://dbpedia.org/resource/Pirates_in_Callao> a custom:Movie ;
+    custom:title "Les Pirates du Pacifique",
+        "Piratas en el Callao (película animada)",
+        "Pirates in Callao" .
+
+<http://dbpedia.org/resource/Polleke> a custom:Movie ;
+    custom:title "Polleke" .
+
+<http://dbpedia.org/resource/Polly_(1989_film)> a custom:Movie ;
+    custom:title "Polly (1989 film)" .
+
+<http://dbpedia.org/resource/Pollyanna_(1920_film)> a custom:Movie ;
+    custom:title "Il segreto della felicità (film 1920)",
+        "Pollyanna (1920 film)",
+        "Pollyanna (1920)",
+        "Pollyanna (film, 1920)",
+        "Pollyanna (pel·lícula de 1920)",
+        "Поллианна (фильм, 1920)",
+        "青春の夢 (1920年のパウエル監督の映画)" .
+
+<http://dbpedia.org/resource/Pollyanna_(1960_film)> a custom:Movie ;
+    custom:title "Alle lieben Pollyanna",
+        "Il segreto di Pollyanna",
+        "Pollyanna (1960 film)",
+        "Pollyanna (1960)",
+        "Pollyanna (film, 1960)",
+        "Pollyanna (filme de 1960)",
+        "Pollyanna (película)",
+        "ポリアンナ (1960年の映画)",
+        "폴리아나 (영화)" .
+
+<http://dbpedia.org/resource/Princess_Protection_Program> a custom:Movie ;
+    custom:title "Princess Protection Program",
+        "Prinzessinnen Schutzprogramm",
+        "Program ochrony księżniczek",
+        "Programma protezione principesse",
+        "Projekt Prinsessa",
+        "Программа защиты принцесс",
+        "プリンセス・プロテクション・プログラム",
+        "프린세스 구출 대작전" .
+
+<http://dbpedia.org/resource/Rebecca_of_Sunnybrook_Farm_(1917_film)> a custom:Movie ;
+    custom:title "Petit Démon",
+        "Rebecca of Sunnybrook Farm",
+        "Rebecca of Sunnybrook Farm (1917 film)",
+        "Rebecca of Sunnybrook Farm (1917)",
+        "Rebecca of Sunnybrook Farm (film 1917)",
+        "Rebecca of Sunnybrook Farm (pel·lícula de 1917)",
+        "Ребекка з ферми Саннібрук (фільм, 1917)",
+        "Ребекка с фермы Саннибрук (фильм, 1917)" .
+
+<http://dbpedia.org/resource/Rebecca_of_Sunnybrook_Farm_(1932_film)> a custom:Movie ;
+    custom:title "Rebecca of Sunnybrook Farm (1932 film)",
+        "Rebecca of Sunnybrook Farm (film 1932)" .
+
+<http://dbpedia.org/resource/Rebecca_of_Sunnybrook_Farm_(1938_film)> a custom:Movie ;
+    custom:title "Mam'zelle vedette",
+        "Rebecca of Sunnybrook Farm",
+        "Rebecca of Sunnybrook Farm (1938 film)",
+        "Rebecca of Sunnybrook Farm (1938)",
+        "Rebecca of Sunnybrook Farm (film 1938)",
+        "Rondine senza nido",
+        "Shirley auf Welle 303",
+        "農園の寵児",
+        "써니브룩 농장의 레베카 (1938년 영화)" .
+
+<http://dbpedia.org/resource/Return_to_Oz> a custom:Movie ;
+    custom:title "Nel fantastico mondo di Oz",
+        "Oz – Eine fantastische Welt",
+        "Oz – en fantastisk värld",
+        "Oz, un monde extraordinaire",
+        "Powrót do Krainy Oz",
+        "Return to Oz",
+        "Возвращение в страну Оз (фильм)",
+        "Повернення в країну Оз (фільм)",
+        "العودة إلى أوز (فيلم)",
+        "オズ (映画)",
+        "오즈의 마법사 (1985년 영화)" .
+
+<http://dbpedia.org/resource/Ronia,_the_Robber's_Daughter_(film)> a custom:Movie ;
+    custom:title "Ronia, the Robber's Daughter (film)",
+        "Ronja Räubertochter (Film)",
+        "Ronja Rövardotter",
+        "Ronja Rövardotter (film)",
+        "Ronja de roversdochter (film)",
+        "Ronja – córka zbójnika (film)",
+        "Ronya, la fille du brigand",
+        "Роня, дочь разбойника (фильм)",
+        "強盜的女兒 (電影)",
+        "산적의 딸 로냐" .
+
+<http://dbpedia.org/resource/Room_on_the_Broom_(film)> a custom:Movie ;
+    custom:title "Für Hund und Katz ist auch noch Platz (Film)",
+        "La Sorcière dans les airs",
+        "Miejsce na miotle",
+        "Room on the Broom",
+        "Room on the Broom (film)",
+        "Верхом на помеле (мультфильм)" .
+
+<http://dbpedia.org/resource/Rudolph_the_Red-Nosed_Reindeer_(TV_special)> a custom:Movie ;
+    custom:title "La storia di Lumetto",
+        "Rudolph mit der roten Nase (1964)",
+        "Rudolph the Red-Nosed Reindeer (TV special)",
+        "Rudolph the Red-Nosed Reindeer (película de 1964)",
+        "Rudolph, the Red-Nosed Reindeer (film 1964)",
+        "Приключения оленёнка Рудольфа" .
+
+<http://dbpedia.org/resource/Samson_&_Sally> a custom:Movie ;
+    custom:title "Le Secret de Moby Dick",
+        "Samson & Sally",
+        "Samson i Sally" .
+
+<http://dbpedia.org/resource/Sarah..._Ang_Munting_Prinsesa> a custom:Movie ;
+    custom:title "Sarah... Ang Munting Prinsesa" .
+
+<http://dbpedia.org/resource/Scratches_in_the_Table> a custom:Movie ;
+    custom:title "Madelief, krassen in het tafelblad",
+        "Scratches in the Table" .
+
+<http://dbpedia.org/resource/Searching_for_David's_Heart> a custom:Movie ;
+    custom:title "Searching for David's Heart" .
+
+<http://dbpedia.org/resource/Shiloh_(film)> a custom:Movie ;
+    custom:title "Shailo",
+        "Shaïlo",
+        "Shiloh (film)",
+        "Shiloh, un cucciolo per amico" .
+
+<http://dbpedia.org/resource/Shredderman_Rules> a custom:Movie ;
+    custom:title "Deckname Shredderman",
+        "Nolan - Come diventare un supereroe",
+        "Shredderman Rules" .
+
+<http://dbpedia.org/resource/Shrek> a custom:Movie ;
+    custom:title "Shrek",
+        "Shrek (film)",
+        "Shrek – Der tollkühne Held",
+        "Σρεκ",
+        "Шрек",
+        "Шрек (мультфильм)",
+        "شريك (فيلم)",
+        "シュレック (映画)",
+        "史瑞克",
+        "슈렉" .
+
+<http://dbpedia.org/resource/Skylark_(1993_film)> a custom:Movie ;
+    custom:title "Le Combat de Sarah",
+        "Skylark (1993 film)" .
+
+<http://dbpedia.org/resource/Snow_Queen_(2002_film)> a custom:Movie ;
+    custom:title "Die Schneekönigin (2002)",
+        "Królowa Śniegu (film 2002)",
+        "La Reine des neiges (téléfilm, 2002)",
+        "La reina de las nieves (película de 2002)",
+        "Snow Queen (2002 film)",
+        "Снежная королева (фильм, 2002)",
+        "スノー・クイーン 〜雪の女王〜",
+        "冰雪女王 (2002年電影)",
+        "스노우 퀸 (영화)" .
+
+<http://dbpedia.org/resource/So_Dear_to_My_Heart> a custom:Movie ;
+    custom:title "Danny, le petit mouton noir",
+        "Det svarta fåret",
+        "Ein Champion zum Verlieben",
+        "So Dear to My Heart",
+        "Tanto caro al mio cuore",
+        "わが心にかくも愛しき",
+        "내 마음 가까이" .
+
+<http://dbpedia.org/resource/Spud_(film)> a custom:Movie ;
+    custom:title "Spud",
+        "Spud (film)" .
+
+<http://dbpedia.org/resource/Stanley's_Dinosaur_Round-Up> a custom:Movie ;
+    custom:title "Stanley's Dinosaur Round-Up" .
+
+<http://dbpedia.org/resource/Stetson,_Street_Dog_of_Park_City> a custom:Movie ;
+    custom:title "Stetson, Street Dog of Park City" .
+
+<http://dbpedia.org/resource/Storm_Boy_(film)> a custom:Movie ;
+    custom:title "Storm Boy (film)" .
+
+<http://dbpedia.org/resource/Stuart_Little_(film)> a custom:Movie ;
+    custom:title "O Pequeno Stuart Little",
+        "Stuart Little",
+        "Stuart Little (film)",
+        "Stuart Little (filma)",
+        "Stuart Little - Un topolino in gamba",
+        "Stuart Malutki (film)",
+        "Стюарт Литтл (фильм)",
+        "Стюарт Літтл",
+        "ستيوارت ليتل (فيلم)",
+        "スチュアート・リトル",
+        "精靈鼠小弟",
+        "스튜어트 리틀" .
+
+<http://dbpedia.org/resource/Stuart_Little_(film_series)> a custom:Movie ;
+    custom:title "Stuart Little (film series)" .
+
+<http://dbpedia.org/resource/That_Darn_Cat_(1997_film)> a custom:Movie ;
+    custom:title "Dieser verflixte Kater",
+        "Katten också",
+        "Le Nouvel Espion aux pattes de velours",
+        "Operazione Gatto",
+        "That Darn Cat (1997 film)",
+        "Un gato del FBI",
+        "誘拐騒動/ニャンタッチャブル" .
+
+<http://dbpedia.org/resource/The_Adventures_of_Pinocchio_(1996_film)> a custom:Movie ;
+    custom:title "Die Legende von Pinocchio",
+        "Le straordinarie avventure di Pinocchio",
+        "Les aventures de Pinotxo (pel·lícula)",
+        "Pinocchio (film, 1996)",
+        "Pinocchios äventyr (film, 1996)",
+        "Pinocho, la leyenda",
+        "Pinokio (film 1996)",
+        "The Adventures of Pinocchio (1996 film)",
+        "مغامرات بينوكيو (فيلم)",
+        "피노키오의 모험 (1996년 영화)" .
+
+<http://dbpedia.org/resource/The_Adventures_of_Pinocchio_(unfinished_film)> a custom:Movie ;
+    custom:title "Le avventure di Pinocchio (film incompiuto)",
+        "Les Aventures de Pinocchio (film, 1936)",
+        "The Adventures of Pinocchio (unfinished film)" .
+
+<http://dbpedia.org/resource/The_Adventures_of_the_Red_Airplane> a custom:Movie ;
+    custom:title "As Aventuras do Avião Vermelho",
+        "The Adventures of the Red Airplane" .
+
+<http://dbpedia.org/resource/The_Apple_Dumpling_Gang_(film)> a custom:Movie ;
+    custom:title "La banda delle frittelle di mele",
+        "Le Gang des chaussons aux pommes",
+        "The Apple Dumpling Gang",
+        "The Apple Dumpling Gang (film)",
+        "Äppelknyckargänget",
+        "チビッ子ギャング台風" .
+
+<http://dbpedia.org/resource/The_BFG_(2016_film)> a custom:Movie ;
+    custom:title "BFG – Big Friendly Giant",
+        "BFG: Bardzo Fajny Gigant",
+        "BFG: ビッグ・フレンドリー・ジャイアント",
+        "El meu amic el gegant",
+        "Il GGG - Il grande gigante gentile",
+        "Le Bon Gros Géant (film)",
+        "Stora vänliga jätten",
+        "The BFG",
+        "The BFG (2016 film)",
+        "The BFG (2016)",
+        "The BFG (2016ko filma)",
+        "The BFG (film 2016)",
+        "The BFG (película)",
+        "Большой и добрый великан (фильм)",
+        "Великий дружній велетень (фільм)",
+        "العملاق الودود الضخم (فيلم 2016)",
+        "吹夢巨人 (2016年電影)",
+        "마이 리틀 자이언트" .
+
+<http://dbpedia.org/resource/The_Baby-Sitters_Club_(film)> a custom:Movie ;
+    custom:title "Il club delle baby sitter",
+        "Klub Baby-Sitters (film)",
+        "The Baby-Sitters Club (film)",
+        "Клуб нянек",
+        "ベビー・シッターズ・クラブ" .
+
+<http://dbpedia.org/resource/The_Bear_(1998_film)> a custom:Movie ;
+    custom:title "The Bear (1998 film)",
+        "Медведь (мультфильм)" .
+
+<http://dbpedia.org/resource/The_Bear_That_Wasn't> a custom:Movie ;
+    custom:title "The Bear That Wasn't" .
+
+<http://dbpedia.org/resource/The_Black_Cauldron_(film)> a custom:Movie ;
+    custom:title "Taram et le Chaudron magique",
+        "Taran en de Toverketel",
+        "Taran i magiczny kocioł",
+        "Taran och den magiska kitteln",
+        "Taran und der Zauberkessel",
+        "Taron e la pentola magica",
+        "The Black Cauldron",
+        "The Black Cauldron (film)",
+        "The Black Cauldron (scannán)",
+        "Černý kotel (film)",
+        "Το Μαύρο Καζάνι",
+        "Чорний казан (фільм)",
+        "Чёрный котёл (мультфильм)",
+        "المرجل الأسود (فيلم)",
+        "コルドロン",
+        "黑神锅传奇",
+        "타란의 대모험" .
+
+<http://dbpedia.org/resource/The_Blue_Umbrella_(2005_film)> a custom:Movie ;
+    custom:title "The Blue Umbrella (2005 film)" .
+
+<http://dbpedia.org/resource/The_Borrowers_(1973_film)> a custom:Movie ;
+    custom:title "The Borrowers (1973 film)" .
+
+<http://dbpedia.org/resource/The_Borrowers_(1997_film)> a custom:Movie ;
+    custom:title "Ein Fall für die Borger",
+        "Els Borrowers",
+        "I rubacchiotti",
+        "Le Petit Monde des Borrowers",
+        "Lånarna (film, 1997)",
+        "Pidilidi (film)",
+        "Pożyczalscy",
+        "The Borrowers (1997 film)",
+        "The Borrowers (1997)",
+        "The Borrowers (película de 1997)",
+        "Воришки (фильм)",
+        "Злодюжки (фільм)",
+        "바로워즈" .
+
+<http://dbpedia.org/resource/The_Care_Bears_Adventure_in_Wonderland> a custom:Movie ;
+    custom:title "Les Calinours au pays des merveilles",
+        "The Care Bears Adventure in Wonderland" .
+
+<http://dbpedia.org/resource/The_Cat_in_the_Hat_(film)> a custom:Movie ;
+    custom:title "Ein Kater macht Theater",
+        "El Gato",
+        "El gat",
+        "Il gatto... e il cappello matto",
+        "Katten (film, 2003)",
+        "Kot (film 2003)",
+        "Le Chat chapeauté (film)",
+        "O Gato (2003)",
+        "The Cat in the Hat (Scannán 2003)",
+        "The Cat in the Hat (film)",
+        "Кот (фильм, 2003)",
+        "القط ذو القبعة",
+        "ハットしてキャット",
+        "더 캣 (2003년 영화)" .
+
+<http://dbpedia.org/resource/The_Cheetah_Girls_(film)> a custom:Movie ;
+    custom:title "Cheetah Girls – Wir werden Popstars",
+        "Dziewczyny Cheetah",
+        "Les Cheetah Girls (téléfilm, 2003)",
+        "The Cheetah Girls",
+        "The Cheetah Girls (film)",
+        "The Cheetah Girls (filme)",
+        "The Cheetah Girls (película)",
+        "Una canzone per le Cheetah Girls",
+        "Чита Гёрлз",
+        "치타 걸스 (영화)" .
+
+<http://dbpedia.org/resource/The_Cheetah_Girls_2> a custom:Movie ;
+    custom:title "Cheetah Girls 2",
+        "Cheetah Girls – Auf nach Spanien",
+        "Dziewczyny Cheetah 2",
+        "Les Cheetah Girls 2",
+        "The Cheetah Girls 2",
+        "The Cheetah Girls 2: When In Spain",
+        "치타 걸스 2" .
+
+<http://dbpedia.org/resource/The_Children_of_Noisy_Village_(film)> a custom:Movie ;
+    custom:title "Alla vi barn i Bullerbyn (film, 1986)",
+        "Dzieci z Bullerbyn (film)",
+        "Les Enfants du village de Noisy",
+        "The Children of Noisy Village (film)",
+        "Wir Kinder aus Bullerbü (1986)",
+        "やかまし村の子どもたち (映画)" .
+
+<http://dbpedia.org/resource/The_Golden_Compass_(film)> a custom:Movie ;
+    custom:title "Der Goldene Kompass (Film)",
+        "Guldkompassen (film)",
+        "La brúixola daurada",
+        "La brújula dorada",
+        "La bussola d'oro (film)",
+        "The Golden Compass",
+        "The Golden Compass (film)",
+        "The Golden Compass (filma)",
+        "Zlatý kompas (film)",
+        "Złoty kompas",
+        "À la croisée des mondes : La Boussole d'or",
+        "Золотий компас (фільм)",
+        "Золотой компас",
+        "البوصلة الذهبية (فيلم)",
+        "ライラの冒険 黄金の羅針盤",
+        "魔幻羅盤",
+        "황금나침반 (영화)" .
+
+<http://dbpedia.org/resource/The_Great_Mouse_Detective> a custom:Movie ;
+    custom:title "Basil l'investigatopo",
+        "Basil, der große Mäusedetektiv",
+        "Basil, détective privé",
+        "Bàsil, el ratolí detectiu",
+        "De Speurneuzen",
+        "Mästerdetektiven Basil Mus",
+        "Slavný myší detektiv (film)",
+        "The Great Mouse Detective",
+        "Wielki mysi detektyw",
+        "Ο μεγάλος Ποντικο-ντετέκτιβ",
+        "Великий мишачий детектив",
+        "Великий мышиный сыщик",
+        "مغامرات المخبر الشجاع",
+        "オリビアちゃんの大冒険",
+        "妙妙探",
+        "위대한 명탐정 바실" .
+
+<http://dbpedia.org/resource/The_Gruffalo's_Child_(film)> a custom:Movie ;
+    custom:title "Das Grüffelokind",
+        "Dziecko Grufołaka (film)",
+        "Gruffalo e la sua piccolina",
+        "Gruffalovo dítě",
+        "Le Petit Gruffalo",
+        "The Gruffalo's Child (film)",
+        "Дочурка Груффало (фильм)" .
+
+<http://dbpedia.org/resource/The_Gruffalo_(film)> a custom:Movie ;
+    custom:title "Der Grüffelo (Film)",
+        "El grúfal",
+        "Gruffalo",
+        "Gruffalon",
+        "Grufołak (film)",
+        "Il Gruffalo",
+        "Le Gruffalo",
+        "The Gruffalo",
+        "The Gruffalo (film)",
+        "The Gruffalo (filma)",
+        "Груффало (фильм)" .
+
+<http://dbpedia.org/resource/The_Hobbit_(1977_film)> a custom:Movie ;
+    custom:title "El hobbit (película de 1977)",
+        "El hòbbit (pel·lícula de 1977)",
+        "Hobbit (film 1977)",
+        "The Hobbit (1977 film)",
+        "The Hobbit (1977)",
+        "The Hobbit (film 1977)",
+        "The Hobbit (téléfilm, 1977)",
+        "Χόμπιτ (ταινία, 1977)",
+        "Гоббіт (мультфільм)",
+        "Хоббит (мультфильм)" .
+
+<http://dbpedia.org/resource/The_Indian_in_the_Cupboard_(film)> a custom:Movie ;
+    custom:title "A Chave Mágica",
+        "Der Indianer im Küchenschrank",
+        "Indianin w kredensie",
+        "L'Indien du placard",
+        "La chiave magica",
+        "La llave mágica",
+        "The Indian in the Cupboard (film)",
+        "Індіанець у шафі (фільм)",
+        "Индеец в шкафу (фильм)",
+        "리틀 인디언" .
+
+<http://dbpedia.org/resource/The_Iron_Giant> a custom:Movie ;
+    custom:title "De ijzeren reus",
+        "Der Gigant aus dem All",
+        "El gigante de hierro",
+        "Il gigante di ferro",
+        "Järnjätten",
+        "Le Géant de fer",
+        "O Gigante de Ferro",
+        "Stalowy gigant",
+        "The Iron Giant",
+        "Železný obr",
+        "Залізний велетень",
+        "Стальной гигант",
+        "العملاق الحديدي",
+        "アイアン・ジャイアント",
+        "鐵巨人",
+        "아이언 자이언트" .
+
+<http://dbpedia.org/resource/The_Legend_of_the_Sky_Kingdom> a custom:Movie ;
+    custom:title "The Legend of the Sky Kingdom" .
+
+<http://dbpedia.org/resource/The_Little_Bear_Movie> a custom:Movie ;
+    custom:title "Mały Miś i jego przyjaciele",
+        "The Little Bear Movie" .
+
+<http://dbpedia.org/resource/The_Little_Engine_That_Could_(1991_film)> a custom:Movie ;
+    custom:title "La petita locomotora",
+        "Le Petit Train bleu (film, 1991)",
+        "The Little Engine That Could (1991 film)",
+        "Маленький отважный паровозик Тилли (мультфильм, 1991)" .
+
+<http://dbpedia.org/resource/The_Little_Engine_That_Could_(2011_film)> a custom:Movie ;
+    custom:title "Le Petit Train bleu (film, 2011)",
+        "The Little Engine That Could (2011 film)" .
+
+<http://dbpedia.org/resource/The_Little_Princess_(1917_film)> a custom:Movie ;
+    custom:title "The Little Princess (1917 film)" .
+
+<http://dbpedia.org/resource/The_Little_Princess_(1939_film)> a custom:Movie ;
+    custom:title "A Princesinha (1939)",
+        "Die kleine Prinzessin",
+        "La pequeña princesita",
+        "La piccola principessa (film 1939)",
+        "Lilla prinsessan",
+        "Mała księżniczka (film 1939)",
+        "Petite Princesse (film)",
+        "The Little Princess (1939 film)",
+        "The Little Princess (1939)",
+        "Маленька принцеса (фільм, 1939)",
+        "テンプルちゃんの小公女",
+        "소공녀 (1939년 영화)" .
+
+<http://dbpedia.org/resource/The_Little_Vampire_(film)> a custom:Movie ;
+    custom:title "Der kleine Vampir (2000)",
+        "El pequeño vampiro (película)",
+        "Il mio amico vampiro",
+        "Le Petit Vampire (film)",
+        "The Little Vampire",
+        "The Little Vampire (film)",
+        "Wampirek (film)",
+        "리틀 뱀파이어" .
+
+<http://dbpedia.org/resource/The_Magic_Cloak_of_Oz> a custom:Movie ;
+    custom:title "The Magic Cloak of Oz",
+        "Волшебное одеяние" .
+
+<http://dbpedia.org/resource/The_Many_Adventures_of_Winnie_the_Pooh> a custom:Movie ;
+    custom:title "Die vielen Abenteuer von Winnie Puuh",
+        "Filmen om Nalle Puh",
+        "Het Grote Verhaal van Winnie de Poeh",
+        "Le avventure di Winnie the Pooh",
+        "Les Aventures de Winnie l'ourson (film)",
+        "Przygody Kubusia Puchatka",
+        "The Many Adventures of Winnie the Pooh",
+        "Ο Γουίνι το Αρκουδάκι (ταινία, 1977)",
+        "Пригоди Вінні Пуха",
+        "Приключения Винни",
+        "مغامرات ويني الدبدوب",
+        "くまのプーさん 完全保存版",
+        "小熊维尼历险记",
+        "곰돌이 푸 오리지널 클래식" .
+
+<http://dbpedia.org/resource/The_Muppets'_Wizard_of_Oz> a custom:Movie ;
+    custom:title "I Muppet e il mago di Oz",
+        "Le Magicien d'Oz des Muppets",
+        "Mago de Oz de los Muppets",
+        "Mupparna och trollkarlen från Oz",
+        "Muppets: Der Zauberer von Oz",
+        "The Muppets' Wizard of Oz",
+        "マペットのオズの魔法使い" .
+
+<http://dbpedia.org/resource/The_NeverEnding_Story_(film)> a custom:Movie ;
+    custom:title "Den oändliga historien (film, 1984)",
+        "Die unendliche Geschichte",
+        "Die unendliche Geschichte (Film)",
+        "L'Histoire sans fin (film)",
+        "La storia infinita (film)",
+        "Niekończąca się opowieść",
+        "The NeverEnding Story",
+        "The NeverEnding Story (film)",
+        "The NeverEnding Story (pel·lícula)",
+        "Бесконечная история (фильм)",
+        "Нескінченна історія (фільм)",
+        "ネバーエンディング・ストーリー",
+        "大魔域",
+        "네버엔딩 스토리 (1984년 영화)" .
+
+<http://dbpedia.org/resource/The_NeverEnding_Story_III> a custom:Movie ;
+    custom:title "Den oändliga historien 3 – Flykten från Fantásien",
+        "Die unendliche Geschichte 3 – Rettung aus Phantásien",
+        "L'Histoire sans fin 3 : Retour à Fantasia",
+        "La storia infinita 3",
+        "Niekończąca się opowieść III: Ucieczka z krainy Fantazji",
+        "The NeverEnding Story III",
+        "The Neverending Story III",
+        "Бесконечная история 3",
+        "Нескінченна історія 3",
+        "ネバーエンディング・ストーリー3",
+        "네버엔딩 스토리 3" .
+
+<http://dbpedia.org/resource/The_New_Adventures_of_Pippi_Longstocking> a custom:Movie ;
+    custom:title "Die neuen Abenteuer von Pippi Langstrumpf",
+        "Le nuove avventure di Pippi Calzelunghe",
+        "Les Nouvelles Aventures de Fifi Brindacier",
+        "Nowe przygody Pippi Langstrumpf",
+        "Pippi Långstrump – starkast i världen",
+        "The New Adventures of Pippi Longstocking",
+        "Новые приключения Пеппи Длинныйчулок" .
+
+<http://dbpedia.org/resource/The_Patchwork_Girl_of_Oz_(1914_film)> a custom:Movie ;
+    custom:title "The Patchwork Girl of Oz (1914 film)" .
+
+<http://dbpedia.org/resource/The_Pocket-knife> a custom:Movie ;
+    custom:title "Das Taschenmesser",
+        "Het Zakmes",
+        "Het zakmes",
+        "The Pocket-knife" .
+
+<http://dbpedia.org/resource/The_Princess_Diaries_(film)> a custom:Movie ;
+    custom:title "Deník princezny",
+        "En prinsessas dagbok (film)",
+        "O Diário da Princesa (filme)",
+        "Pamiętnik księżniczki (film)",
+        "Plötzlich Prinzessin",
+        "Pretty Princess",
+        "Princesse malgré elle",
+        "The Princess Diaries",
+        "The Princess Diaries (film)",
+        "Дневники принцессы",
+        "Щоденники принцеси",
+        "يوميات الأميرة (فيلم)",
+        "プリティ・プリンセス",
+        "麻雀變公主",
+        "프린세스 다이어리" .
+
+<http://dbpedia.org/resource/The_Rescuers> a custom:Movie ;
+    custom:title "Bernard i Bianka",
+        "Bernard och Bianca",
+        "Bernard und Bianca – Die Mäusepolizei",
+        "De Reddertjes",
+        "Els rescatadors",
+        "Le avventure di Bianca e Bernie",
+        "Les Aventures de Bernard et Bianca",
+        "The Rescuers",
+        "The Rescuers (película)",
+        "Zachránci",
+        "Μπερνάρ και Μπιάνκα: Κομμάντος της Σωτηρίας",
+        "Рятівники (мультфільм)",
+        "Спасатели (мультфильм)",
+        "المنقذون",
+        "ビアンカの大冒険",
+        "救難小英雄 (迪士尼)",
+        "생쥐 구조대" .
+
+<http://dbpedia.org/resource/The_Secret_Garden_(1949_film)> a custom:Movie ;
+    custom:title "Den stängda trädgården",
+        "Der geheime Garten (1949)",
+        "Il giardino segreto (film 1949)",
+        "Le Jardin secret (film, 1949)",
+        "Tajemniczy ogród (film 1949)",
+        "The Secret Garden (1949 film)",
+        "秘密花園 (1949年電影)" .
+
+<http://dbpedia.org/resource/The_Secret_Garden_(1993_film)> a custom:Movie ;
+    custom:title "Den hemlighetsfulla trädgården",
+        "Der geheime Garten (1993)",
+        "El jardín secreto (película de 1993)",
+        "Il giardino segreto (film 1993)",
+        "La sekreta ĝardeno (filmo)",
+        "Le Jardin secret (film, 1993)",
+        "O Jardim Secreto (filme)",
+        "Tajemniczy ogród (film 1993)",
+        "The Secret Garden (1993 film)",
+        "The Secret Garden (film 1993)",
+        "Таинственный сад (фильм, 1993)",
+        "秘密の花園 (1993年の映画)",
+        "秘密花園 (1993年電影)",
+        "비밀의 화원 (1993년 영화)" .
+
+<http://dbpedia.org/resource/The_Secret_of_NIMH> a custom:Movie ;
+    custom:title "Brisby e il segreto di NIMH",
+        "Brisby et le Secret de NIMH",
+        "Brisby och Nimhs hemlighet",
+        "Mrs. Brisby und das Geheimnis von NIMH",
+        "Tajemnica IZBY",
+        "The Secret of NIMH",
+        "Секрет крыс",
+        "Таємниця щурів",
+        "سر نيمه",
+        "ニムの秘密",
+        "마우스 킹" .
+
+<http://dbpedia.org/resource/The_Seeker_(film)> a custom:Movie ;
+    custom:title "Ciemność rusza do boju",
+        "El buscador: Los seis signos de la luz",
+        "Il risveglio delle tenebre",
+        "Les Portes du temps",
+        "The Dark Is Rising – En ring av järn",
+        "The Seeker",
+        "The Seeker (film)",
+        "Wintersonnenwende – Die Jagd nach den sechs Zeichen des Lichts",
+        "Восход тьмы",
+        "光の六つのしるし",
+        "싸인 시커: 여섯 개의 빛을 찾아서" .
+
+<http://dbpedia.org/resource/The_Sisterhood_of_the_Traveling_Pants_(film)> a custom:Movie ;
+    custom:title "4 amiche e un paio di jeans (film)",
+        "Eine für 4",
+        "Quatre Filles et un jean (film)",
+        "Stowarzyszenie wędrujących dżinsów (film)",
+        "Systrar i jeans",
+        "The Sisterhood of the Traveling Pants",
+        "The Sisterhood of the Traveling Pants (film)",
+        "Un per a totes",
+        "Джинсы-талисман",
+        "旅するジーンズと16歳の夏",
+        "청바지 돌려 입기" .
+
+<http://dbpedia.org/resource/The_Spiderwick_Chronicles_(film)> a custom:Movie ;
+    custom:title "Die Geheimnisse der Spiderwicks (Film)",
+        "Kroniki Spiderwick (film)",
+        "Las crónicas de Spiderwick (película)",
+        "Les Chroniques de Spiderwick (film)",
+        "Les cròniques de Spiderwick",
+        "Spiderwick (film)",
+        "Spiderwick - Le cronache",
+        "The Spiderwick Chronicles",
+        "The Spiderwick Chronicles (film)",
+        "The Spiderwick Chronicles (filma)",
+        "Хроники Спайдервика",
+        "سجلات سبايدرويك (فيلم)",
+        "スパイダーウィックの謎",
+        "奇幻精靈事件簿",
+        "스파이더위크가의 비밀 (영화)" .
+
+<http://dbpedia.org/resource/The_Stupids_(film)> a custom:Movie ;
+    custom:title "Les Stupides",
+        "The Stupids",
+        "The Stupids (film)",
+        "Сімейка придурків (фільм)",
+        "스투피드" .
+
+<http://dbpedia.org/resource/The_Tales_of_Beatrix_Potter> a custom:Movie ;
+    custom:title "I racconti di Natale di Beatrix Potter",
+        "Sagovärld",
+        "The Tales of Beatrix Potter",
+        "ピーターラビットと仲間たち/ザ・バレエ" .
+
+<http://dbpedia.org/resource/The_Trumpet_of_the_Swan_(film)> a custom:Movie ;
+    custom:title "La Trompette magique",
+        "La voce del cigno",
+        "Svanen och trumpeten",
+        "The Trumpet of the Swan",
+        "The Trumpet of the Swan (film)",
+        "트럼펫을 부는 백조 (영화)" .
+
+<http://dbpedia.org/resource/The_Two_Who_Stole_the_Moon> a custom:Movie ;
+    custom:title "Die zwei Monddiebe",
+        "Histoire de deux enfants qui volèrent la Lune",
+        "O dwóch takich, co ukradli księżyc (film)",
+        "The Two Who Stole the Moon",
+        "О тех, кто украл Луну",
+        "月をぬすんだ双子" .
+
+<http://dbpedia.org/resource/The_Water_Babies_(film)> a custom:Movie ;
+    custom:title "La llegenda del llac màgic",
+        "Les Enfants de la rivière",
+        "The Water Babies (film)",
+        "Wodne dzieci" .
+
+<http://dbpedia.org/resource/The_Water_Horse:_Legend_of_the_Deep> a custom:Movie ;
+    custom:title "Koń wodny: Legenda głębin",
+        "Le Dragon des mers : La Dernière Légende",
+        "Mein Freund, der Wasserdrache",
+        "The Water Horse - La leggenda degli abissi",
+        "The Water Horse: Legend of the Deep",
+        "The Waterhorse",
+        "Водяний кінь: Легенда глибин",
+        "Мой домашний динозавр",
+        "حصان الماء",
+        "ウォーター・ホース",
+        "워터호스" .
+
+<http://dbpedia.org/resource/The_Wind_in_the_Willows_(1983_film)> a custom:Movie ;
+    custom:title "Le Vent dans les saules (téléfilm, 1983)",
+        "The Wind in the Willows (1983 film)" .
+
+<http://dbpedia.org/resource/The_Wind_in_the_Willows_(1987_film)> a custom:Movie ;
+    custom:title "The Wind in the Willows (1987 film)" .
+
+<http://dbpedia.org/resource/The_Wind_in_the_Willows_(1995_film)> a custom:Movie ;
+    custom:title "Il vento nei salici (film 1995)",
+        "The Wind in the Willows (1995 film)" .
+
+<http://dbpedia.org/resource/The_Wind_in_the_Willows_(1996_film)> a custom:Movie ;
+    custom:title "Du vent dans les saules",
+        "El vent als salzes",
+        "Il vento nei salici (film 1996)",
+        "O czym szumią wierzby (film 1996)",
+        "Sturm in den Weiden",
+        "The Wind in the Willows (1996 film)",
+        "Ветер в ивах (фильм, 1996)" .
+
+<http://dbpedia.org/resource/The_Witches_(1990_film)> a custom:Movie ;
+    custom:title "Chi ha paura delle streghe?",
+        "Hexen hexen (1990)",
+        "Häxor (film)",
+        "La maledicció de les bruixes",
+        "Les Sorcières (film, 1990)",
+        "The Witches",
+        "The Witches (1990 film)",
+        "The Witches (1990)",
+        "The Witches (1990eko filma)",
+        "The Witches (film 1990)",
+        "Wiedźmy (film 1990)",
+        "Ведьмы (фильм, 1990)",
+        "Відьми (фільм, 1990)",
+        "الساحرات (فيلم 1990)",
+        "ジム・ヘンソンのウィッチズ/大魔女をやっつけろ!",
+        "마녀와 루크" .
+
+<http://dbpedia.org/resource/The_Wiz_(film)> a custom:Movie ;
+    custom:title "Czarnoksiężnik z krainy Oz (film 1978)",
+        "El mag (pel·lícula de 1978)",
+        "El mago (película de 1978)",
+        "I'm Magic",
+        "The Wiz",
+        "The Wiz (film)",
+        "The Wiz – Das zauberhafte Land",
+        "Čaroděj (film)",
+        "Виз (фильм)",
+        "ウィズ (映画)",
+        "마법사 (1978년 영화)" .
+
+<http://dbpedia.org/resource/The_Wizard_of_Oz_(1939_film)> a custom:Movie ;
+    custom:title "Czarnoksiężnik z Oz",
+        "Der Zauberer von Oz (1939)",
+        "El mago de Oz",
+        "El màgic d'Oz (pel·lícula)",
+        "Il mago di Oz (film 1939)",
+        "La Sorĉisto de Oz",
+        "Le Magicien d'Oz (film, 1939)",
+        "The Wizard of Oz",
+        "The Wizard of Oz (1939 film)",
+        "The Wizard of Oz (1939)",
+        "The Wizard of Oz (1939ko filma)",
+        "The Wizard of Oz (film 1939)",
+        "The Wizard of Oz (scannán)",
+        "Trollkarlen från Oz",
+        "Ο Μάγος του Οζ (ταινία)",
+        "Волшебник страны Оз (фильм, 1939)",
+        "Чарівник країни Оз (фільм, 1939)",
+        "ساحر أوز (فيلم 1939)",
+        "オズの魔法使",
+        "綠野仙蹤 (1939年電影)",
+        "오즈의 마법사 (1939년 영화)" .
+
+<http://dbpedia.org/resource/The_Wolves_of_Willoughby_Chase_(film)> a custom:Movie ;
+    custom:title "Die Wölfe von Willoby",
+        "The Wolves of Willoughby Chase (film)" .
+
+<http://dbpedia.org/resource/The_Year_Without_a_Santa_Claus> a custom:Movie ;
+    custom:title "The Year Without a Santa Claus" .
+
+<http://dbpedia.org/resource/The_Yearling_(film)> a custom:Movie ;
+    custom:title "The Yearling (film)" .
+
+<http://dbpedia.org/resource/Three_from_Prostokvashino> a custom:Movie ;
+    custom:title "Les Trois de Prostokvachino",
+        "På äventyr i Prostokvasien",
+        "Three from Prostokvashino",
+        "Troe iz Prostokvašino",
+        "Troje z Prostokwaszyna",
+        "Трое из Простоквашино",
+        "Троє з Простоквашино" .
+
+<http://dbpedia.org/resource/Tuck_Everlasting_(1981_film)> a custom:Movie ;
+    custom:title "Tuck Everlasting (1981 film)" .
+
+<http://dbpedia.org/resource/Tuck_Everlasting_(2002_film)> a custom:Movie ;
+    custom:title "Bis in alle Ewigkeit",
+        "Immortels (film)",
+        "Tuck Everlasting",
+        "Tuck Everlasting (2002 film)",
+        "Tuck Everlasting (film 2002)",
+        "Tuck Everlasting (película)",
+        "Tuck Everlasting - Vivere per sempre",
+        "Źródło młodości (film)",
+        "Бессмертные (фильм, 2002)",
+        "エバーラスティング 時をさまようタック",
+        "터크 애버래스팅" .
+
+<http://dbpedia.org/resource/Twitches_(film)> a custom:Movie ;
+    custom:title "Des amours de sœurcières",
+        "Magiczny duet",
+        "Twitches",
+        "Twitches (film)",
+        "Twitches - Gemelle streghelle",
+        "Zwexies – Die Zwillingshexen",
+        "Δίδυμη Μαγεία" .
+
+<http://dbpedia.org/resource/Uma_Aventura_na_Casa_Assombrada> a custom:Movie ;
+    custom:title "Uma Aventura na Casa Assombrada" .
+
+<http://dbpedia.org/resource/Undercover_Kitty_(film)> a custom:Movie ;
+    custom:title "Undercover Kitty (film)" .
+
+<http://dbpedia.org/resource/Vicky_the_Viking_(film)> a custom:Movie ;
+    custom:title "Vic le Viking (film)",
+        "Vicky il vichingo (film)",
+        "Vicky the Viking (film)",
+        "Vicky – wielki mały wiking",
+        "Vicky, el vikingo (película)",
+        "Wickie de Viking (film)",
+        "Wickie und die starken Männer",
+        "Wickie und die starken Männer (Film)" .
+
+<http://dbpedia.org/resource/War_Game_(film)> a custom:Movie ;
+    custom:title "War Game",
+        "War Game (film)" .
+
+<http://dbpedia.org/resource/We're_Back!_A_Dinosaur's_Story_(film)> a custom:Movie ;
+    custom:title "Les Quatre Dinosaures et le Cirque magique",
+        "Opowieść o dinozaurach",
+        "Rex och hans vänner",
+        "Rex, un dinosaurio en Nueva York",
+        "Vier Dinos in New York",
+        "We're Back! - 4 dinosauri a New York",
+        "We're Back! A Dinosaur's Story",
+        "We're Back! A Dinosaur's Story (film)",
+        "Ми повернулися! Історія динозаврів",
+        "Мы вернулись! История динозавра",
+        "恐竜大行進",
+        "공룡 대행진" .
+
+<http://dbpedia.org/resource/When_Zachary_Beaver_Came_to_Town> a custom:Movie ;
+    custom:title "Las aventuras de Zachary Beaver",
+        "When Zachary Beaver Came to Town",
+        "Zachary Beaver przyjeżdża do miasta",
+        "È arrivato Zachary" .
+
+<http://dbpedia.org/resource/When_the_Whales_Came> a custom:Movie ;
+    custom:title "L'Île aux baleines",
+        "When the Whales Came" .
+
+<http://dbpedia.org/resource/Where_the_Wild_Things_Are_(film)> a custom:Movie ;
+    custom:title "Allà on viuen els monstres (pel·lícula)",
+        "Donde viven los monstruos (película)",
+        "Gdzie mieszkają dzikie stwory",
+        "Max et les Maximonstres (film)",
+        "Nel paese delle creature selvagge",
+        "Till vildingarnas land (film)",
+        "Where the Wild Things Are",
+        "Where the Wild Things Are (film)",
+        "Where the Wild Things Are (filme)",
+        "Wo die wilden Kerle wohnen (Film)",
+        "Там, где живут чудовища (фильм)",
+        "Там, де живуть чудовиська",
+        "حيث تكون الأشياء البرية (فيلم)",
+        "かいじゅうたちのいるところ (映画)",
+        "野獸冒險樂園 (電影)",
+        "괴물들이 사는 나라 (영화)" .
+
+<http://dbpedia.org/resource/Wicked_Flying_Monkeys> a custom:Movie ;
+    custom:title "Wicked Flying Monkeys" .
+
+<http://dbpedia.org/resource/Willy_Wonka_&_the_Chocolate_Factory> a custom:Movie ;
+    custom:title "Charlie et la Chocolaterie (film, 1971)",
+        "Charlie und die Schokoladenfabrik (1971)",
+        "Un món de fantasia",
+        "Willy Wonka & the Chocolate Factory",
+        "Willy Wonka & the Chocolate Factory (1971)",
+        "Willy Wonka and the Chocolate Factory",
+        "Willy Wonka e la fabbrica di cioccolato",
+        "Willy Wonka i fabryka czekolady",
+        "Willy Wonka och chokladfabriken",
+        "Вилли Вонка и шоколадная фабрика",
+        "Віллі Вонка і шоколадна фабрика",
+        "ويلي ونكا ومصنع الشيكولاتة (فيلم)",
+        "夢のチョコレート工場",
+        "歡樂糖果屋",
+        "초콜릿 천국" .
+
+<http://dbpedia.org/resource/Wind_in_the_Willows_(1988_film)> a custom:Movie ;
+    custom:title "El viento en los sauces (película de 1988)",
+        "O czym szumią wierzby (film 1988)",
+        "Wind in the Willows (1988 film)" .
+
+<http://dbpedia.org/resource/Winnie-the-Pooh_(disambiguation)> a custom:Movie ;
+    custom:title "Kubuś Puchatek (ujednoznacznienie)",
+        "Winnie the Pooh (disambigua)",
+        "Winnie-the-Pooh (disambiguation)",
+        "Винни-Пух (значения)",
+        "くまのプーさん (曖昧さ回避)" .
+
+<http://dbpedia.org/resource/Wombling_Free> a custom:Movie ;
+    custom:title "Wombling Free" .
+
+<http://dbpedia.org/resource/Zathura_(film)> a custom:Movie ;
+    custom:title "Zathura (film)" .
+

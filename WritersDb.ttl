@@ -1,0 +1,1514 @@
+@prefix custom: <http://Stories.com/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+<http://dbpedia.org/resource/Aaron_Becker> a custom:writer ;
+    foaf:name "Aaron Becker" .
+
+<http://dbpedia.org/resource/Adrienne_Kress> a custom:writer ;
+    foaf:name "Adrienne Kress" .
+
+<http://dbpedia.org/resource/Adèle_Geras> a custom:writer ;
+    foaf:name "Adèle Geras" .
+
+<http://dbpedia.org/resource/Agnes_Hewes> a custom:writer ;
+    foaf:name "Agnes Danforth Hewes" .
+
+<http://dbpedia.org/resource/Alan_Garner> a custom:writer ;
+    foaf:name "Alan Garner" .
+
+<http://dbpedia.org/resource/Alan_Gibbons> a custom:writer ;
+    foaf:name "Alan Gibbons" .
+
+<http://dbpedia.org/resource/Alex_Shearer> a custom:writer ;
+    foaf:name "Alex Shearer" .
+
+<http://dbpedia.org/resource/Alida_Malkus> a custom:writer ;
+    foaf:name "Alida Sims Malkus" .
+
+<http://dbpedia.org/resource/Alison_Prince> a custom:writer ;
+    foaf:name "Alison Prince" .
+
+<http://dbpedia.org/resource/Ally_Condie> a custom:writer ;
+    foaf:name "Ally Condie" .
+
+<http://dbpedia.org/resource/Ana_Maria_Machado> a custom:writer ;
+    foaf:name "Ana Maria Machado" .
+
+<http://dbpedia.org/resource/Andrew_Clements> a custom:writer ;
+    foaf:name "Andrew Clements" .
+
+<http://dbpedia.org/resource/André_Vianco> a custom:writer ;
+    foaf:name "André Vianco" .
+
+<http://dbpedia.org/resource/Anil_Menon> a custom:writer ;
+    foaf:name "Anil Menon" .
+
+<http://dbpedia.org/resource/Anna_Gertrude_Hall> a custom:writer ;
+    foaf:name "Anna Gertrude Hall" .
+
+<http://dbpedia.org/resource/Anna_Gustafsson_Chen> a custom:writer ;
+    foaf:name "Anna Gustafsson Chen" .
+
+<http://dbpedia.org/resource/Anna_Sewell> a custom:writer ;
+    foaf:name "Anna Sewell" .
+
+<http://dbpedia.org/resource/Anne_Duguël> a custom:writer ;
+    foaf:name "Anne Duguël" .
+
+<http://dbpedia.org/resource/Anne_Elisabeth_Stengl> a custom:writer ;
+    foaf:name "Anne Elisabeth Stengl" .
+
+<http://dbpedia.org/resource/Anne_Parrish> a custom:writer ;
+    foaf:name "Anne Parrish" .
+
+<http://dbpedia.org/resource/Anthony_Browne_(author)> a custom:writer ;
+    foaf:name "Anthony Browne" .
+
+<http://dbpedia.org/resource/Anthony_Eaton> a custom:writer ;
+    foaf:name "Anthony Eaton" .
+
+<http://dbpedia.org/resource/Anthony_McGowan> a custom:writer ;
+    foaf:name "Anthony McGowan" .
+
+<http://dbpedia.org/resource/Antoine_de_Saint-Exupéry> a custom:writer ;
+    foaf:name "Antoine de Saint-Exupéry" .
+
+<http://dbpedia.org/resource/António_Mota_(writer)> a custom:writer ;
+    foaf:name "António Mota" .
+
+<http://dbpedia.org/resource/Armstrong_Sperry> a custom:writer ;
+    foaf:name "Armstrong Wells Sperry" .
+
+<http://dbpedia.org/resource/Arnold_Lobel> a custom:writer ;
+    foaf:name "Arnold Lobel" .
+
+<http://dbpedia.org/resource/Arthur_Catherall> a custom:writer ;
+    foaf:name "Arthur Catherall" .
+
+<http://dbpedia.org/resource/Ashley_Bryan> a custom:writer ;
+    foaf:name "Ashley Bryan" .
+
+<http://dbpedia.org/resource/Astrid_Lindgren> a custom:writer ;
+    foaf:name "Astrid Lindgren" .
+
+<http://dbpedia.org/resource/Ayana_Gray> a custom:writer ;
+    foaf:name "Ayana Gray" .
+
+<http://dbpedia.org/resource/Barbara_Brooks_Wallace> a custom:writer ;
+    foaf:name "Barbara Brooks Wallace" .
+
+<http://dbpedia.org/resource/Barbara_Cooney> a custom:writer ;
+    foaf:name "Barbara Cooney" .
+
+<http://dbpedia.org/resource/Barbara_Leonie_Picard> a custom:writer ;
+    foaf:name "Barbara Leonie Picard" .
+
+<http://dbpedia.org/resource/Barry_O'Brien> a custom:writer ;
+    foaf:name "Barry O'Brien" .
+
+<http://dbpedia.org/resource/Barthold_Fles> a custom:writer ;
+    foaf:name "Barthold Fles" .
+
+<http://dbpedia.org/resource/Beth_Krommes> a custom:writer ;
+    foaf:name "Beth Krommes" .
+
+<http://dbpedia.org/resource/Betsy_Lewin> a custom:writer ;
+    foaf:name "Betsy Lewin" .
+
+<http://dbpedia.org/resource/Betty_MacDonald> a custom:writer ;
+    foaf:name "Betty MacDonald" .
+
+<http://dbpedia.org/resource/Blanche_Seale_Hunt> a custom:writer ;
+    foaf:name "Blanche Seale Hunt" .
+
+<http://dbpedia.org/resource/Bob_Schneider_(children's_music)> a custom:writer ;
+    foaf:name "Bob Schneider" .
+
+<http://dbpedia.org/resource/Boy_Lornsen> a custom:writer ;
+    foaf:name "Boy Lornsen" .
+
+<http://dbpedia.org/resource/Brenda_A._Ferber> a custom:writer ;
+    foaf:name "Brenda A. Ferber" .
+
+<http://dbpedia.org/resource/Brian_Floca> a custom:writer ;
+    foaf:name "Brian Floca" .
+
+<http://dbpedia.org/resource/Brian_Keaney> a custom:writer ;
+    foaf:name "Brian Keaney" .
+
+<http://dbpedia.org/resource/Brian_Selznick> a custom:writer ;
+    foaf:name "Brian Selznick" .
+
+<http://dbpedia.org/resource/Bruce_Larkin> a custom:writer ;
+    foaf:name "Bruce Larkin" .
+
+<http://dbpedia.org/resource/Byrd_Baylor> a custom:writer ;
+    foaf:name "Byrd Baylor" .
+
+<http://dbpedia.org/resource/Cao_Wenxuan> a custom:writer ;
+    foaf:name "Cao Wenxuan" .
+
+<http://dbpedia.org/resource/Carli_Biessels> a custom:writer ;
+    foaf:name "Carli Biessels" .
+
+<http://dbpedia.org/resource/Carlo_Collodi> a custom:writer ;
+    foaf:name "Carlo Collodi" .
+
+<http://dbpedia.org/resource/Carmen_Agra_Deedy> a custom:writer ;
+    foaf:name "Carmen Agra Deedy" .
+
+<http://dbpedia.org/resource/Carol_Ryrie_Brink> a custom:writer ;
+    foaf:name "Carol Ryrie Brink" .
+
+<http://dbpedia.org/resource/Carol_Weston> a custom:writer ;
+    foaf:name "Carol Weston" .
+
+<http://dbpedia.org/resource/Carolyn_Haywood> a custom:writer ;
+    foaf:name "Carolyn Haywood" .
+
+<http://dbpedia.org/resource/Carolyn_Treffinger> a custom:writer ;
+    foaf:name "Carolyn Treffinger" .
+
+<http://dbpedia.org/resource/Catherine_Christian> a custom:writer ;
+    foaf:name "Catherine Christian" .
+
+<http://dbpedia.org/resource/Cece_Bell> a custom:writer ;
+    foaf:name "Cece Bell" .
+
+<http://dbpedia.org/resource/Celia_Rees> a custom:writer ;
+    foaf:name "Celia Rees" .
+
+<http://dbpedia.org/resource/Charles_Keeping> a custom:writer ;
+    foaf:name "Charles Keeping" .
+
+<http://dbpedia.org/resource/Charlotte_Mary_Yonge> a custom:writer ;
+    foaf:name "Charlotte M. Yonge",
+        "Charlotte Mary Yonge" .
+
+<http://dbpedia.org/resource/Chris_Bradford> a custom:writer ;
+    foaf:name "Chris Bradford" .
+
+<http://dbpedia.org/resource/Chris_Grabenstein> a custom:writer ;
+    foaf:name "Chris Grabenstein" .
+
+<http://dbpedia.org/resource/Chris_Priestley> a custom:writer ;
+    foaf:name "Chris Priestley" .
+
+<http://dbpedia.org/resource/Chris_Van_Allsburg> a custom:writer ;
+    foaf:name "Chris Van Allsburg" .
+
+<http://dbpedia.org/resource/Chris_van_Abkoude> a custom:writer ;
+    foaf:name "Chris van Abkoude" .
+
+<http://dbpedia.org/resource/Christabel_Rose_Coleridge> a custom:writer ;
+    foaf:name "Christabel R. Coleridge",
+        "Christabel Rose Coleridge" .
+
+<http://dbpedia.org/resource/Christian_Robinson> a custom:writer ;
+    foaf:name "Christian Robinson" .
+
+<http://dbpedia.org/resource/Christina_Soontornvat> a custom:writer ;
+    foaf:name "Christina Soontornvat" .
+
+<http://dbpedia.org/resource/Christine_Chaundler> a custom:writer ;
+    foaf:name "Christine Chaundler" .
+
+<http://dbpedia.org/resource/Christine_Harris_(author)> a custom:writer ;
+    foaf:name "Christine Harris" .
+
+<http://dbpedia.org/resource/Christophe_Moehrlen> a custom:writer ;
+    foaf:name "Christophe Moehrlen" .
+
+<http://dbpedia.org/resource/Colin_McNaughton> a custom:writer ;
+    foaf:name "Colin McNaughton" .
+
+<http://dbpedia.org/resource/Conrado_Nalé_Roxlo> a custom:writer ;
+    foaf:name "Conrado Nalé Roxlo" .
+
+<http://dbpedia.org/resource/Constance_Savery> a custom:writer ;
+    foaf:name "Constance Savery" .
+
+<http://dbpedia.org/resource/Cora_Taylor> a custom:writer ;
+    foaf:name "Cora Taylor" .
+
+<http://dbpedia.org/resource/Corinne_Demas> a custom:writer ;
+    foaf:name "Corinne Demas" .
+
+<http://dbpedia.org/resource/Cornelis_Johannes_Kieviet> a custom:writer ;
+    foaf:name "Cornelis Johannes Kieviet" .
+
+<http://dbpedia.org/resource/Cyndy_Szekeres> a custom:writer ;
+    foaf:name "Cyndy Szekeres" .
+
+<http://dbpedia.org/resource/Cynthia_Kadohata> a custom:writer ;
+    foaf:name "Cynthia Kadohata" .
+
+<http://dbpedia.org/resource/Cynthia_Leitich_Smith> a custom:writer ;
+    foaf:name "Cynthia Leitich Smith" .
+
+<http://dbpedia.org/resource/Czesław_Janczarski> a custom:writer ;
+    foaf:name "Czeslaw Janczarski" .
+
+<http://dbpedia.org/resource/Cécile_de_Brunhoff> a custom:writer ;
+    foaf:name "Cécile de Brunhoff" .
+
+<http://dbpedia.org/resource/César_Fernández_García> a custom:writer ;
+    foaf:name "César Fernández García" .
+
+<http://dbpedia.org/resource/Dallas_Clayton> a custom:writer ;
+    foaf:name "Dallas Clayton" .
+
+<http://dbpedia.org/resource/Dan_Gutman> a custom:writer ;
+    foaf:name "Dan Gutman" .
+
+<http://dbpedia.org/resource/Daniel_Pinkwater> a custom:writer ;
+    foaf:name "Daniel Pinkwater" .
+
+<http://dbpedia.org/resource/Daniel_Sernine> a custom:writer ;
+    foaf:name "Daniel Sernine" .
+
+<http://dbpedia.org/resource/Daryl_Cobb> a custom:writer ;
+    foaf:name "Daryl Cobb" .
+
+<http://dbpedia.org/resource/David_Baldacci> a custom:writer ;
+    foaf:name "David Baldacci" .
+
+<http://dbpedia.org/resource/David_Díaz_(illustrator)> a custom:writer ;
+    foaf:name "David Díaz" .
+
+<http://dbpedia.org/resource/David_Samoscz> a custom:writer ;
+    foaf:name "David Samoscz" .
+
+<http://dbpedia.org/resource/David_Wiesner> a custom:writer ;
+    foaf:name "David Wiesner" .
+
+<http://dbpedia.org/resource/David_Wood_(actor)> a custom:writer ;
+    foaf:name "David Wood",
+        "OBE" .
+
+<http://dbpedia.org/resource/Deborah_Diesen> a custom:writer ;
+    foaf:name "Deborah Diesen" .
+
+<http://dbpedia.org/resource/Derek_Landy> a custom:writer ;
+    foaf:name "Derek Landy" .
+
+<http://dbpedia.org/resource/Diana_Wynne_Jones> a custom:writer ;
+    foaf:name "Diana Wynne Jones" .
+
+<http://dbpedia.org/resource/Dianna_Hutts_Aston> a custom:writer ;
+    foaf:name "Dianna Hutts Aston" .
+
+<http://dbpedia.org/resource/Dodie_Smith> a custom:writer ;
+    foaf:name "Dodie Smith" .
+
+<http://dbpedia.org/resource/Dominique_Demers> a custom:writer ;
+    foaf:name "Dominique Demers" .
+
+<http://dbpedia.org/resource/Don_Hoffman> a custom:writer ;
+    foaf:name "Don Hoffman" .
+
+<http://dbpedia.org/resource/Don_Tate> a custom:writer ;
+    foaf:name "Don Tate" .
+
+<http://dbpedia.org/resource/Doreen_Cronin> a custom:writer ;
+    foaf:name "Doreen Cronin" .
+
+<http://dbpedia.org/resource/Doris_Buchanan_Smith> a custom:writer ;
+    foaf:name "Doris Buchanan Smith" .
+
+<http://dbpedia.org/resource/Dorothy_Wall> a custom:writer ;
+    foaf:name "Dorothy Wall" .
+
+<http://dbpedia.org/resource/E._B._Lewis_(illustrator)> a custom:writer ;
+    foaf:name "E. B. Lewis" .
+
+<http://dbpedia.org/resource/Ed_Vere> a custom:writer ;
+    foaf:name "Ed Vere" .
+
+<http://dbpedia.org/resource/Ed_Young_(illustrator)> a custom:writer ;
+    foaf:name "Ed Young" .
+
+<http://dbpedia.org/resource/Eddy_C._Bertin> a custom:writer ;
+    foaf:name "Eddy C. Bertin" .
+
+<http://dbpedia.org/resource/Edmondo_De_Amicis> a custom:writer ;
+    foaf:name "Edmondo De Amicis" .
+
+<http://dbpedia.org/resource/Edna_Iturralde> a custom:writer ;
+    foaf:name "Edna Iturralde" .
+
+<http://dbpedia.org/resource/Eduard_Uspensky> a custom:writer ;
+    foaf:name "Eduard Uspensky" .
+
+<http://dbpedia.org/resource/Edward_Wyke-Smith> a custom:writer ;
+    foaf:name "E. A. Wyke-Smith" .
+
+<http://dbpedia.org/resource/Einir_Jones> a custom:writer ;
+    foaf:name "Einir Jones" .
+
+<http://dbpedia.org/resource/Eleanor_Cameron> a custom:writer ;
+    foaf:name "Eleanor Cameron" .
+
+<http://dbpedia.org/resource/Eleanor_Estes> a custom:writer ;
+    foaf:name "Eleanor Estes" .
+
+<http://dbpedia.org/resource/Elena_Odriozola> a custom:writer ;
+    foaf:name "Elena Odriozola" .
+
+<http://dbpedia.org/resource/Elisabetta_Dami> a custom:writer ;
+    foaf:name "Elisabetta Maria Dami" .
+
+<http://dbpedia.org/resource/Elisha_Cooper> a custom:writer ;
+    foaf:name "Elisha Cooper" .
+
+<http://dbpedia.org/resource/Eliza_Wheeler> a custom:writer ;
+    foaf:name "Eliza Wheeler" .
+
+<http://dbpedia.org/resource/Elizabeth_C._Bunce> a custom:writer ;
+    foaf:name "Elizabeth C. Bunce" .
+
+<http://dbpedia.org/resource/Elizabeth_Cleaver> a custom:writer ;
+    foaf:name "Elizabeth Cleaver" .
+
+<http://dbpedia.org/resource/Elizabeth_Coatsworth> a custom:writer ;
+    foaf:name "Elizabeth Coatsworth" .
+
+<http://dbpedia.org/resource/Elizabeth_George_Speare> a custom:writer ;
+    foaf:name "Elizabeth George Speare" .
+
+<http://dbpedia.org/resource/Elizabeth_Goudge> a custom:writer ;
+    foaf:name "Elizabeth Goudge" .
+
+<http://dbpedia.org/resource/Elizabeth_Honey> a custom:writer ;
+    foaf:name "Elizabeth Honey" .
+
+<http://dbpedia.org/resource/Elizabeth_Wagele> a custom:writer ;
+    foaf:name "Elizabeth Wagele" .
+
+<http://dbpedia.org/resource/Elizabeth_Watkin-Jones> a custom:writer ;
+    foaf:name "Elizabeth Watkin-Jones" .
+
+<http://dbpedia.org/resource/Elizabeth_Yates_(writer)> a custom:writer ;
+    foaf:name "Elizabeth Yates" .
+
+<http://dbpedia.org/resource/Ellie_Mathews> a custom:writer ;
+    foaf:name "Ellie Mathews" .
+
+<http://dbpedia.org/resource/Elsa_Beskow> a custom:writer ;
+    foaf:name "Elsa Beskow" .
+
+<http://dbpedia.org/resource/Elsie_Singmaster> a custom:writer ;
+    foaf:name "Elsie Singmaster" .
+
+<http://dbpedia.org/resource/Elva_Ambía> a custom:writer ;
+    foaf:name "Elva Ambía" .
+
+<http://dbpedia.org/resource/Emily_Marion_Harris> a custom:writer ;
+    foaf:name "Emily Marion Harris" .
+
+<http://dbpedia.org/resource/Emma_Perodi> a custom:writer ;
+    foaf:name "Emma Perodi" .
+
+<http://dbpedia.org/resource/Emma_Smith_(author)> a custom:writer ;
+    foaf:name "Emma Smith" .
+
+<http://dbpedia.org/resource/Eoin_Colfer> a custom:writer ;
+    foaf:name "Eoin Colfer" .
+
+<http://dbpedia.org/resource/Eric_Rohmann> a custom:writer ;
+    foaf:name "Eric Rohmann" .
+
+<http://dbpedia.org/resource/Erick_Berry> a custom:writer ;
+    foaf:name "Erick Berry" .
+
+<http://dbpedia.org/resource/Esphyr_Slobodkina> a custom:writer ;
+    foaf:name "Esphyr Slobodkina" .
+
+<http://dbpedia.org/resource/Ester_Wier> a custom:writer ;
+    foaf:name "Ester Wier" .
+
+<http://dbpedia.org/resource/Esther_Forbes> a custom:writer ;
+    foaf:name "Esther Forbes" .
+
+<http://dbpedia.org/resource/Eva_Ibbotson> a custom:writer ;
+    foaf:name "Eva Ibbotson" .
+
+<http://dbpedia.org/resource/Evaline_Ness> a custom:writer ;
+    foaf:name "Evaline Ness" .
+
+<http://dbpedia.org/resource/Ezra_Jack_Keats> a custom:writer ;
+    foaf:name "Ezra Jack Keats" .
+
+<http://dbpedia.org/resource/Fabienne_Kanor> a custom:writer ;
+    foaf:name "Fabienne Kanor" .
+
+<http://dbpedia.org/resource/Fadhil_Abbas_al-Ka'bi> a custom:writer ;
+    foaf:name "Fadhil Abbas al-Ka'bi" .
+
+<http://dbpedia.org/resource/Feenie_Ziner> a custom:writer ;
+    foaf:name "Feenie Ziner" .
+
+<http://dbpedia.org/resource/Felicia_Bond> a custom:writer ;
+    foaf:name "Felicia Bond" .
+
+<http://dbpedia.org/resource/Felix_Aderca> a custom:writer ;
+    foaf:name "Felix Aderca" .
+
+<http://dbpedia.org/resource/Ferenc_Tóthárpád> a custom:writer ;
+    foaf:name "Ferenc Tóthárpád" .
+
+<http://dbpedia.org/resource/Ferry_Piekart> a custom:writer ;
+    foaf:name "Ferry Piekart" .
+
+<http://dbpedia.org/resource/Floyd_Cooper_(illustrator)> a custom:writer ;
+    foaf:name "Floyd Cooper" .
+
+<http://dbpedia.org/resource/Francesca_Simon> a custom:writer ;
+    foaf:name "Francesca Simon" .
+
+<http://dbpedia.org/resource/Francis_J._Finn> a custom:writer ;
+    foaf:name "Francis J. Finn" .
+
+<http://dbpedia.org/resource/Franz_Kurowski> a custom:writer ;
+    foaf:name "Franz Kurowski" .
+
+<http://dbpedia.org/resource/Fred_Whishaw> a custom:writer ;
+    foaf:name "Fred Whishaw",
+        "Frederick Whishaw" .
+
+<http://dbpedia.org/resource/Frederick_Marryat> a custom:writer ;
+    foaf:name "Frederick Marryat" .
+
+<http://dbpedia.org/resource/G._P._Rajarathnam> a custom:writer ;
+    foaf:name "G. P. Rajarathnam" .
+
+<http://dbpedia.org/resource/Gabi_Swiatkowska> a custom:writer ;
+    foaf:name "Gabi Swiatkowska" .
+
+<http://dbpedia.org/resource/Gabrielle_Roy> a custom:writer ;
+    foaf:name "Gabrielle Roy" .
+
+<http://dbpedia.org/resource/Geneviève_Brisac> a custom:writer ;
+    foaf:name "Geneviève Brisac" .
+
+<http://dbpedia.org/resource/Gennifer_Choldenko> a custom:writer ;
+    foaf:name "Gennifer Choldenko" .
+
+<http://dbpedia.org/resource/Geoffrey_Trease> a custom:writer ;
+    foaf:name "Geoffrey Trease" .
+
+<http://dbpedia.org/resource/George_Ancona> a custom:writer ;
+    foaf:name "George Ancona" .
+
+<http://dbpedia.org/resource/Ghadam-Ali_Sarami> a custom:writer ;
+    foaf:name "Ghadam-Ali Sarami" .
+
+<http://dbpedia.org/resource/Gigia_Talarico> a custom:writer ;
+    foaf:name "Gigia Talarico" .
+
+<http://dbpedia.org/resource/Ginger_Wadsworth> a custom:writer ;
+    foaf:name "Ginger Wadsworth" .
+
+<http://dbpedia.org/resource/Glen_Rounds> a custom:writer ;
+    foaf:name "Glen Rounds" .
+
+<http://dbpedia.org/resource/Glenda_Millard> a custom:writer ;
+    foaf:name "Glenda Millard" .
+
+<http://dbpedia.org/resource/Glyn_Parry_(author)> a custom:writer ;
+    foaf:name "Glyn Parry" .
+
+<http://dbpedia.org/resource/Grace_Maccarone> a custom:writer ;
+    foaf:name "Grace Maccarone" .
+
+<http://dbpedia.org/resource/Grace_Moon> a custom:writer ;
+    foaf:name "Grace Moon" .
+
+<http://dbpedia.org/resource/Gunnel_Linde> a custom:writer ;
+    foaf:name "Gunnel Linde" .
+
+<http://dbpedia.org/resource/Guus_Kuijer> a custom:writer ;
+    foaf:name "Guus Kuijer" .
+
+<http://dbpedia.org/resource/Guy_N._Smith> a custom:writer ;
+    foaf:name "Guy N. Smith" .
+
+<http://dbpedia.org/resource/Gyo_Fujikawa> a custom:writer ;
+    foaf:name "Gyō Fujikawa",
+        "藤川堯" .
+
+<http://dbpedia.org/resource/Haemi_Balgassi> a custom:writer ;
+    foaf:name "Haemi Balgassi" .
+
+<http://dbpedia.org/resource/Han_G._Hoekstra> a custom:writer ;
+    foaf:name "Han Gerard Hoekstra" .
+
+<http://dbpedia.org/resource/Harriët_van_Reek> a custom:writer ;
+    foaf:name "Harriët van Reek" .
+
+<http://dbpedia.org/resource/Heather_Gemmen_Wilson> a custom:writer ;
+    foaf:name "Heather Gemmen" .
+
+<http://dbpedia.org/resource/Helen_Nicoll> a custom:writer ;
+    foaf:name "Helen Nicoll" .
+
+<http://dbpedia.org/resource/Helen_Palmer_(writer)> a custom:writer ;
+    foaf:name "Helen Palmer" .
+
+<http://dbpedia.org/resource/Helen_Roney_Sattler> a custom:writer ;
+    foaf:name "Helen Roney Sattler" .
+
+<http://dbpedia.org/resource/Herbert_Best> a custom:writer ;
+    foaf:name "Herbert Best" .
+
+<http://dbpedia.org/resource/Hervé_Tullet> a custom:writer ;
+    foaf:name "Hervé Tullet de inglaterra" .
+
+<http://dbpedia.org/resource/Hester_Burton> a custom:writer ;
+    foaf:name "Hester Burton" .
+
+<http://dbpedia.org/resource/Hildegard_Woodward> a custom:writer ;
+    foaf:name "Hildegard Woodward" .
+
+<http://dbpedia.org/resource/Holly_Black> a custom:writer ;
+    foaf:name "Holly Black" .
+
+<http://dbpedia.org/resource/Howard_R._Garis> a custom:writer ;
+    foaf:name "Clarence Young",
+        "Howard R. Garis",
+        "Howard Roger Garis",
+        "Lester Chadwick" .
+
+<http://dbpedia.org/resource/Huang_Qingyun> a custom:writer ;
+    foaf:name "Huang Qingyun" .
+
+<http://dbpedia.org/resource/Hugh_Lofting> a custom:writer ;
+    foaf:name "Hugh Lofting" .
+
+<http://dbpedia.org/resource/I._Dragoslav> a custom:writer ;
+    foaf:name "Ion Sumanariu Ivanciuc",
+        "Ion V. Ivaciuc" .
+
+<http://dbpedia.org/resource/Ion_Creangă> a custom:writer ;
+    foaf:name "Ion Creangă" .
+
+<http://dbpedia.org/resource/Iordan_Chimet> a custom:writer ;
+    foaf:name "Iordan Chimet" .
+
+<http://dbpedia.org/resource/Jackie_French_Koller> a custom:writer ;
+    foaf:name "Jackie French Koller" .
+
+<http://dbpedia.org/resource/Jackie_Morris> a custom:writer ;
+    foaf:name "Jackie Morris" .
+
+<http://dbpedia.org/resource/James_Dashner> a custom:writer ;
+    foaf:name "James Dashner" .
+
+<http://dbpedia.org/resource/James_Duncan_Lawrence_(author)> a custom:writer ;
+    foaf:name "James Duncan Lawrence" .
+
+<http://dbpedia.org/resource/James_Haskins> a custom:writer ;
+    foaf:name "James Haskins" .
+
+<http://dbpedia.org/resource/James_Krüss> a custom:writer ;
+    foaf:name "James Krüss" .
+
+<http://dbpedia.org/resource/James_Reeves_(writer)> a custom:writer ;
+    foaf:name "James Reeves" .
+
+<http://dbpedia.org/resource/Jamie_Gilson> a custom:writer ;
+    foaf:name "Jamie Gilson" .
+
+<http://dbpedia.org/resource/Jan_Mark> a custom:writer ;
+    foaf:name "Jan Mark" .
+
+<http://dbpedia.org/resource/Jan_Ormerod> a custom:writer ;
+    foaf:name "Jan Ormerod" .
+
+<http://dbpedia.org/resource/Jane_Leslie_Conly> a custom:writer ;
+    foaf:name "Jane Leslie Conly" .
+
+<http://dbpedia.org/resource/Jane_Thayer> a custom:writer ;
+    foaf:name "Jane Thayer" .
+
+<http://dbpedia.org/resource/Janet_Lunn> a custom:writer ;
+    foaf:name "Janet Louise Lunn" .
+
+<http://dbpedia.org/resource/Janet_Tashjian> a custom:writer ;
+    foaf:name "Janet Tashjian" .
+
+<http://dbpedia.org/resource/Jason_Chin> a custom:writer ;
+    foaf:name "Jason Chin" .
+
+<http://dbpedia.org/resource/Jean_Rae_Baxter> a custom:writer ;
+    foaf:name "Jean Rae Baxter" .
+
+<http://dbpedia.org/resource/Jean_Rikhoff> a custom:writer ;
+    foaf:name "Jean Rikhoff" .
+
+<http://dbpedia.org/resource/Jean_de_Brunhoff> a custom:writer ;
+    foaf:name "Jean de Brunhoff" .
+
+<http://dbpedia.org/resource/Jeanne_Birdsall> a custom:writer ;
+    foaf:name "Jeanne Birdsall" .
+
+<http://dbpedia.org/resource/Jeff_Sampson> a custom:writer ;
+    foaf:name "Jeff Sampson" .
+
+<http://dbpedia.org/resource/Jennie_Lindquist> a custom:writer ;
+    foaf:name "Jennie Dorothea Lindquist" .
+
+<http://dbpedia.org/resource/Jenny_Nimmo> a custom:writer ;
+    foaf:name "Jenny Nimmo" .
+
+<http://dbpedia.org/resource/Jenny_Valentine> a custom:writer ;
+    foaf:name "Jenny Valentine" .
+
+<http://dbpedia.org/resource/Jens_Fink-Jensen> a custom:writer ;
+    foaf:name "Jens Fink-Jensen" .
+
+<http://dbpedia.org/resource/Jeremy_Strong_(author)> a custom:writer ;
+    foaf:name "Jeremy Strong" .
+
+<http://dbpedia.org/resource/Jerry_Pinkney> a custom:writer ;
+    foaf:name "Jerry Pinkney" .
+
+<http://dbpedia.org/resource/Jerry_Spinelli> a custom:writer ;
+    foaf:name "Jerry Spinelli" .
+
+<http://dbpedia.org/resource/Jim_Kjelgaard> a custom:writer ;
+    foaf:name "Jim  Kjelgaard",
+        "Jim Kjelgaard" .
+
+<http://dbpedia.org/resource/Jo_Whittemore> a custom:writer ;
+    foaf:name "Jo Whittemore" .
+
+<http://dbpedia.org/resource/Joan_Aiken> a custom:writer ;
+    foaf:name "Joan Aiken" .
+
+<http://dbpedia.org/resource/Joba_Murmu> a custom:writer ;
+    foaf:name "Joba Murmu" .
+
+<http://dbpedia.org/resource/Jodi_Carmichael> a custom:writer ;
+    foaf:name "Jodi Carmichael" .
+
+<http://dbpedia.org/resource/Johanna_Spyri> a custom:writer ;
+    foaf:name "Johanna Spyri" .
+
+<http://dbpedia.org/resource/Johanna_Thydell> a custom:writer ;
+    foaf:name "Johanna Thydell" .
+
+<http://dbpedia.org/resource/John_D._Fitzgerald> a custom:writer ;
+    foaf:name "John D. Fitzgerald" .
+
+<http://dbpedia.org/resource/John_F._Hayes_(writer)> a custom:writer ;
+    foaf:name "John F. Hayes" .
+
+<http://dbpedia.org/resource/John_Lymington> a custom:writer ;
+    foaf:name "John Lymington",
+        "John Richard Newton Chance" .
+
+<http://dbpedia.org/resource/John_Schoenherr> a custom:writer ;
+    foaf:name "John Schoenherr" .
+
+<http://dbpedia.org/resource/John_Townsend_Trowbridge> a custom:writer ;
+    foaf:name "John Townsend Trowbridge" .
+
+<http://dbpedia.org/resource/Johnny_Gruelle> a custom:writer ;
+    foaf:name "Johnny Gruelle" .
+
+<http://dbpedia.org/resource/Jon_Klassen> a custom:writer ;
+    foaf:name "Jon Klassen" .
+
+<http://dbpedia.org/resource/Jostein_Gaarder> a custom:writer ;
+    foaf:name "Jostein Gaarder" .
+
+<http://dbpedia.org/resource/Joy_Watson> a custom:writer ;
+    foaf:name "Joy Watson" .
+
+<http://dbpedia.org/resource/Juana_Martinez-Neal> a custom:writer ;
+    foaf:name "Juana Martinez-Neal" .
+
+<http://dbpedia.org/resource/Judith_Kerr> a custom:writer ;
+    foaf:name "Judith Kerr" .
+
+<http://dbpedia.org/resource/Julia_Davis_Adams> a custom:writer ;
+    foaf:name "Julia Davis Adams" .
+
+<http://dbpedia.org/resource/Juliana_Horatia_Ewing> a custom:writer ;
+    foaf:name "Juliana Horatia Ewing" .
+
+<http://dbpedia.org/resource/Julie_Campbell_Tatham> a custom:writer ;
+    foaf:name "Julie Campbell Tatham" .
+
+<http://dbpedia.org/resource/Józsi_Jenő_Tersánszky> a custom:writer ;
+    foaf:name "Józsi Jenő Tersánszky" .
+
+<http://dbpedia.org/resource/Kami_Garcia> a custom:writer ;
+    foaf:name "Kami Garcia" .
+
+<http://dbpedia.org/resource/Kari-Lynn_Winters> a custom:writer ;
+    foaf:name "Kari-Lynn Winters" .
+
+<http://dbpedia.org/resource/Kate_DiCamillo> a custom:writer ;
+    foaf:name "Kate DiCamillo" .
+
+<http://dbpedia.org/resource/Kate_Forsyth> a custom:writer ;
+    foaf:name "Kate Forsyth" .
+
+<http://dbpedia.org/resource/Kate_Klise> a custom:writer ;
+    foaf:name "Kate Klise" .
+
+<http://dbpedia.org/resource/Katherine_Binney_Shippen> a custom:writer ;
+    foaf:name "Katherine Binney Shippen" .
+
+<http://dbpedia.org/resource/Katherine_Milhous> a custom:writer ;
+    foaf:name "Katherine Milhous" .
+
+<http://dbpedia.org/resource/Katherine_Paterson> a custom:writer ;
+    foaf:name "Katherine Paterson" .
+
+<http://dbpedia.org/resource/Kathleen_O'Grady> a custom:writer ;
+    foaf:name "Kathleen O'Grady" .
+
+<http://dbpedia.org/resource/Katka_Zupančič> a custom:writer ;
+    foaf:name "Katka Zupančič" .
+
+<http://dbpedia.org/resource/Keir_Graff> a custom:writer ;
+    foaf:name "Keir Graff" .
+
+<http://dbpedia.org/resource/Kenji_Miyazawa> a custom:writer ;
+    foaf:name "Kenji Miyazawa" .
+
+<http://dbpedia.org/resource/Kevin_Henkes> a custom:writer ;
+    foaf:name "Kevin Henkes" .
+
+<http://dbpedia.org/resource/Khyrunnisa_A.> a custom:writer ;
+    foaf:name "Khyrunnisa A." .
+
+<http://dbpedia.org/resource/Kola_Onadipe> a custom:writer ;
+    foaf:name "Kola Onadipe" .
+
+<http://dbpedia.org/resource/Kresley_Cole> a custom:writer ;
+    foaf:name "Kresley Cole" .
+
+<http://dbpedia.org/resource/Kumud_Chandra_Hazarika> a custom:writer ;
+    foaf:name "Ranju Hazarika" .
+
+<http://dbpedia.org/resource/Kurushima_Takehiko> a custom:writer ;
+    foaf:name "Kurushima Takehiko" .
+
+<http://dbpedia.org/resource/Kyoko_Mizuki> a custom:writer ;
+    foaf:name "Kyoko Mizuki" .
+
+<http://dbpedia.org/resource/Lauren_Barnholdt> a custom:writer ;
+    foaf:name "Lauren Barnholdt" .
+
+<http://dbpedia.org/resource/Lauren_Child> a custom:writer ;
+    foaf:name "Lauren Child" .
+
+<http://dbpedia.org/resource/Lauren_Wolk> a custom:writer ;
+    foaf:name "Lauren Wolk" .
+
+<http://dbpedia.org/resource/Laurence_Yep> a custom:writer ;
+    foaf:name "Laurence Yep" .
+
+<http://dbpedia.org/resource/Laurent_de_Brunhoff> a custom:writer ;
+    foaf:name "Laurent de Brunhoff" .
+
+<http://dbpedia.org/resource/Laurie_Winn_Carlson> a custom:writer ;
+    foaf:name "Laurie Winn Carlson" .
+
+<http://dbpedia.org/resource/Leo_Politi> a custom:writer ;
+    foaf:name "Leo Politi" .
+
+<http://dbpedia.org/resource/Leon_Garfield> a custom:writer ;
+    foaf:name "Leon Garfield" .
+
+<http://dbpedia.org/resource/Lewis_Carroll> a custom:writer ;
+    foaf:name "Lewis Carroll" .
+
+<http://dbpedia.org/resource/Lois_Duncan> a custom:writer ;
+    foaf:name "Lois Duncan" .
+
+<http://dbpedia.org/resource/Lotte_Salling> a custom:writer ;
+    foaf:name "Lotte Salling" .
+
+<http://dbpedia.org/resource/Louis_Phillips_(author)> a custom:writer ;
+    foaf:name "Louis Phillips" .
+
+<http://dbpedia.org/resource/Louise_Andrews_Kent> a custom:writer ;
+    foaf:name "Louise Andrews Kent" .
+
+<http://dbpedia.org/resource/Louise_Fitzhugh> a custom:writer ;
+    foaf:name "Louise Fitzhugh" .
+
+<http://dbpedia.org/resource/Ludwig_Bemelmans> a custom:writer ;
+    foaf:name "Ludwig Bemelmans" .
+
+<http://dbpedia.org/resource/Lynley_Dodd> a custom:writer ;
+    foaf:name "Dame Lynley Dodd" .
+
+<http://dbpedia.org/resource/Lynne_Kelly_(fiction_writer)> a custom:writer ;
+    foaf:name "Lynne Kelly" .
+
+<http://dbpedia.org/resource/Lyuben_Dilov> a custom:writer ;
+    foaf:name "Lyuben Dilov" .
+
+<http://dbpedia.org/resource/M._B._Goffstein> a custom:writer ;
+    foaf:name "M. B. Goffstein" .
+
+<http://dbpedia.org/resource/M._Balfas> a custom:writer ;
+    foaf:name "M. Balfas" .
+
+<http://dbpedia.org/resource/M._G._Harris> a custom:writer ;
+    foaf:name "M. G. Harris" .
+
+<http://dbpedia.org/resource/Mal_Peet> a custom:writer ;
+    foaf:name "Mal Peet" .
+
+<http://dbpedia.org/resource/Malayath_Appunni> a custom:writer ;
+    foaf:name "Malayath Appunni" .
+
+<http://dbpedia.org/resource/Mara_Rockliff> a custom:writer ;
+    foaf:name "Mara Rockliff" .
+
+<http://dbpedia.org/resource/Marc_Simont> a custom:writer ;
+    foaf:name "Marc Simont" .
+
+<http://dbpedia.org/resource/Marga_T> a custom:writer ;
+    foaf:name "Marga T" .
+
+<http://dbpedia.org/resource/Margaret_Alison_Johansen> a custom:writer ;
+    foaf:name "Margaret Alison Johansen" .
+
+<http://dbpedia.org/resource/Margaret_Hillert> a custom:writer ;
+    foaf:name "Margaret Hillert" .
+
+<http://dbpedia.org/resource/Margaret_Laurence> a custom:writer ;
+    foaf:name "Margaret Laurence" .
+
+<http://dbpedia.org/resource/Margaret_Mahy> a custom:writer ;
+    foaf:name "Margaret Mahy" .
+
+<http://dbpedia.org/resource/Margaret_Mayo_(children's_author)> a custom:writer ;
+    foaf:name "Margaret Mary Cumming Mayo" .
+
+<http://dbpedia.org/resource/Margaret_Wise_Brown> a custom:writer ;
+    foaf:name "Margaret Wise Brown" .
+
+<http://dbpedia.org/resource/Margie_Orford> a custom:writer ;
+    foaf:name "Margie Orford" .
+
+<http://dbpedia.org/resource/Margriet_Heymans> a custom:writer ;
+    foaf:name "Margiet Heymans" .
+
+<http://dbpedia.org/resource/Marguerite_de_Angeli> a custom:writer ;
+    foaf:name "Marguerite de Angeli" .
+
+<http://dbpedia.org/resource/Maria_Kownacka> a custom:writer ;
+    foaf:name "Maria Kownacka" .
+
+<http://dbpedia.org/resource/Maria_Prilezhayeva> a custom:writer ;
+    foaf:name "Maria Prilezhayeva" .
+
+<http://dbpedia.org/resource/Maria_Susanna_Cummins> a custom:writer ;
+    foaf:name "Maria Susanna Cummins" .
+
+<http://dbpedia.org/resource/Marianne_Monson> a custom:writer ;
+    foaf:name "Marianne Monson" .
+
+<http://dbpedia.org/resource/Marilyn_Kaye> a custom:writer ;
+    foaf:name "Marilyn Kaye" .
+
+<http://dbpedia.org/resource/Marion_Deuchars> a custom:writer ;
+    foaf:name "Marion Deuchars" .
+
+<http://dbpedia.org/resource/Marion_Manville_Pope> a custom:writer ;
+    foaf:name "Marion Manville Pope" .
+
+<http://dbpedia.org/resource/Marius_Gabriel> a custom:writer ;
+    foaf:name "Marius Gabriel Cipolla" .
+
+<http://dbpedia.org/resource/Mark_Burgess_(children's_author)> a custom:writer ;
+    foaf:name "Mark Burgess" .
+
+<http://dbpedia.org/resource/Marla_Frazee> a custom:writer ;
+    foaf:name "Marla Frazee" .
+
+<http://dbpedia.org/resource/Marry_A._Somby> a custom:writer ;
+    foaf:name "Marry Ailonieida Sombán Mari" .
+
+<http://dbpedia.org/resource/Mary_Alice_Faid> a custom:writer ;
+    foaf:name "Mary Alice Faid" .
+
+<http://dbpedia.org/resource/Mary_Francis_Shura> a custom:writer ;
+    foaf:name "Mary Francis Young Shura Craig" .
+
+<http://dbpedia.org/resource/Mary_Gould_Davis> a custom:writer ;
+    foaf:name "Mary Gould Davis" .
+
+<http://dbpedia.org/resource/Mary_Jane_Auch> a custom:writer ;
+    foaf:name "Mary Jane Auch" .
+
+<http://dbpedia.org/resource/Mary_Louisa_Molesworth> a custom:writer ;
+    foaf:name "Ennis Graham",
+        "Mary Louisa Molesworth" .
+
+<http://dbpedia.org/resource/Mary_Martha_Sherwood> a custom:writer ;
+    foaf:name "Mary Martha Sherwood" .
+
+<http://dbpedia.org/resource/Mary_Norton_(writer)> a custom:writer ;
+    foaf:name "Mary Norton" .
+
+<http://dbpedia.org/resource/Mary_Stolz> a custom:writer ;
+    foaf:name "Mary Stolz" .
+
+<http://dbpedia.org/resource/María_Elena_Walsh> a custom:writer ;
+    foaf:name "Maria Elena Walsh",
+        "María Elena Walsh" .
+
+<http://dbpedia.org/resource/Masajirō_Kojima> a custom:writer ;
+    foaf:name "Masajirō Kojima" .
+
+<http://dbpedia.org/resource/Matt_Zurbo> a custom:writer ;
+    foaf:name "Matt Zurbo" .
+
+<http://dbpedia.org/resource/Max_Huwyler> a custom:writer ;
+    foaf:name "Max Huwyler" .
+
+<http://dbpedia.org/resource/Max_Kruse_(author)> a custom:writer ;
+    foaf:name "Max Kruse" .
+
+<http://dbpedia.org/resource/Megan_McDonald> a custom:writer ;
+    foaf:name "Alicia McDonald" .
+
+<http://dbpedia.org/resource/Mehdi_Azar_Yazdi> a custom:writer ;
+    foaf:name "Mehdi Azar-Yazdi" .
+
+<http://dbpedia.org/resource/Meindert_DeJong> a custom:writer ;
+    foaf:name "Meindert De Jong" .
+
+<http://dbpedia.org/resource/Mercer_Mayer> a custom:writer ;
+    foaf:name "Mercer Mayer" .
+
+<http://dbpedia.org/resource/Michael_Daniel_Ambatchew> a custom:writer ;
+    foaf:name "Michael Daniel Ambatchew" .
+
+<http://dbpedia.org/resource/Michael_Lawrence_(writer)> a custom:writer ;
+    foaf:name "Michael Lawrence" .
+
+<http://dbpedia.org/resource/Michael_Rosen> a custom:writer ;
+    foaf:name "Michael Rosen" .
+
+<http://dbpedia.org/resource/Michelle_Cartlidge> a custom:writer ;
+    foaf:name "Michelle Cartlidge" .
+
+<http://dbpedia.org/resource/Michelle_Paver> a custom:writer ;
+    foaf:name "Michelle Paver" .
+
+<http://dbpedia.org/resource/Michèle_Gavazzi> a custom:writer ;
+    foaf:name "Michèle Gavazzi" .
+
+<http://dbpedia.org/resource/Miekichi_Suzuki> a custom:writer ;
+    foaf:name "Miekichi Suzuki" .
+
+<http://dbpedia.org/resource/Mihail_Sadoveanu> a custom:writer ;
+    foaf:name "Mihail Sadoveanu" .
+
+<http://dbpedia.org/resource/Mildred_Pitts_Walter> a custom:writer ;
+    foaf:name "Mildred Pitts Walter" .
+
+<http://dbpedia.org/resource/Mira_Lobe> a custom:writer ;
+    foaf:name "Mira Lobe" .
+
+<http://dbpedia.org/resource/Mira_W.> a custom:writer ;
+    foaf:name "Mira W." .
+
+<http://dbpedia.org/resource/Miriam_Young> a custom:writer ;
+    foaf:name "Miriam Young" .
+
+<http://dbpedia.org/resource/Mitsumasa_Anno> a custom:writer ;
+    foaf:name "Mitsumasa Anno" .
+
+<http://dbpedia.org/resource/Moni_Nilsson-Brännström> a custom:writer ;
+    foaf:name "Moni Nilsson-Brännström" .
+
+<http://dbpedia.org/resource/Monica_Hughes> a custom:writer ;
+    foaf:name "Monica Hughes" .
+
+<http://dbpedia.org/resource/Monica_Shannon> a custom:writer ;
+    foaf:name "Monica Shannon" .
+
+<http://dbpedia.org/resource/Muhamma_Ramanan> a custom:writer ;
+    foaf:name "Muhamma Ramanan" .
+
+<http://dbpedia.org/resource/Mărgărita_Miller-Verghy> a custom:writer ;
+    foaf:name "Mărgărita  Miller-Verghy" .
+
+<http://dbpedia.org/resource/N._D._Wilson> a custom:writer ;
+    foaf:name "N. D. Wilson" .
+
+<http://dbpedia.org/resource/N._M._Browne> a custom:writer ;
+    foaf:name "N. M. Browne" .
+
+<http://dbpedia.org/resource/Nahoko_Uehashi> a custom:writer ;
+    foaf:name "Nahoko Uehashi" .
+
+<http://dbpedia.org/resource/Nan_Chauncy> a custom:writer ;
+    foaf:name "Nan Chauncy" .
+
+<http://dbpedia.org/resource/Nancy_Farmer> a custom:writer ;
+    foaf:name "Nancy Farmer" .
+
+<http://dbpedia.org/resource/Nancy_McArthur> a custom:writer ;
+    foaf:name "Nancy McArthur" .
+
+<http://dbpedia.org/resource/Nancy_Wood_(author)> a custom:writer ;
+    foaf:name "Nancy Wood" .
+
+<http://dbpedia.org/resource/Natalie_Jane_Prior> a custom:writer ;
+    foaf:name "Natalie Jane Prior" .
+
+<http://dbpedia.org/resource/Nathaniel_Benchley> a custom:writer ;
+    foaf:name "Nathaniel Benchley" .
+
+<http://dbpedia.org/resource/Nicolae_Constantin_Batzaria> a custom:writer ;
+    foaf:name "Nicolae Constantin Batzaria" .
+
+<http://dbpedia.org/resource/Nienke_van_Hichtum> a custom:writer ;
+    foaf:name "Nienke van Hichtum" .
+
+<http://dbpedia.org/resource/Nikki_Loftin> a custom:writer ;
+    foaf:name "Nikki Loftin" .
+
+<http://dbpedia.org/resource/Nikolay_Nosov> a custom:writer ;
+    foaf:name "Nikolay Nosov" .
+
+<http://dbpedia.org/resource/Nina_Bawden> a custom:writer ;
+    foaf:name "Nina Bawden" .
+
+<http://dbpedia.org/resource/Nor_Sanavongsay> a custom:writer ;
+    foaf:name "Nor Sanavongsay" .
+
+<http://dbpedia.org/resource/Noriko_Ogiwara> a custom:writer ;
+    foaf:name "Noriko Ogiwara" .
+
+<http://dbpedia.org/resource/Oka_Rusmini> a custom:writer ;
+    foaf:name "Oka Rusmini" .
+
+<http://dbpedia.org/resource/Okky_Madasari> a custom:writer ;
+    foaf:name "Okky Madasari" .
+
+<http://dbpedia.org/resource/Oksana_Lushchevska> a custom:writer ;
+    foaf:name "Oksana Lushchevska" .
+
+<http://dbpedia.org/resource/P._D._Eastman> a custom:writer ;
+    foaf:name "P. D. Eastman",
+        "Phil Eastman" .
+
+<http://dbpedia.org/resource/P._Narendranath> a custom:writer ;
+    foaf:name "P. Narendranath" .
+
+<http://dbpedia.org/resource/Pam_Muñoz_Ryan> a custom:writer ;
+    foaf:name "Pam Muñoz Ryan" .
+
+<http://dbpedia.org/resource/Paro_Anand> a custom:writer ;
+    foaf:name "Paro Anand" .
+
+<http://dbpedia.org/resource/Patricia_McKissack> a custom:writer ;
+    foaf:name "Patricia \"Pat\" McKissack" .
+
+<http://dbpedia.org/resource/Patrick_Carman> a custom:writer ;
+    foaf:name "Patrick Carman" .
+
+<http://dbpedia.org/resource/Paul-Jacques_Bonzon> a custom:writer ;
+    foaf:name "Paul-Jacques Bonzon" .
+
+<http://dbpedia.org/resource/Paul_Biegel> a custom:writer ;
+    foaf:name "Paul Biegel" .
+
+<http://dbpedia.org/resource/Paul_Fleischman> a custom:writer ;
+    foaf:name "Paul Fleischman" .
+
+<http://dbpedia.org/resource/Paul_Goble_(writer_and_illustrator)> a custom:writer ;
+    foaf:name "Paul Goble" .
+
+<http://dbpedia.org/resource/Paul_Shipton> a custom:writer ;
+    foaf:name "Paul Shipton" .
+
+<http://dbpedia.org/resource/Paul_Stewart_(writer)> a custom:writer ;
+    foaf:name "Paul Stewart" .
+
+<http://dbpedia.org/resource/Paula_Fox> a custom:writer ;
+    foaf:name "Paula Fox" .
+
+<http://dbpedia.org/resource/Paulette_Bourgeois> a custom:writer ;
+    foaf:name "Paulette Bourgeois" .
+
+<http://dbpedia.org/resource/Pedro_Bandeira> a custom:writer ;
+    foaf:name "Pedro Bandeira" .
+
+<http://dbpedia.org/resource/Penni_Russon> a custom:writer ;
+    foaf:name "Penni Russon" .
+
+<http://dbpedia.org/resource/Perry_Moore> a custom:writer ;
+    foaf:name "Perry Moore" .
+
+<http://dbpedia.org/resource/Peter_Sís> a custom:writer ;
+    foaf:name "Peter Sís" .
+
+<http://dbpedia.org/resource/Petraq_Zoto> a custom:writer ;
+    foaf:name "Petraq Zoto" .
+
+<http://dbpedia.org/resource/Phil_Farrand> a custom:writer ;
+    foaf:name "Phil Farrand" .
+
+<http://dbpedia.org/resource/Philip_Ardagh> a custom:writer ;
+    foaf:name "Philip Ardagh" .
+
+<http://dbpedia.org/resource/Philip_Gross> a custom:writer ;
+    foaf:name "Philip Gross" .
+
+<http://dbpedia.org/resource/Philippa_Pearce> a custom:writer ;
+    foaf:name "Philippa Pearce" .
+
+<http://dbpedia.org/resource/Phoebe_Gilman> a custom:writer ;
+    foaf:name "Phoebe Gilman" .
+
+<http://dbpedia.org/resource/Pieretta_Dawn> a custom:writer ;
+    foaf:name "Pieretta Dawn" .
+
+<http://dbpedia.org/resource/Pierre_Gamarra> a custom:writer ;
+    foaf:name "Pierre Gamarra" .
+
+<http://dbpedia.org/resource/Prabhakiran_Jain> a custom:writer ;
+    foaf:name "Dr. Prabhakiran Jain" .
+
+<http://dbpedia.org/resource/Priscilla_Cummings> a custom:writer ;
+    foaf:name "Priscilla Cummings" .
+
+<http://dbpedia.org/resource/Putu_Oka_Sukanta> a custom:writer ;
+    foaf:name "Putu Oka Sukanta" .
+
+<http://dbpedia.org/resource/Queenie_Scott-Hopper> a custom:writer ;
+    foaf:name "Mabel Olive Scott-Hopper" .
+
+<http://dbpedia.org/resource/Rachel_Field> a custom:writer ;
+    foaf:name "Rachel Field" .
+
+<http://dbpedia.org/resource/Raffi> a custom:writer ;
+    foaf:name "Raffi" .
+
+<http://dbpedia.org/resource/Ransom_Riggs> a custom:writer ;
+    foaf:name "Ransom Riggs" .
+
+<http://dbpedia.org/resource/Rebecca_Fjelland_Davis> a custom:writer ;
+    foaf:name "Rebecca Fjelland Davis" .
+
+<http://dbpedia.org/resource/Rie_Cramer> a custom:writer ;
+    foaf:name "Rie Cramer" .
+
+<http://dbpedia.org/resource/Rieko_Nakagawa> a custom:writer ;
+    foaf:name "Rieko Nakagawa" .
+
+<http://dbpedia.org/resource/Rindert_Kromhout> a custom:writer ;
+    foaf:name "Rindert Kromhout" .
+
+<http://dbpedia.org/resource/Robbie_Branscum> a custom:writer ;
+    foaf:name "Robbie Branscum" .
+
+<http://dbpedia.org/resource/Robert_J._Burch> a custom:writer ;
+    foaf:name "Robert J. Burch" .
+
+<http://dbpedia.org/resource/Robert_Kraus> a custom:writer ;
+    foaf:name "Robert Kraus" .
+
+<http://dbpedia.org/resource/Robert_Leeson> a custom:writer ;
+    foaf:name "Robert Leeson" .
+
+<http://dbpedia.org/resource/Robert_McCloskey> a custom:writer ;
+    foaf:name "Robert McCloskey" .
+
+<http://dbpedia.org/resource/Robert_Munsch> a custom:writer ;
+    foaf:name "Robert Munsch" .
+
+<http://dbpedia.org/resource/Robert_Quackenbush> a custom:writer ;
+    foaf:name "Robert Quackenbush" .
+
+<http://dbpedia.org/resource/Robert_Siegel_(author)> a custom:writer ;
+    foaf:name "Robert Siegel" .
+
+<http://dbpedia.org/resource/Robert_Westall> a custom:writer ;
+    foaf:name "Robert Westall" .
+
+<http://dbpedia.org/resource/Robin_Koontz> a custom:writer ;
+    foaf:name "Robin Koontz" .
+
+<http://dbpedia.org/resource/Robin_McKinley> a custom:writer ;
+    foaf:name "Robin McKinley" .
+
+<http://dbpedia.org/resource/Robin_Stevens_(author)> a custom:writer ;
+    foaf:name "Robin Stevens" .
+
+<http://dbpedia.org/resource/Roderick_Gordon> a custom:writer ;
+    foaf:name "Roderick Gordon" .
+
+<http://dbpedia.org/resource/Roger_Garis> a custom:writer ;
+    foaf:name "Roger Garis" .
+
+<http://dbpedia.org/resource/Roland_Harvey> a custom:writer ;
+    foaf:name "Roland Harvey" .
+
+<http://dbpedia.org/resource/Roman_Pisarski> a custom:writer ;
+    foaf:name "Roman Pisarski" .
+
+<http://dbpedia.org/resource/Rosemary_Sutcliff> a custom:writer ;
+    foaf:name "Rosemary Sutcliff" .
+
+<http://dbpedia.org/resource/Roshani_Chokshi> a custom:writer ;
+    foaf:name "Roshani Chokshi" .
+
+<http://dbpedia.org/resource/Ruby_Altizer_Roberts> a custom:writer ;
+    foaf:name "Ruby Altizer Roberts" .
+
+<http://dbpedia.org/resource/Ruth_M._Arthur> a custom:writer ;
+    foaf:name "Ruth Mabel Arthur Huggins" .
+
+<http://dbpedia.org/resource/Ruth_Nichols_(author)> a custom:writer ;
+    foaf:name "Ruth Nichols" .
+
+<http://dbpedia.org/resource/Ruth_Paul> a custom:writer ;
+    foaf:name "Ruth Paul" .
+
+<http://dbpedia.org/resource/Ruth_Plumly_Thompson> a custom:writer ;
+    foaf:name "Ruth Plumly Thompson" .
+
+<http://dbpedia.org/resource/Ruth_Stiles_Gannett> a custom:writer ;
+    foaf:name "Ruth Stiles Gannett" .
+
+<http://dbpedia.org/resource/SD_Nelson> a custom:writer ;
+    foaf:name "SD Nelson" .
+
+<http://dbpedia.org/resource/Sam_Campbell_(writer)> a custom:writer ;
+    foaf:name "Sam Campbell" .
+
+<http://dbpedia.org/resource/Sam_Llewellyn> a custom:writer ;
+    foaf:name "Sam Llewellyn" .
+
+<http://dbpedia.org/resource/Sara_Addington> a custom:writer ;
+    foaf:name "Sarah Addington" .
+
+<http://dbpedia.org/resource/Sarah_Frances_Hardy> a custom:writer ;
+    foaf:name "Sarah Frances Hardy" .
+
+<http://dbpedia.org/resource/Scott_Ciencin> a custom:writer ;
+    foaf:name "Scott Ciencin" .
+
+<http://dbpedia.org/resource/Scott_O'Dell> a custom:writer ;
+    foaf:name "Scott O'Dell" .
+
+<http://dbpedia.org/resource/Scott_William_Carter> a custom:writer ;
+    foaf:name "Scott William Carter" .
+
+<http://dbpedia.org/resource/Sergio_Andricaín> a custom:writer ;
+    foaf:name "Sergio Andricaín" .
+
+<http://dbpedia.org/resource/Sharon_Tregenza> a custom:writer ;
+    foaf:name "Sharon Tregenza" .
+
+<http://dbpedia.org/resource/Shaukat_Galiev> a custom:writer ;
+    foaf:name "Shaukat Galiev" .
+
+<http://dbpedia.org/resource/Sheryl_McFarlane> a custom:writer ;
+    foaf:name "Sheryl McFarlane" .
+
+<http://dbpedia.org/resource/Shirley_Hughes> a custom:writer ;
+    foaf:name "Shirley Hughes" .
+
+<http://dbpedia.org/resource/Shivaun_Plozza> a custom:writer ;
+    foaf:name "Shivaun Plozza" .
+
+<http://dbpedia.org/resource/Shoaib_Shorbonam> a custom:writer ;
+    foaf:name "Shoaib Shorbonam" .
+
+<http://dbpedia.org/resource/Sid_Fleischman> a custom:writer ;
+    foaf:name "Sid Fleischman" .
+
+<http://dbpedia.org/resource/Sigrid_Elmblad> a custom:writer ;
+    foaf:name "Sigrid Elmblad" .
+
+<http://dbpedia.org/resource/Socorro_Acioli> a custom:writer ;
+    foaf:name "Socorro Acioli" .
+
+<http://dbpedia.org/resource/Sonia_Holleyman> a custom:writer ;
+    foaf:name "Sonia Holleyman" .
+
+<http://dbpedia.org/resource/Sonya_Hartnett> a custom:writer ;
+    foaf:name "Sonya Hartnett" .
+
+<http://dbpedia.org/resource/Sook_Nyul_Choi> a custom:writer ;
+    foaf:name "Sook Nyul Choi" .
+
+<http://dbpedia.org/resource/Sooranad_Ravi> a custom:writer ;
+    foaf:name "Sooranad Ravi" .
+
+<http://dbpedia.org/resource/Stacey_Fru> a custom:writer ;
+    foaf:name "Stacey Fru" .
+
+<http://dbpedia.org/resource/Stefan_Bachmann> a custom:writer ;
+    foaf:name "Stefan Bachmann" .
+
+<http://dbpedia.org/resource/Steve_Augarde> a custom:writer ;
+    foaf:name "Steve Augarde" .
+
+<http://dbpedia.org/resource/Susan_Cooper> a custom:writer ;
+    foaf:name "Susan Cooper" .
+
+<http://dbpedia.org/resource/Susan_Patron> a custom:writer ;
+    foaf:name "Susan Patron" .
+
+<http://dbpedia.org/resource/Suzanne_Collins> a custom:writer ;
+    foaf:name "Suzanne Collins" .
+
+<http://dbpedia.org/resource/Suzanne_Weyn> a custom:writer ;
+    foaf:name "Suzanne Weyn" .
+
+<http://dbpedia.org/resource/Svein_Nyhus> a custom:writer ;
+    foaf:name "Svein Nyhus" .
+
+<http://dbpedia.org/resource/Syria_Poletti> a custom:writer ;
+    foaf:name "Syria Poletti" .
+
+<http://dbpedia.org/resource/T._K._D._Muzhappilangad> a custom:writer ;
+    foaf:name "T.K. Damodaran" .
+
+<http://dbpedia.org/resource/Tabitha_Suzuma> a custom:writer ;
+    foaf:name "Tabitha Suzuma" .
+
+<http://dbpedia.org/resource/Talbot_Baines_Reed> a custom:writer ;
+    foaf:name "Talbot Baines Reed" .
+
+<http://dbpedia.org/resource/Tamora_Pierce> a custom:writer ;
+    foaf:name "Tamora Pierce" .
+
+<http://dbpedia.org/resource/Thorbjørn_Egner> a custom:writer ;
+    foaf:name "Thorbjørn Egner" .
+
+<http://dbpedia.org/resource/Todd_A._Fonseca> a custom:writer ;
+    foaf:name "Todd A. Fonseca" .
+
+<http://dbpedia.org/resource/Todd_Mitchell_(author)> a custom:writer ;
+    foaf:name "Todd Mitchell" .
+
+<http://dbpedia.org/resource/Tomie_dePaola> a custom:writer ;
+    foaf:name "Tomie dePaola" .
+
+<http://dbpedia.org/resource/Tonke_Dragt> a custom:writer ;
+    foaf:name "Tonke Dragt" .
+
+<http://dbpedia.org/resource/Tony_Ross> a custom:writer ;
+    foaf:name "Tony Ross" .
+
+<http://dbpedia.org/resource/Tor_Seidler> a custom:writer ;
+    foaf:name "Tor Seidler" .
+
+<http://dbpedia.org/resource/Tracey_Corderoy> a custom:writer ;
+    foaf:name "Tracey Corderoy" .
+
+<http://dbpedia.org/resource/Trenton_Lee_Stewart> a custom:writer ;
+    foaf:name "Trenton Lee Stewart" .
+
+<http://dbpedia.org/resource/Tudor_Arghezi> a custom:writer ;
+    foaf:name "Tudor Arghezi" .
+
+<http://dbpedia.org/resource/Tui_T._Sutherland> a custom:writer ;
+    foaf:name "Tui T. Sutherland" .
+
+<http://dbpedia.org/resource/Ujō_Noguchi> a custom:writer ;
+    foaf:name "Noguchi Ujo" .
+
+<http://dbpedia.org/resource/Ulf_Nilsson_(author)> a custom:writer ;
+    foaf:name "Ulf Nilsson" .
+
+<http://dbpedia.org/resource/Uma_Krishnaswami> a custom:writer ;
+    foaf:name "Uma Krishnaswami" .
+
+<http://dbpedia.org/resource/Uri_Shulevitz> a custom:writer ;
+    foaf:name "Uri Shulevitz" .
+
+<http://dbpedia.org/resource/Ursula_Nordstrom> a custom:writer ;
+    foaf:name "Ursula Nordstrom" .
+
+<http://dbpedia.org/resource/Vera_Barclay> a custom:writer ;
+    foaf:name "Vera Charlesworth Barclay" .
+
+<http://dbpedia.org/resource/Vera_Williams> a custom:writer ;
+    foaf:name "Vera B. Williams" .
+
+<http://dbpedia.org/resource/Veronica_Bennett> a custom:writer ;
+    foaf:name "Veronica Bennett" .
+
+<http://dbpedia.org/resource/Vince_Vawter> a custom:writer ;
+    foaf:name "Vince Vawter" .
+
+<http://dbpedia.org/resource/Vincent_Cartwright_Vickers> a custom:writer ;
+    foaf:name "Vincent Cartwright Vickers" .
+
+<http://dbpedia.org/resource/Vitali_Gubarev> a custom:writer ;
+    foaf:name "Vitali Gubarev" .
+
+<http://dbpedia.org/resource/Viveca_Lärn> a custom:writer ;
+    foaf:name "Viveca Lärn" .
+
+<http://dbpedia.org/resource/Vladimir_Colin> a custom:writer ;
+    foaf:name "Vladimir Colin" .
+
+<http://dbpedia.org/resource/Vladimir_Suteev> a custom:writer ;
+    foaf:name "Vladimir Grigorevich Suteev" .
+
+<http://dbpedia.org/resource/Wanda_Chotomska> a custom:writer ;
+    foaf:name "Wanda Chotomska" .
+
+<http://dbpedia.org/resource/Wanda_Gág> a custom:writer ;
+    foaf:name "Wanda Gág" .
+
+<http://dbpedia.org/resource/Wendy_Mass> a custom:writer ;
+    foaf:name "Wendy Mass" .
+
+<http://dbpedia.org/resource/William_Bowen_(author)> a custom:writer ;
+    foaf:name "William Bowen" .
+
+<http://dbpedia.org/resource/William_H._Armstrong_(author)> a custom:writer ;
+    foaf:name "William H. Armstrong" .
+
+<http://dbpedia.org/resource/William_Rossa_Cole> a custom:writer ;
+    foaf:name "William Rossa Cole" .
+
+<http://dbpedia.org/resource/Willy_Corsari> a custom:writer ;
+    foaf:name "Willy Corsari" .
+
+<http://dbpedia.org/resource/Wilma_Popper> a custom:writer ;
+    foaf:name "Wilma Popper" .
+
+<http://dbpedia.org/resource/Yao_Kitabatake> a custom:writer ;
+    foaf:name "Kitabatake Yao" .
+
+<http://dbpedia.org/resource/Yolanda_Arrieta> a custom:writer ;
+    foaf:name "Yolanda Arrieta" .
+
+<http://dbpedia.org/resource/Yoshiko_Uchida> a custom:writer ;
+    foaf:name "Yoshiko Uchida" .
+
+<http://dbpedia.org/resource/Yumi_Heo> a custom:writer ;
+    foaf:name "Yumi Heo" .
+
+<http://dbpedia.org/resource/Yuyi_Morales> a custom:writer ;
+    foaf:name "Yuyi Morales" .
+
+<http://dbpedia.org/resource/Åke_Holmberg> a custom:writer ;
+    foaf:name "Åke Holmberg" .
+
+<http://dbpedia.org/resource/İsmet_Kür> a custom:writer ;
+    foaf:name "İsmet Kür" .
+

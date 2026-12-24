@@ -1,0 +1,513 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdagroup2elements: <http://rdvocab.info/ElementsGr2/> .
+
+<http://data.bnf.fr/ark:/12148/cb10324825m#about> rdagroup2elements:biographicalInformation "Poète. - Romancier. - Auteur d'ouvrages pour la jeunesse. - Journaliste. - Signa ses premiers poèmes du nom d'un cheval de courses : Banjo"@fr ;
+    foaf:name "Andrew Barton Paterson" .
+
+<http://data.bnf.fr/ark:/12148/cb10709701t#about> rdagroup2elements:biographicalInformation "Écrivain pour la jeunesse. - Épouse de Georges Renard (1847-1930)"@fr ;
+    foaf:name "Mme Georges Renard" .
+
+<http://data.bnf.fr/ark:/12148/cb108217364#about> rdagroup2elements:biographicalInformation "Navigateur et grand reporter. - Auteur pour la jeunesse (Bibliothèque verte). - Prix du Cercle littéraire français pour son roman \"Le vent à l'étrave\" (1930)"@fr ;
+    foaf:name "Jean Feuga" .
+
+<http://data.bnf.fr/ark:/12148/cb10894972q#about> rdagroup2elements:biographicalInformation "Romancier. - Écrivain pour la jeunesse. - A été fonctionnaire au Ministère des finances. - A utilisé également le pseudonyme Pierre Régis"@fr ;
+    foaf:name "René Duverne" .
+
+<http://data.bnf.fr/ark:/12148/cb109177298#about> rdagroup2elements:biographicalInformation "Auteur de romans populaires sentimentaux, de romans d'aventures pour la jeunesse et de policiers. - Pseudonyme de Raoul Antoni Lematte"@fr ;
+    foaf:name "Jean Normand" .
+
+<http://data.bnf.fr/ark:/12148/cb10976748j#about> rdagroup2elements:biographicalInformation "Romancière, auteure d'ouvrages pour la jeunesse et traductrice. - Prix Interallié 1932. - Écrit également sous les pseudonymes : Simone Ratel, Thibeaud Gerson, Jeanneau Lagrave, Camille Saint-Prix"@fr ;
+    foaf:name "Simone Ratel" .
+
+<http://data.bnf.fr/ark:/12148/cb112605875#about> rdagroup2elements:biographicalInformation "Auteur de romans policiers, de romans sentimentaux et d'ouvrages pour la jeunesse. - Utilise également les pseudonymes : René d'Ailly, Allan H. Murk, Jean de Revel, J.-L. Reve, et Yves Sinclair"@fr ;
+    foaf:name "Joseph-Louis Sanciaume" .
+
+<http://data.bnf.fr/ark:/12148/cb113114173#about> rdagroup2elements:biographicalInformation "Poétesse. - Auteur pour la jeunesse. - Journaliste. - Rédactrice en chef des \"Cahiers du plateau\". - Prix Lange de l'Académie française (1944). - Amie de Jean Giono"@fr ;
+    foaf:name "Christiane Loriot de La Salle" .
+
+<http://data.bnf.fr/ark:/12148/cb11467083f#about> rdagroup2elements:biographicalInformation "Auteur de romans populaires et de romans pour la jeunesse"@fr ;
+    foaf:name "Aster Berkhof" .
+
+<http://data.bnf.fr/ark:/12148/cb115537643#about> rdagroup2elements:biographicalInformation "Journaliste. - Directeur de la section Littérature pour la jeunesse, Société des écrivains estoniens. - Époux de la femme de lettres Lilli Promet (1922-2007). - Ralf Ludvigovič patronyme à la russe"@fr ;
+    foaf:name "Ralf Parve" .
+
+<http://data.bnf.fr/ark:/12148/cb118871020#about> rdagroup2elements:biographicalInformation "Poète. - Diplomate et homme politique. - Neftalí Ricardo Reyes Basoalto adopta dans sa jeunesse le nom de plume Pablo Neruda"@fr ;
+    foaf:name "Pablo Neruda" .
+
+<http://data.bnf.fr/ark:/12148/cb11888379c#about> rdagroup2elements:biographicalInformation "Auteur et illustrateur de livres pour la jeunesse, et typographe"@fr ;
+    foaf:name "Jean Alessandrini" .
+
+<http://data.bnf.fr/ark:/12148/cb118929146#about> rdagroup2elements:biographicalInformation "Auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Paul-Jacques Bonzon" .
+
+<http://data.bnf.fr/ark:/12148/cb11894082p#about> rdagroup2elements:biographicalInformation "Auteur de pièces de théâtre, de pièces radiophoniques et de romans et contes pour la jeunesse. - A aussi utilisé le pseudonyme de : Sylvain Saulnier. - Essayiste et scénariste. - Directeur littéraire du Livre de poche à la Librairie générale française (1976-1981). - Chevalier de la Légion d'honneur et officier des arts et des lettres"@fr ;
+    foaf:name "Jean-Claude Brisville" .
+
+<http://data.bnf.fr/ark:/12148/cb11897375z#about> rdagroup2elements:biographicalInformation "Auteure et adaptatrice de livres pour la jeunesse. - Pseudonyme d'Anne Marie Germaine Moréal de Brévans (épouse d'Henri Collin Delavaud)"@fr ;
+    foaf:name "Marie Colmont" .
+
+<http://data.bnf.fr/ark:/12148/cb11897696r#about> rdagroup2elements:biographicalInformation "Ancien journaliste. - Romancier pour la jeunesse"@fr ;
+    foaf:name "Robert Cormier" .
+
+<http://data.bnf.fr/ark:/12148/cb118983307#about> rdagroup2elements:biographicalInformation "Romancier, nouvelliste pour la jeunesse"@fr ;
+    foaf:name "James Oliver Curwood" .
+
+<http://data.bnf.fr/ark:/12148/cb11899327k#about> rdagroup2elements:biographicalInformation "Autrice et illustratrice de livres pour la jeunesse. - État civil complet : Roelofs, Albertine épouse Deletaille"@fr ;
+    foaf:name "Albertine Deletaille" .
+
+<http://data.bnf.fr/ark:/12148/cb11901140m#about> rdagroup2elements:biographicalInformation "État-civil : Lois Duncan Steinmetz. - Romancière, auteure de littérature d'enfance et de jeunesse et journaliste"@fr ;
+    foaf:name "Lois Duncan" .
+
+<http://data.bnf.fr/ark:/12148/cb11901795j#about> rdagroup2elements:biographicalInformation "Poète et dramaturge. - Essayiste. - Critique littéraire et cinématographique. - Auteur d'ouvrages pour la jeunesse. - A également écrit sous divers pseudonymes dont ceux d'Andreas Thalmayr, de Linda Quilt, d'Elisabeth Ambras et de Verenus M. Brezengang"@fr ;
+    foaf:name "Hans Magnus Enzensberger" .
+
+<http://data.bnf.fr/ark:/12148/cb11903433n#about> rdagroup2elements:biographicalInformation "Éditeur et auteur de livres pour la jeunesse. - A dirigé une collection et une revue pédagogique sous le pseudonyme \"Père Castor\". - A publié sous son nom véritable divers articles et deux ouvrages (1933-1958). - A utilisé ses pseudonymes pour publier des albums pour la jeunesse"@fr ;
+    foaf:name "Paul Faucher" .
+
+<http://data.bnf.fr/ark:/12148/cb11903670d#about> rdagroup2elements:biographicalInformation "Journaliste, éditeur, écrivain, scénariste de bandes dessinées et pour la télévision. - Directeur de la partie jeunesse du festival \"Étonnants voyageurs\" de Saint-Malo (2003-2010)"@fr ;
+    foaf:name "Jean-Luc Fromental" .
+
+<http://data.bnf.fr/ark:/12148/cb119065658#about> rdagroup2elements:biographicalInformation "Romancier, scénariste et directeur de collection jeunesse"@fr ;
+    foaf:name "Claude Gutman" .
+
+<http://data.bnf.fr/ark:/12148/cb11906579z#about> rdagroup2elements:biographicalInformation "Recteur de l'académie de Grenoble (en 1929). - Professeur à la Faculté des lettres de Toulouse. - Auteur d'ouvrages pour la jeunesse et collaborateur de revues littéraires. - A aussi écrit sous le pseudonyme Yvan ou Ivan d'Urgel. - Officier de la Légion d'honneur (1929). - Docteur ès-lettres (Paris, 1898)"@fr ;
+    foaf:name "Henry Guy" .
+
+<http://data.bnf.fr/ark:/12148/cb11907144f#about> rdagroup2elements:biographicalInformation "Auteur de livres pour la jeunesse"@fr ;
+    foaf:name "Helme Heine" .
+
+<http://data.bnf.fr/ark:/12148/cb119076246#about> rdagroup2elements:biographicalInformation "Psychiatre. - Auteur de livres pour la jeunesse"@fr ;
+    foaf:name "Heinrich Hoffmann" .
+
+<http://data.bnf.fr/ark:/12148/cb119090559#about> rdagroup2elements:biographicalInformation "Poète et romancier, auteur de romans pour la jeunesse. - Professeur de littérature américaine à l'Université Paul Valéry de Montpellier. - Président de la Maison de la poésie du Languedoc-Roussillon"@fr ;
+    foaf:name "Jean Joubert" .
+
+<http://data.bnf.fr/ark:/12148/cb11909066z#about> rdagroup2elements:biographicalInformation "Poète, romancier, nouvelliste, essayiste, auteur dramatique et auteur d'ouvrages pour la jeunesse. - Membre de l'OULIPO, Ouvroir de Littérature Potentielle (depuis 1983)"@fr ;
+    foaf:name "Jacques Jouet" .
+
+<http://data.bnf.fr/ark:/12148/cb11910664z#about> rdagroup2elements:biographicalInformation "Romancière. - Auteur de livres pour la jeunesse"@fr ;
+    foaf:name "Rose Lagercrantz" .
+
+<http://data.bnf.fr/ark:/12148/cb11913519k#about> rdagroup2elements:biographicalInformation "Auteur de livres pour la jeunesse. - Écrivain et photographe"@fr ;
+    foaf:name "Lois Lowry" .
+
+<http://data.bnf.fr/ark:/12148/cb11914300v#about> rdagroup2elements:biographicalInformation "Poète, auteur de livres pour la jeunesse et d'essais"@fr ;
+    foaf:name "Michel Manoll" .
+
+<http://data.bnf.fr/ark:/12148/cb11915053v#about> rdagroup2elements:biographicalInformation "Auteur spécialisé en horreur. - Auteur de romans policiers et de littérature jeunesse"@fr ;
+    foaf:name "Graham Masterton" .
+
+<http://data.bnf.fr/ark:/12148/cb119153828#about> rdagroup2elements:biographicalInformation "Auteur de livres pour la jeunesse"@fr ;
+    foaf:name "Harry Mazer" .
+
+<http://data.bnf.fr/ark:/12148/cb119167740#about> rdagroup2elements:biographicalInformation "Poète et romancier pour la jeunesse. - Professeur agrégé de langues finno-ougriennes à l'Institut national des langues et civilisations orientales (en 1968). - Traducteur littéraire. - Professeur honoris causa de l'Université d' État d'Oudmourtie"@fr ;
+    foaf:name "Jean-Luc Moreau" .
+
+<http://data.bnf.fr/ark:/12148/cb119178437#about> rdagroup2elements:biographicalInformation "Scénariste, auteur, conteur et adaptateur d'albums pour la jeunesse. - Poète. - Professeur, attaché culturel (en 1990)"@fr ;
+    foaf:name "Carl Norac" .
+
+<http://data.bnf.fr/ark:/12148/cb119182027#about> rdagroup2elements:biographicalInformation "Romancier, poète, auteur d'ouvrage de littérature pour la jeunesse, dramaturge, scénariste, traducteur. - Né Jerzy Henryk Orłowski. - Lauréat, Prix Bialik (en 2006). - Réside à Jérusalem (en 2013). - Père de Itamar Orlev (1975-....), romancier"@fr ;
+    foaf:name "Uri Orlev" .
+
+<http://data.bnf.fr/ark:/12148/cb11918326h#about> rdagroup2elements:biographicalInformation "Romancier, essayiste. - Lauréat du Prix Bialik (en 1986). - Lauréat du Prix Fémina étranger 1988. - Lauréat du Prix d'Israël en littérature (en 1998). - Lauréat, Goethe prize for literature (en 2005). - Né Amos Klausner. - Résidait à Arad, Isräel (1986-2013), puis à Tel-Aviv, Israël (2014-2018). - Fils de Yehudah Aryeh Klausner (1910-1970), spécialiste de littérature hébraïque, critique littéraire, éditeur scientifique, bibliothécaire. - Époux de Nili Oz (1939-....), auteure d'un ouvrage biographique. - Père de Fania Oz-Salzberger (1960-....), historienne, de Galia Oz (1964-....), auteur d'ouvrages de littérature pour la jeunesse, documentariste, et de Daniel Oz (1978-....), poète, compositeur"@fr ;
+    foaf:name "Amos Oz" .
+
+<http://data.bnf.fr/ark:/12148/cb11918447r#about> rdagroup2elements:biographicalInformation "Auteur de quelques romans pour adultes, mais a essentiellement écrit ou adapté des ouvrages pour la jeunesse. - État civil : Rémond, Suzanne, épouse Pairault"@fr ;
+    foaf:name "Suzanne Pairault" .
+
+<http://data.bnf.fr/ark:/12148/cb11919182p#about> rdagroup2elements:biographicalInformation "Poète, romancier, Prix Goncourt 1920. - Auteur pour la jeunesse. - Fut instituteur à Vouillé ( Deux-Sèvres)"@fr ;
+    foaf:name "Ernest Pérochon" .
+
+<http://data.bnf.fr/ark:/12148/cb11919299p#about> rdagroup2elements:biographicalInformation "Agrégé d'anglais. - Directeur du Centre de recherche sur le jeu et le jouet et la formation des bibliothécaires pour la jeunesse, Université de Paris Nord (en 1987). - Fondateur de l'Institut international de littérature de jeunesse Charles Perrault à Eaubonne, Val d'Oise (en 1994). - Professeur émérite de littérature comparée à l'Université de Paris 13 (en 2011)"@fr ;
+    foaf:name "Jean Perrot" .
+
+<http://data.bnf.fr/ark:/12148/cb11923021z#about> rdagroup2elements:biographicalInformation "Journaliste. - Romancier, poète, essayiste, critique et auteur d'ouvrages pour la jeunesse. - Utilise également le pseudonyme de Claude Orland"@fr ;
+    foaf:name "Claude Roy" .
+
+<http://data.bnf.fr/ark:/12148/cb11923858h#about> rdagroup2elements:biographicalInformation "Traductrice. - Poète. - Écrivain pour la jeunesse"@fr ;
+    foaf:name "Ludmila Savitzky" .
+
+<http://data.bnf.fr/ark:/12148/cb11925169q#about> rdagroup2elements:biographicalInformation "Normalien, agrégé de philosophie, romancier, psychanalyste. - Spécialiste de Charles Perrault et de Jules Verne. - Professeur de littérature populaire et pour la jeunesse à Bordeaux III (à partir de 1974). Professeur de langue et de littérature françaises à Paris VII"@fr ;
+    foaf:name "Marc Soriano" .
+
+<http://data.bnf.fr/ark:/12148/cb11925383t#about> rdagroup2elements:biographicalInformation "Auteure d'ouvrages pour la jeunesse. - Poétesse. - État civil complet : Heusser, Johanna épouse Spyri, Johann Bernhard"@fr ;
+    foaf:name "Johanna Spyri" .
+
+<http://data.bnf.fr/ark:/12148/cb11925490c#about> rdagroup2elements:biographicalInformation "Romancier et auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Jörg Steiner" .
+
+<http://data.bnf.fr/ark:/12148/cb11928351x#about> rdagroup2elements:biographicalInformation "Poète, dramaturge, essayiste, auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Charles Vildrac" .
+
+<http://data.bnf.fr/ark:/12148/cb119285895#about> rdagroup2elements:biographicalInformation "Auteure de livres pour la jeunesse. - Pseudonyme de Colette Edwidge Hélène  Lejeune"@fr ;
+    foaf:name "Colette Vivier" .
+
+<http://data.bnf.fr/ark:/12148/cb119296917#about> rdagroup2elements:biographicalInformation "Professeur émérite des universités et auteur d'ouvrages de pédagogie et de romans pour la jeunesse"@fr ;
+    foaf:name "Daniel Zimmermann" .
+
+<http://data.bnf.fr/ark:/12148/cb11967627g#about> rdagroup2elements:biographicalInformation "Écrivain. - Auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "José Bento Monteiro Lobato" .
+
+<http://data.bnf.fr/ark:/12148/cb12012561q#about> rdagroup2elements:biographicalInformation "Auteur de livres pour enfants. - A été bibliothécaire pour la jeunesse (en 1932), puis documentaliste en chef du journal \"Het Parool\" (en 1946). - A reçu le prix Hans Christian Andersen (en 1980)"@fr ;
+    foaf:name "Annie Maria Geertruida Schmidt" .
+
+<http://data.bnf.fr/ark:/12148/cb120291291#about> rdagroup2elements:biographicalInformation "Romancière, poétesse, dramaturge et auteure de livres pour la jeunesse. - Artiste peintre. - A signé ses premiers écrits \"Sarah\", puis \"Sarah Kirsch\" après son mariage avec le poète Rainer Kirsch (1934-2015). - Diplômée en biologie. - État civil complet : Bernstein, Ingrid Hella Irmelinde épouse Kirsch"@fr ;
+    foaf:name "Sarah Kirsch" .
+
+<http://data.bnf.fr/ark:/12148/cb12034318x#about> rdagroup2elements:biographicalInformation "Romancière et critique littéraire pour plusieurs journaux portugais. - Auteur d'ouvrages pour la jeunesse. - Pseudonyme de : Maria Luísa Saraiva Pinto dos Santos. - A été professeur dans l'enseignement public"@fr ;
+    foaf:name "Luísa Dacosta" .
+
+<http://data.bnf.fr/ark:/12148/cb12052326g#about> rdagroup2elements:biographicalInformation "Romancière, auteur de livres pour la jeunesse et créatrice du personnage de William Brown"@fr ;
+    foaf:name "Richmal Crompton" .
+
+<http://data.bnf.fr/ark:/12148/cb120583603#about> rdagroup2elements:biographicalInformation "Romancier. - Auteur pour la jeunesse sous les pseudonymes Draeger, Manuela et Kronauer, Elli. - Poète sous l'hétéronyme Bassman, Lutz. - Professeur de russe (de 1973 à 1987)"@fr ;
+    foaf:name "Antoine Volodine" .
+
+<http://data.bnf.fr/ark:/12148/cb120599829#about> rdagroup2elements:biographicalInformation "Auteur d'ouvrages pour la jeunesse, de romans de science-fiction et de romans policiers. - A écrit sous le pseudonyme : Vicomte de Granville"@fr ;
+    foaf:name "Arnould Galopin" .
+
+<http://data.bnf.fr/ark:/12148/cb120604959#about> rdagroup2elements:biographicalInformation "Romancier et auteur d'ouvrages pour la jeunesse. - Poète et scénariste pour la radio et la télévision. - Docteur ès lettres (Universität München, 1971)"@fr ;
+    foaf:name "Uwe Timm" .
+
+<http://data.bnf.fr/ark:/12148/cb12081713m#about> rdagroup2elements:biographicalInformation "Romancier, essayiste, auteur d'ouvrages de littérature pour la jeunesse. - Lauréat, Prix d'Israël de littérature (en 2018)"@fr ;
+    foaf:name "David Grossman" .
+
+<http://data.bnf.fr/ark:/12148/cb12082721g#about> rdagroup2elements:biographicalInformation "Auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Elaine Lobl Konigsburg" .
+
+<http://data.bnf.fr/ark:/12148/cb12094744t#about> rdagroup2elements:biographicalInformation "Auteur de romans d'aventures pour la jeunesse, de romans sentimentaux, policiers et de science fiction. - Pseudonyme d'Adolphe d'Espie. - A également utilisé les pseudonymes Edmond Cazal ; Emmanuel Fournier ; André Laumière ; Arsène Lefort ; Philippe Néris ; John Vinegrower ; Alexandre Zorca"@fr ;
+    foaf:name "Jean de La Hire" .
+
+<http://data.bnf.fr/ark:/12148/cb12100405f#about> rdagroup2elements:biographicalInformation "Poète, dramaturge, auteur d'ouvrages pour la jeunesse. - Professeur de lettres et de théâtre au lycée de Cherbourg (en 1991), créateur des éditions Møtus"@fr ;
+    foaf:name "François David" .
+
+<http://data.bnf.fr/ark:/12148/cb12108126h#about> rdagroup2elements:biographicalInformation "Médecin, puis journaliste et romancier pour la jeunesse. - Collaborateur du \"Journal des voyages\""@fr ;
+    foaf:name "Louis Boussenard" .
+
+<http://data.bnf.fr/ark:/12148/cb12114553r#about> rdagroup2elements:biographicalInformation "Auteur de livres pour la jeunesse, publiés souvent dans la \"Bibliothèque des écoles et des famille\" (Hachette)"@fr ;
+    foaf:name "Joséphine Colomb" .
+
+<http://data.bnf.fr/ark:/12148/cb121155608#about> rdagroup2elements:biographicalInformation "Journaliste. - Auteur de comédies, poésies, contes, livres pour la jeunesse et ouvrages d'art. - Secrétaire de \"La revue illustrée\". - Secrétaire général du Théâtre des arts, Rouen. - A aussi utilisé les pseudonymes de Montfrileux et de Simon de Pierrelée. - Fils de Théophile Doucet (1831-1890)"@fr ;
+    foaf:name "Jérôme Doucet" .
+
+<http://data.bnf.fr/ark:/12148/cb12116119z#about> rdagroup2elements:biographicalInformation "Homme de lettres. - Courrièriste théâtral au \"Matin\". - Chansonnier et auteur dramatique. - Auteur d'ouvrages pour la jeunesse et folkloriste. - A pour pseudonymes : Jean des Abbesses, Pouf et Edmond Vallée. - Chevalier de la Légion d'honneur (1921)"@fr ;
+    foaf:name "Charles Quinel" .
+
+<http://data.bnf.fr/ark:/12148/cb121215506#about> rdagroup2elements:biographicalInformation "Pédagogue. - Auteur de manuels d'enseignement. - Écrivain pour la jeunesse. - Prénoms complets : Jacques, Charles"@fr ;
+    foaf:name "Charles Defodon" .
+
+<http://data.bnf.fr/ark:/12148/cb12126211p#about> rdagroup2elements:biographicalInformation "Homme de lettres, journaliste, acteur et auteur dramatique. - Fonda l'Association littéraire et artistique de la jeunesse et l'Académie de l'humour"@fr ;
+    foaf:name "Georges Docquois" .
+
+<http://data.bnf.fr/ark:/12148/cb12130564v#about> rdagroup2elements:biographicalInformation "Romancière et écrivain pour la jeunesse. - Née Zélia (dite Lily) Lévy, épouse du député de l'Yonne Jean Javal (1871-1915)"@fr ;
+    foaf:name "Lily Jean-Javal" .
+
+<http://data.bnf.fr/ark:/12148/cb12132722z#about> rdagroup2elements:biographicalInformation "Fille d'Émile Zola et de Jeanne Rozerot ; obtient le droit de porter le nom de : Émile-Zola (en 1907) ; épouse le journaliste Maurice Le Blond en 1908. - Auteur d'ouvrages pour la jeunesse sous le pseudonyme \"Denise Aubert\""@fr ;
+    foaf:name "Denise Le Blond-Zola" .
+
+<http://data.bnf.fr/ark:/12148/cb121372234#about> rdagroup2elements:biographicalInformation "Journaliste, romancière, écrivain pour la jeunesse. - Pseudonyme de Suzanne Silvestre, épouse de Charles Silvestre (1889-1948). - État civil complet : Popelin, Suzanne Marie épouse Charles Silvestre en 1931"@fr ;
+    foaf:name "Jacques Christophe" .
+
+<http://data.bnf.fr/ark:/12148/cb121381264#about> rdagroup2elements:biographicalInformation "Poète, romancier et auteur de livres pour la jeunesse"@fr ;
+    foaf:name "Thomas McGrath" .
+
+<http://data.bnf.fr/ark:/12148/cb12139553c#about> rdagroup2elements:biographicalInformation "Écrivain, poète, auteur dramatique, auteur d'un ouvrage de littérature pour la jeunesse, traducteur, adaptateur des pièces de théâtre. - Frère d'Aharon Shabtaï (1939-....), poète, traducteur. - Époux de Edna Shabtai (1934-....), écrivaine, auteure de biographies et de poèmes"@fr ;
+    foaf:name "Yaakov Shabtaï" .
+
+<http://data.bnf.fr/ark:/12148/cb121439866#about> rdagroup2elements:biographicalInformation "Auteur de romans, nouvelles, romans régionaux. - A aussi écrit sous quatre pseudonymes : \"Mademoiselle Rousset\" (1902), \"Baronne Myrica\" (1903), \"M. Julien\" (ouvrages pour la jeunesse, 1911-1919) et \"M. La Bruyère\" (1903-1929). - Ce dernier nom pose problème, car, en 1908, à la Société des gens de lettres, on a attribué l'ensemble des oeuvres de Madeleine La Bruyère à son fils, René La Bruyère (1875-1951) ; le partage des oeuvres s'est fait en 1916"@fr ;
+    foaf:name "Madeleine La Bruyère" .
+
+<http://data.bnf.fr/ark:/12148/cb121465786#about> rdagroup2elements:biographicalInformation "Romancier, dramaturge, poète, essayiste, librettiste et auteurs d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Jon Fosse" .
+
+<http://data.bnf.fr/ark:/12148/cb12150959s#about> rdagroup2elements:biographicalInformation "Romancier, auteur d'ouvrages de littérature pour la jeunesse. - Réside à Jérusalem (en 1990). - Fils d'Isaac Shalev (1919-1991), poète, écrivain. - Frère de Raphaela Shir (1953-....), peintre, graveuse"@fr ;
+    foaf:name "Meir Shalev" .
+
+<http://data.bnf.fr/ark:/12148/cb12151907s#about> rdagroup2elements:biographicalInformation "Poètesse et romancière. - Écrit aussi des livres pour la jeunesse"@fr ;
+    foaf:name "Gioconda Belli" .
+
+<http://data.bnf.fr/ark:/12148/cb12152088c#about> rdagroup2elements:biographicalInformation "Folkloriste. - Spécialiste de la littérature pour la jeunesse. - Épouse du folkloriste Peter Opie (1918-1982), avec lequel elle a publié des anthologies de nursery rhymes"@fr ;
+    foaf:name "Iona Opie" .
+
+<http://data.bnf.fr/ark:/12148/cb12159805r#about> rdagroup2elements:biographicalInformation "Auteur de livres pour la jeunesse avec Corinne Arbore ; tous deux signent du pseudonyme \"Marie et Joseph\" leurs romans pour adultes"@fr ;
+    foaf:name "Pierre Mezinski" .
+
+<http://data.bnf.fr/ark:/12148/cb121599009#about> rdagroup2elements:biographicalInformation "Essayiste, dramaturge et poète. - A été président de la Ligue latine de la jeunesse. - Meurt des suites d'un accident d'automobile"@fr ;
+    foaf:name "Leo Ferrero" .
+
+<http://data.bnf.fr/ark:/12148/cb121725347#about> rdagroup2elements:biographicalInformation "Essayiste, critique de théâtre, romancier, auteur de pièces dramatiques et de livres pour la jeunesse"@fr ;
+    foaf:name "André Müller" .
+
+<http://data.bnf.fr/ark:/12148/cb12175097g#about> rdagroup2elements:biographicalInformation "Poètesse. - Dramaturge. - Auteur de livres pour la jeunesse. - Traductrice"@fr ;
+    foaf:name "Judita Vaičiūnaitė" .
+
+<http://data.bnf.fr/ark:/12148/cb12181896k#about> rdagroup2elements:biographicalInformation "Folkloriste. - Spécialiste de la littérature pour la jeunesse. - État civil complet : Peter Mason Opie. - Époux de la folkloriste Iona Opie (1923-2017), avec laquelle il a publié des anthologies de nursery rhymes"@fr ;
+    foaf:name "Peter Opie" .
+
+<http://data.bnf.fr/ark:/12148/cb12182550p#about> rdagroup2elements:biographicalInformation "Auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Lev Abramovič Kassilʹ" .
+
+<http://data.bnf.fr/ark:/12148/cb12201550z#about> rdagroup2elements:biographicalInformation "Auteur pour la jeunesse. - Documentaliste en lycée (en 1990)"@fr ;
+    foaf:name "Claire Mazard" .
+
+<http://data.bnf.fr/ark:/12148/cb122030595#about> rdagroup2elements:biographicalInformation "Écrivain ; auteur de romans pour la jeunesse, de contes et de récits historiques"@fr ;
+    foaf:name "Pīnelópī S. Délta" .
+
+<http://data.bnf.fr/ark:/12148/cb12219311n#about> rdagroup2elements:biographicalInformation "Auteur d'ouvrages de nature et de romans pour la jeunesse"@fr ;
+    foaf:name "Andrée Martignon" .
+
+<http://data.bnf.fr/ark:/12148/cb12251258x#about> rdagroup2elements:biographicalInformation "Poète, traducteur, éditeur scientifique, auteur d'un ouvrage de littérature pour la jeunesse. - Rédacteur de plusieurs journaux littéraires. - A traduit de nombreux poèmes de la littérature anglaise et américaine en hébreu. - Lauréat, Prix Bialik (en 1990). - \"Kush\", abréviation de \"Karmi ve-Shoshana\", soit \"Carmi et Shoshana\" est un pseudonyme collectif de T. Carmi et de l'artiste-peintre Shoshanah Heimann (1923-2009), son épouse de 1950 à 1965"@fr ;
+    foaf:name "T. Carmi" .
+
+<http://data.bnf.fr/ark:/12148/cb12252882p#about> rdagroup2elements:biographicalInformation "Auteur d'ouvrages pour la jeunesse et de romans de fantasy"@fr ;
+    foaf:name "Diana Wynne Jones" .
+
+<http://data.bnf.fr/ark:/12148/cb12300104m#about> rdagroup2elements:biographicalInformation "Poète. - A dirigé \"Milliyet çocuk\" et \"Milliyet sanat\", respectivement les suppléments de littérature de jeunesse et d'art du quotidien Milliyet puis \"Sanat olayı\", revue d'art et de littérature dans les années 1980"@fr ;
+    foaf:name "Ülkü Tamer" .
+
+<http://data.bnf.fr/ark:/12148/cb123691448#about> rdagroup2elements:biographicalInformation "Écrivain-conteur pour la jeunesse. - Animateur, conférencier. - Chargé de cours au Département d'études littéraires de l'Université du Québec à Montréal (en 1993)"@fr ;
+    foaf:name "Jacques Pasquet" .
+
+<http://data.bnf.fr/ark:/12148/cb12375325s#about> rdagroup2elements:biographicalInformation "Auteur d'études littéraires et d'ouvrages pour la jeunesse. - Professeur de rhétorique au collège Stanislas, Paris"@fr ;
+    foaf:name "Albert David-Sauvageot" .
+
+<http://data.bnf.fr/ark:/12148/cb12379220r#about> rdagroup2elements:biographicalInformation "Romancière. - Nouvelliste. - Auteur de livres pour la jeunesse. - Illustratrice. - Épouse du peintre et sculpteur Carl Gustaf Lilius (1928-1998)"@fr ;
+    foaf:name "Irmelin Sandman Lilius" .
+
+<http://data.bnf.fr/ark:/12148/cb12385931k#about> rdagroup2elements:biographicalInformation "Écrivain. - Traducteur. - Auteur d'ouvrages pour la jeunesse. - Juge et procureur"@fr ;
+    foaf:name "Konstantin Iliev Konstantinov" .
+
+<http://data.bnf.fr/ark:/12148/cb12443364r#about> rdagroup2elements:biographicalInformation "Journaliste. - Auteur de romans pour la jeunesse. - Fondateur, en 1837, de la Société des gens de lettres"@fr ;
+    foaf:name "Louis Desnoyers" .
+
+<http://data.bnf.fr/ark:/12148/cb125091869#about> rdagroup2elements:biographicalInformation "Romancier, essayiste, auteur d'ouvrages de littérature pour la jeunesse. - Président, Association for civil rights in Israel (en 2008). - Lauréat, Prix du Premier-ministre (en 1981 et en 1998). - Né Salah Menashe ou Kamal Salah ; a changé son nom en Sami Michaël en 1948. - Réside à Haïfa, Israël (en 2007)"@fr ;
+    foaf:name "Sami Michaël" .
+
+<http://data.bnf.fr/ark:/12148/cb125110989#about> rdagroup2elements:biographicalInformation "Écrivain. - Auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Mensje van Keulen" .
+
+<http://data.bnf.fr/ark:/12148/cb12513146t#about> rdagroup2elements:biographicalInformation "A été enseignante. - Documentaliste spécialisée en littérature de jeunesse (en 1995)"@fr ;
+    foaf:name "Véronique Hadengue" .
+
+<http://data.bnf.fr/ark:/12148/cb12559773n#about> rdagroup2elements:biographicalInformation "Spécialiste des contes populaires turcs, écrivain et conteur. - A reçu à deux reprises (1956 et 1960) le prix Andersen. - Etait connu sous le sobriquet de \"Masalcı Baba\", père conteur, pour ses émissions de radio à l'intention de la jeunesse."@fr ;
+    foaf:name "Eflâtun Cem Güney" .
+
+<http://data.bnf.fr/ark:/12148/cb12567452k#about> rdagroup2elements:biographicalInformation "Écrivain, poétesse. - A collaboré à des magazines pour la jeunesse"@fr ;
+    foaf:name "Gloria Fuertes" .
+
+<http://data.bnf.fr/ark:/12148/cb125929066#about> rdagroup2elements:biographicalInformation "Romancier. - Essayiste. - Peintre. - Fondateur des revues \"Transit\" et \"le Front de la jeunesse\""@fr ;
+    foaf:name "Jean-Louis Brau" .
+
+<http://data.bnf.fr/ark:/12148/cb12603585s#about> rdagroup2elements:biographicalInformation "Producteur et scénariste de films. - Romancier et  nouvelliste. - Auteur de livres historiques et d'ouvrages pour la jeunesse. - Directeur du Théâtre des nouveautés à Paris"@fr ;
+    foaf:name "Gilbert Dupé" .
+
+<http://data.bnf.fr/ark:/12148/cb12634464d#about> rdagroup2elements:biographicalInformation "Romancière. - Auteur de livres pour la jeunesse"@fr ;
+    foaf:name "Denyse Renaud" .
+
+<http://data.bnf.fr/ark:/12148/cb12640669x#about> rdagroup2elements:biographicalInformation "Romancier. - Auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Frank Richard Stockton" .
+
+<http://data.bnf.fr/ark:/12148/cb126447188#about> rdagroup2elements:biographicalInformation "Poétesse et  écrivain pour la jeunesse. - Prix Montyon de l'Académie française (1949). - A été directrice d'école"@fr ;
+    foaf:name "Marie-Louise Vert" .
+
+<http://data.bnf.fr/ark:/12148/cb126787719#about> rdagroup2elements:biographicalInformation "Poète, écrivain, essayiste, auteur dramatique, auteur d'ouvrages en littérature pour la jeunesse, traducteur. - Né Hirsh Shenberg"@fr ;
+    foaf:name "Yitzhak Shenhar" .
+
+<http://data.bnf.fr/ark:/12148/cb127197348#about> rdagroup2elements:biographicalInformation "Écrivain, poète, auteur d'une pièce de théâtre, auteur d'ouvrages de littérature pour la jeunesse. - Pédagogue"@fr ;
+    foaf:name "Amnon Shamosh" .
+
+<http://data.bnf.fr/ark:/12148/cb12724524d#about> rdagroup2elements:biographicalInformation "Auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Vincent Cuvellier" .
+
+<http://data.bnf.fr/ark:/12148/cb12731763b#about> rdagroup2elements:biographicalInformation "Femme de lettres, auteur de romans à destination de la jeunesse. - Épouse en 1844 le peintre : Lavergne, Claudius (1815-1887), mère de Lavergne, Joseph (1859-1946)"@fr ;
+    foaf:name "Julie Lavergne" .
+
+<http://data.bnf.fr/ark:/12148/cb12743867p#about> rdagroup2elements:biographicalInformation "Journaliste et écrivain pour la jeunesse. - A été journaliste au \"Petit parisien\" (en 1941) puis rédacteur au Figaro. - Pseudonyme de Henri Ruelle"@fr ;
+    foaf:name "Yves Dartois" .
+
+<http://data.bnf.fr/ark:/12148/cb12747260k#about> rdagroup2elements:biographicalInformation "Auteur de pièces de théâtre et de romans pour la jeunesse. - Nièce de Jules Verne"@fr ;
+    foaf:name "Marguerite Allotte de La Fuÿe" .
+
+<http://data.bnf.fr/ark:/12148/cb127652657#about> rdagroup2elements:biographicalInformation "Poète, romancier, librettiste, auteur dramatique, radiophonique, d'ouvrages pour la jeunesse et de biographies. - Scénariste aux Studios de cinéma et de télévision tchèques, Prague (1956-1974)"@fr ;
+    foaf:name "František Kožík" .
+
+<http://data.bnf.fr/ark:/12148/cb128048271#about> rdagroup2elements:biographicalInformation "Écrivain, traducteur. - Réalisateur de cinéma. - A été professeur, Centre d'études et de recherches sur la civilisation et la littérature italiennes, Université Jean Monnet, Saint-Étienne. - Père de Chloé Schialom, réalisatrice de cinéma et auteur d'un ouvrage de littérature pour la jeunesse"@fr ;
+    foaf:name "Marc Scialom" .
+
+<http://data.bnf.fr/ark:/12148/cb12863334x#about> rdagroup2elements:biographicalInformation "Poéte, romancière, auteur dramatique, critique littéraire, auteur d'ouvrages de littérature pour la jeunesse. - Spécialiste en langues sémitiques. - A été fondateur et professeur, Department of comparative literature, Faculty of humanities, Hebrew university of Jerusalem (dès 1954)"@fr ;
+    foaf:name "Léa Goldberg" .
+
+<http://data.bnf.fr/ark:/12148/cb12888266w#about> rdagroup2elements:biographicalInformation "Écrivaine pour la jeunesse"@fr ;
+    foaf:name "Jagoda Truhelka" .
+
+<http://data.bnf.fr/ark:/12148/cb129548486#about> rdagroup2elements:biographicalInformation "Romancier, poète, auteur d'ouvrages pour la jeunesse et scénariste. - A grandi dans la réserve indienne de Spokane, Wash."@fr ;
+    foaf:name "Sherman Alexie" .
+
+<http://data.bnf.fr/ark:/12148/cb12963973n#about> rdagroup2elements:biographicalInformation "Écrivain, romancier, auteur d'un ouvrage en littérature pour la jeunesse, poète, traducteur. - Spécialiste de littérature et de philosophie. - Professeur émérite, Department of Hebrew and comparative literature, Faculty of humanities, University of Haifa, Israël (en 2007). - Professeur émérite, Department of philosophy, Faculty of humanities, University of Haifa, Israël (en 2007). - Réside à Safed, Israël (en 2021). - Une source donné Braşov (Roumanie) pour lieu de naissance de Yoel Hoffmann"@fr ;
+    foaf:name "Yoel Hoffmann" .
+
+<http://data.bnf.fr/ark:/12148/cb129707382#about> rdagroup2elements:biographicalInformation "Essayiste, romancier, auteur d'ouvrages de littérature pour la jeunesse. - Spécialiste de la littérature de la Haskala. - Professeur, Department of Judaic studies, College of arts and humanities, University of Central Florida, Orlando (Fla.) (depuis 1985 ; en 2016)"@fr ;
+    foaf:name "Moshe Pelli" .
+
+<http://data.bnf.fr/ark:/12148/cb12983379g#about> rdagroup2elements:biographicalInformation "Auteur dramatique pour la jeunesse. - Actrice. - Co-fondatrice et co-directrice de la compagnie Carrousel (en 1975). - A joué et écrit principalement pour cette compagnie (de 1975 à 1988)"@fr ;
+    foaf:name "Suzanne Lebeau" .
+
+<http://data.bnf.fr/ark:/12148/cb13001649t#about> rdagroup2elements:biographicalInformation "Romancier et écrivain pour la jeunesse. - Prix Marianne (1939)"@fr ;
+    foaf:name "Clément Richer" .
+
+<http://data.bnf.fr/ark:/12148/cb13180545r#about> rdagroup2elements:biographicalInformation "Auteur d'un ouvrage de littérature pour la jeunesse. - Né Zelig Wolf Traube"@fr ;
+    foaf:name "Georges Traube" .
+
+<http://data.bnf.fr/ark:/12148/cb132075093#about> rdagroup2elements:biographicalInformation "Auteur de livres pour la jeunesse"@fr ;
+    foaf:name "Paula Danziger" .
+
+<http://data.bnf.fr/ark:/12148/cb13330006s#about> rdagroup2elements:biographicalInformation "Poète, écrivain, essayiste, critique littéraire, éditeur scientifique, auteur d'ouvrages de littérature pour la jeunesse, traductrice. - Professeur, Department of Hebrew literature, Faculty of humanities and social sciences, Ben-Gurion university of the Negev, Beersheba, Israël (en 2005). - Réside à Jérusalem (en 2016). - A été l'épouse de Yosef Bar-Yosef (1933-2021), auteur dramatique, écrivain, journaliste"@fr ;
+    foaf:name "Hamutal Bar-Yosef" .
+
+<http://data.bnf.fr/ark:/12148/cb13479480g#about> rdagroup2elements:biographicalInformation "Romancier, poète, dramaturge et traducteur. - Lauréat du Prix d'Israël (1968). - Père de Tirtsa Atar (1941-1977), poète, parolière, auteur d'ouvrages de littérature pour la jeunesse, éditeur scientifique, traductrice"@fr ;
+    foaf:name "Nathan Alterman" .
+
+<http://data.bnf.fr/ark:/12148/cb13481654r#about> rdagroup2elements:biographicalInformation "Auteur pour la jeunesse et poète. - Directrice d'une maison d'éducation"@fr ;
+    foaf:name "Amalia Schoppe" .
+
+<http://data.bnf.fr/ark:/12148/cb13486981p#about> rdagroup2elements:biographicalInformation "Poète, écrivain, traductrice, auteur d'ouvrages de littérature pour la jeunesse. - Lauréat du Prix d'Israël pour la poésie (en 1998) et du Prix Bialik"@fr ;
+    foaf:name "Dalia Ravikovitch" .
+
+<http://data.bnf.fr/ark:/12148/cb13502123v#about> rdagroup2elements:biographicalInformation "Poétesse et romancière. - Auteur d'ouvrages pour la jeunesse. - Psychologue"@fr ;
+    foaf:name "Catherine Leblanc" .
+
+<http://data.bnf.fr/ark:/12148/cb135037212#about> rdagroup2elements:biographicalInformation "Illustrateur d'ouvrages pour la jeunesse. - Scénariste et dessinateur de bandes dessinées"@fr ;
+    foaf:name "Éric Puybaret" .
+
+<http://data.bnf.fr/ark:/12148/cb13559677w#about> rdagroup2elements:biographicalInformation "Romancière, poète, éditrice, scénariste, auteur d'ouvrage de littérature pour la jeunesse. - Lauréat du Prix du Premier-ministre (1996), du Prix ACUM (1997), du Prix Ashman et du Prix du livre d'or. - Fille de Mordechai Shalev (1926-2014), critique littéraire, pédagogue. - Épouse de Eyal Megged (1948-....), poète, écrivain, journaliste de radio et de presse. - Soeur de Aner Shalev (1958-....), écrivain et mathématicien. - Réside à Haïfa, Israël (en 2018)"@fr ;
+    foaf:name "Zeruya Shalev" .
+
+<http://data.bnf.fr/ark:/12148/cb135812942#about> rdagroup2elements:biographicalInformation "Membre du collectif Agir en tant qu'organisatrice de l'apprentissage du français aux migrants, et coordinatrice du prix Janusz Korczak de littérature jeunesse (en 2019). - Ancienne enseignante de français"@fr ;
+    foaf:name "Élisabeth Henry Parienté" .
+
+<http://data.bnf.fr/ark:/12148/cb13740650t#about> rdagroup2elements:biographicalInformation "Dessinateur, auteur de livres pour la jeunesse et maquettiste"@fr ;
+    foaf:name "Muḥyī al-Dīn al- Labbād" .
+
+<http://data.bnf.fr/ark:/12148/cb14476557n#about> rdagroup2elements:biographicalInformation "Auteur de littérature pour la jeunesse"@fr ;
+    foaf:name "Montserrat del Amo" .
+
+<http://data.bnf.fr/ark:/12148/cb144920718#about> rdagroup2elements:biographicalInformation "Directeur de théâtre. - Metteur en scène. - Auteur dramatique et critique théâtral. - Écrivit également des ouvrages pour la jeunesse"@fr ;
+    foaf:name "Hippolyte Hostein" .
+
+<http://data.bnf.fr/ark:/12148/cb145334241#about> rdagroup2elements:biographicalInformation "Auteur de bandes dessinées pour la jeunesse"@fr ;
+    foaf:name "Thierry Coppée" .
+
+<http://data.bnf.fr/ark:/12148/cb14535497q#about> rdagroup2elements:biographicalInformation "Poéte, écrivain, auteur d'ouvrages de littérature pour la jeunesse. - A été la rédactrice-en-chef, Moznaïm, Tel-Aviv, Israël. - Lauréat, Prix du Premier-ministre (en 2002). - Réside à Tel-Aviv, Israël (en 2018)"@fr ;
+    foaf:name "Tsipi Shahrur" .
+
+<http://data.bnf.fr/ark:/12148/cb14548668m#about> rdagroup2elements:biographicalInformation "Écrivain, poète, essayiste, auteur d'une pièce de théâtre, auteur d'ouvrages de littérature pour la jeunesse, traducteur. - Né Miatek Calka. - Lauréat du Prix Brenner (en 1976). - Père de Michael Tsalka, claveciniste et pianiste"@fr ;
+    foaf:name "Dan Tsalka" .
+
+<http://data.bnf.fr/ark:/12148/cb146212437#about> rdagroup2elements:biographicalInformation "Poète, écrivain, parolier, essayiste, auteur d'ouvrages de littérature pour la jeunesse, traducteur. - Né Tarlovsky"@fr ;
+    foaf:name "Yoram Taharlev" .
+
+<http://data.bnf.fr/ark:/12148/cb14636318q#about> rdagroup2elements:biographicalInformation "Écrivain, poète, journaliste, critique d'art, scénariste de télévision, auteur de pièces de théâtre, d'ouvrages de littérature pour la jeunesse, traductrice de pièces de théâtre, productrice de radio et de télévision. - Lauréat, Prix du Premier-ministre (en 1996). - Née Nava Artzi. - Soeur de Shlomo Artzi (1949-....), chanteur"@fr ;
+    foaf:name "Nava Semel" .
+
+<http://data.bnf.fr/ark:/12148/cb15002307k#about> rdagroup2elements:biographicalInformation "Homme politique. - Diplomate. - Poète, écrivain, auteur d'ouvrages de littérature pour la jeunesse, essayiste. - A été député, The Knesset, Jérusalem (de 1969 à 1992). - A été ministre de l'économie et de la planification, ministre des transports et ministre des communications des gouvernements d'Isräel. - A été ambassadeur d'Israël aux Nations Unis (de 1992 à 1996)"@fr ;
+    foaf:name "Gad Yaacobi" .
+
+<http://data.bnf.fr/ark:/12148/cb15002401s#about> rdagroup2elements:biographicalInformation "Poètesse, traductrice, auteure d'ouvrages de littérature pour la jeunesse. - Née Sabina Ben-Bassat. - Utilise le pseudonyme Adula pour signer ses ouvrage de littérature pour la jeunesse. - Réside à Klil, Israël (en 2019). - Épouse de Aharon Messeg (1942-2018), peintre. - Mère de Yael Messeg (1970?-....), monitrice de planche à voile, photographe"@fr ;
+    foaf:name "Sabina Messeg" .
+
+<http://data.bnf.fr/ark:/12148/cb15003975z#about> rdagroup2elements:biographicalInformation "Homme politique. - Poète, essayiste, publiciste, journaliste, traducteur. - Pédagogue. - Sioniste révisionniste. - Un des fondateurs du Mouvement pour l'intégrité de la Terre d'Israël (en 1967). - Utilisé aussi le pseudonyme Sambatyon Eldad. - Père de Arieh Eldad (1950-....), homme politique, écrivain, auteur de romans et d'ouvrages de littérature pour la jeunesse, essayiste, publiciste, journaliste, animateur de radio, médecin militaire, chirurgien,"@fr ;
+    foaf:name "Israel Eldad" .
+
+<http://data.bnf.fr/ark:/12148/cb15050251b#about> rdagroup2elements:biographicalInformation "Écrivain, journaliste, critique littéraire, essayiste, auteur d'un ouvrage de littérature pour la jeunesse et d'une pièce de théâtre. - Professeur, Department of Hebrew and comparative literature, Faculty of humanities, University of Haifa, Israël (en 2015)"@fr ;
+    foaf:name "Ronit Matalon" .
+
+<http://data.bnf.fr/ark:/12148/cb15054994h#about> rdagroup2elements:biographicalInformation "Écrivaine, auteure dramatique, scénariste, auteure d'ouvrages de littérature pour la jeunesse. - Metteuse en scène de théâtre et de télévision. - Née Edna Kotlowicz"@fr ;
+    foaf:name "Edna Mazya" .
+
+<http://data.bnf.fr/ark:/12148/cb15055405x#about> rdagroup2elements:biographicalInformation "Poète, écrivain, essayiste, auteur dramatique, critique littéraire, éditeur scientifique, auteur de littérature pour la jeunesse. - Président, General union of Israeli writers (2003-2008). - Né Carol Silviu Lewenberg. - Réside à Tel-Aviv (en 2006)"@fr ;
+    foaf:name "Haim Nagid" .
+
+<http://data.bnf.fr/ark:/12148/cb15055539h#about> rdagroup2elements:biographicalInformation "Écrivain, auteur dramatique, auteur d'ouvrages de littérature pour la jeunesse"@fr ;
+    foaf:name "Yigal Mossinsohn" .
+
+<http://data.bnf.fr/ark:/12148/cb15055789m#about> rdagroup2elements:biographicalInformation "Écrivain, auteur d'ouvrages de littérature pour la jeunesse, traductrice. - Membre de la rédaction, pages Culture et littérature du quotidien Haaretz, Tel-Aviv (en 2006). - Lauréat, Prix Brenner (en 1989) ; Prix Agnon (en 2001). - Née Ruth Lomp. - Épouse de Aharon Almog (1931-2021), poète et écrivain. - Mère d'Eliana Almog (1972-....), écrivaine, critique littéraire, traductrice, animatrice d'ateliers d'écriture. - Almog Ettinger est le pseudonyme collectif d'Esther Ettinger et de Ruth Almog"@fr ;
+    foaf:name "Ruth Almog" .
+
+<http://data.bnf.fr/ark:/12148/cb15065759w#about> rdagroup2elements:biographicalInformation "Linguiste, écrivain, poète,  auteur de littérature-jeunesse et  interprète."@fr ;
+    foaf:name "Yves-Ferdinand Bouvier" .
+
+<http://data.bnf.fr/ark:/12148/cb15517157v#about> rdagroup2elements:biographicalInformation "Poète, auteur dramatique, auteur d'ouvrages de littérature pour la jeunesse, éditeur scientifique, traducteur. - Lauréat, Prix Bialik (en 1994)"@fr ;
+    foaf:name "David Avidan" .
+
+<http://data.bnf.fr/ark:/12148/cb15520122q#about> rdagroup2elements:biographicalInformation "Écrivain, auteur de scénarii, poète, autuer d'ouvrages de littérature pour la jeunesse. - Comédien, réalisateur et producteur de cinéma. - Réside à Ramat HaSharon, Israël (en 2022)"@fr ;
+    foaf:name "Doron Nesher" .
+
+<http://data.bnf.fr/ark:/12148/cb15525292c#about> rdagroup2elements:biographicalInformation "Poète, parolière, auteur d'ouvrages de littérature pour la jeunesse, éditeur scientifique, traductrice. - Actrice de théâtre. - Épouse Kotler, puis épouse Slor. - Fille de Nathan Almterman (1910-1970), romancier, poéte, dramaturge et traducteur"@fr ;
+    foaf:name "Tirza Atar" .
+
+<http://data.bnf.fr/ark:/12148/cb15527663c#about> rdagroup2elements:biographicalInformation "Écrivain, traducteur, éditeur scientifique, auteur d'ouvrages de littérature pour la jeunesse, journaliste, éditeur commercial. - A fondé et est directeur (en 2007), Nahar sfarim [maison d'édition], Binyamina, Israël"@fr ;
+    foaf:name "Reuven Miran" .
+
+<http://data.bnf.fr/ark:/12148/cb155813562#about> rdagroup2elements:biographicalInformation "Romancière, écrit ausi des ouvrages pour la jeunesse. - Enseignante à l'école d' Eriksberg, Suède (1977-1999). - Illustratrice. - Née Helga Raukas, elle épouse en 1957 l'écrivain Enn Nõu"@fr ;
+    foaf:name "Helga Nõu" .
+
+<http://data.bnf.fr/ark:/12148/cb157898212#about> rdagroup2elements:biographicalInformation "Auteur de livres pour la jeunesse"@fr ;
+    foaf:name "Kemalettin Tuğcu" .
+
+<http://data.bnf.fr/ark:/12148/cb158622324#about> rdagroup2elements:biographicalInformation "Poète, écrivain, parolier, auteur d'ouvrages de littérature pour la jeunesse, adaptateur, éditeur commercial et scientifique, rédacteur en chef de périodiques. - Pédagogue. - A fondé un théâtre pour enfants (en 1928). - Lauréat, Prix d'Israël (en 1978)"@fr ;
+    foaf:name "Lewin Qipnis" .
+
+<http://data.bnf.fr/ark:/12148/cb16167404k#about> rdagroup2elements:biographicalInformation "Écrivain, auteur d'ouvrages de littérature pour la jeunesse. - Née Alice (Lolly) Bugoslov"@fr ;
+    foaf:name "Alice H. Horn" .
+
+<http://data.bnf.fr/ark:/12148/cb16278168m#about> rdagroup2elements:biographicalInformation "Traductrice, adaptatrice et auteur d'ouvrage pour la jeunesse. - Éditrice pour les éditions First-Gründ (2012-2015)"@fr ;
+    foaf:name "Lola Salines" .
+
+<http://data.bnf.fr/ark:/12148/cb16292363d#about> rdagroup2elements:biographicalInformation "Poète et auteur de livres pour la jeunesse"@fr ;
+    foaf:name "Slave Ǵorǵo Dimoski" .
+
+<http://data.bnf.fr/ark:/12148/cb16316090z#about> rdagroup2elements:biographicalInformation "Poète, écrivain, parolière des chansons pour la jeunesse. - Épouse Weiner"@fr ;
+    foaf:name "Fania Bergstein" .
+
+<http://data.bnf.fr/ark:/12148/cb16409804f#about> rdagroup2elements:biographicalInformation "Poète, écrivain, auteur d'ouvrages de littérature pour la jeunesse. - Lauréat, prix d'Israël de la littérature pour la jeunesse (en 1978)"@fr ;
+    foaf:name "Anda Amir-Pinkerfeld" .
+
+<http://data.bnf.fr/ark:/12148/cb165125614#about> rdagroup2elements:biographicalInformation "Auteur de romans pour la jeunesse et de pièces de théâtre"@fr ;
+    foaf:name "Marcel Fabre" .
+
+<http://data.bnf.fr/ark:/12148/cb165659719#about> rdagroup2elements:biographicalInformation "Écrivain, auteur d'ouvrages en littérature pour la jeunesse et de manuels scolaires. - Pédagogue. - Née Weinberg. - Épouse Korah, puis épouse Segev"@fr ;
+    foaf:name "Dalia Korah-Segev" .
+
+<http://data.bnf.fr/ark:/12148/cb165810509#about> rdagroup2elements:biographicalInformation "Graphiste, peintre. - Auteur d'ouvrages de littérature pour la jeunesse. - Né Paul Kornowski. - En poste, Publicis, Paris (1966-1968)"@fr ;
+    foaf:name "Paul Kor" .
+
+<http://data.bnf.fr/ark:/12148/cb167495566#about> rdagroup2elements:biographicalInformation "Poète, essayiste, auteur des poèmes pour la jeunesse et de recueils de textes choisis à usage scolaire. - Pédagogue"@fr ;
+    foaf:name "Šmwʾel Ẕesler" .
+
+<http://data.bnf.fr/ark:/12148/cb16774141g#about> rdagroup2elements:biographicalInformation "Auteur d'ouvrages de littérature pour la jeunesse. - Documentariste. - Réside à Ramat-Hasharon, Israël (en 2015). - Fille de Nili Oz (1939-....), auteure d'un ouvrage biographique et de Amos Oz (1939-2018), romancier, essayiste. - Soeur de Fania Oz-Salzberger (1960-....), historienne et de Daniel Oz (1978-....), poète, compositeur"@fr ;
+    foaf:name "Galia Oz" .
+
+<http://data.bnf.fr/ark:/12148/cb16947937w#about> rdagroup2elements:biographicalInformation "Poète, essayiste, journaliste, auteur de littérature pour la jeunesse, éditeur et traducteur. - Lauréat, Prix Bialik (en 1972)"@fr ;
+    foaf:name "Abraham Regelson" .
+
+<http://data.bnf.fr/ark:/12148/cb17076192s#about> rdagroup2elements:biographicalInformation "Poétesse, écrivaine, autere d'ouvrages de littérature pour la jeunesse, traductrice, critique littéraire. - Directrice, Slavonic department, National library of Israel (alors : \"Jewish national and university library\"), Jérusalem (1929-1956). - Née Mirjam Wilensky. - Lauréate, Prix d'Israël de la littérature pour la jeunesse (en 1956). - Épouse de Moshé Stékélis (1898-1967), archéologue, spécialiste de la préhistoire"@fr ;
+    foaf:name "Miriam Yalan-Stekelis" .
+
+<http://data.bnf.fr/ark:/12148/cb170791481#about> rdagroup2elements:biographicalInformation "Écrivain, auteur dramatique, scénariste, journaliste, parolière. - Née Fajnzylber. - Mère de Talma Alyagon-Rose (1944-....), poète, écrivain, auteur dramatique, auteur de littérature pour la jeunesse, éditeur, traductrice"@fr ;
+    foaf:name "Ofra Alyagon" .
+
+<http://data.bnf.fr/ark:/12148/cb171465615#about> rdagroup2elements:biographicalInformation "Poète, écrivain, auteur d'ouvrages de littérature pour la jeunesse. - Peintre et sculpteur. - Spécialiste d'éducation. - Directrice, Levinsky academic college of education, Tel-Aviv, Israël (en 2001). - Titulaire d'un doctorat en psychologie développementale éducative (Tel-Aviv university, 1986). - Née Paula Javorski"@fr ;
+    foaf:name "Pnina Frenkel" .
+
+<http://data.bnf.fr/ark:/12148/cb177702083#about> rdagroup2elements:biographicalInformation "Écrivain, auteur d'ouvrages de littérature pour la jeunesse, journaliste, traducteur. - Réside à Tel-Aviv, Israël (en 2018)"@fr ;
+    foaf:name "Yehuda Atlas" .
+
+<http://data.bnf.fr/ark:/12148/cb178022503#about> rdagroup2elements:biographicalInformation "Auteur d'ouvrages pour la jeunesse"@fr ;
+    foaf:name "Ahmet Hromadžić" .
+
+<http://data.bnf.fr/ark:/12148/cb179205683#about> rdagroup2elements:biographicalInformation "Poète. - Pédagogue. - Frère de Lejb Olicki (1897-1975), poète, écrivain, auteur d'ouvrages de littérature pour la jeunesse, éditeur scientifique, traducteur, pédagogue, et de Mattes Olitzky (19015-2008), poète, essayiste, pédagogue"@fr ;
+    foaf:name "Barwk Oliẕqi" .
+
+<http://data.bnf.fr/ark:/12148/cb179292851#about> rdagroup2elements:biographicalInformation "Écrivaine, auteure de biographies et de poèmes. - Épouse de Yaakov Shabtai(1934-1981), écrivain, poète, auteur dramatique, auteur d'un ouvrage de littérature pour la jeunesse, traducteur, adaptateur des pièces de théâtre. - Née Edna Hanegbi"@fr ;
+    foaf:name "Edna Shabtai" .
+
